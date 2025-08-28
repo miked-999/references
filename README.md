@@ -43,7 +43,13 @@ Minimal internal web app to visualize relationships between papers (like Connect
 
 Create a JSON dataset of internal reports matching the EDNS schema:
 
-- Fields: `doc_number` (EDNS_XXXXXXXXXX), `title`, `author`, `issued_date` (YYYY-MM-DD), `version` (int), `references` (list of strings referencing other `doc_number`s; may include external refs if enabled).
+- Fields per report version:
+  - `doc_number` (EDNS_XXXXXXXXXX)
+  - `title`, `author`, `issued_date` (YYYY-MM-DD), `version` (int)
+  - `summary` (string)
+  - `references` (list) where each item is either:
+    - `{ "doc_number": "EDNS_...", "version": N }` referencing a specific report version, or
+    - `{ "external": "URL:..." | "STD:..." | "DOI:..." }` which is ignored by importer
 
 Commands:
 
@@ -73,9 +79,12 @@ make dev
 ```
 
 Notes:
-- The importer stores: `doc_number`, `title`, `author` (as `authors`), `issued_date`, `version`, and `year` (derived).
-- References pointing to unknown docs or external strings (non-`EDNS_...`) are skipped.
-- The `/api/graph` now returns nodes with `id = doc_number` and links using `doc_number` as `source/target`.
+- Schema is versioned:
+  - `report` holds unique `doc_number`
+  - `reportversion` holds each version’s metadata
+  - references link `reportversion -> reportversion`
+- The importer accepts the new reference format. Legacy string refs (`"EDNS_..."`) are resolved to the highest known version of that doc.
+- `/api/graph` returns one node per report version with `id = "<doc_number>#v<version>"`, plus fields `doc_number`, `version`, `title`, etc.
 
 ## API Overview
 

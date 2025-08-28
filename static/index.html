@@ -39,6 +39,16 @@
             <button id="import-submit" type="button">Import</button>
           </div>
           <div id="import-status" class="muted"></div>
+
+          <h4 style="margin-top:16px;">Appearance</h4>
+          <div class="theme-row">
+            <label for="theme-select" class="checkbox">Theme</label>
+            <select id="theme-select">
+              <option value="system">System</option>
+              <option value="light">Light</option>
+              <option value="dark">Dark</option>
+            </select>
+          </div>
         </div>
       </div>
     </div>
@@ -74,6 +84,21 @@
     </main>
 
     <script>
+      // Theme
+      function detectSystemTheme() {
+        try { return window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch { return 'dark'; }
+      }
+      function applyTheme(theme) {
+        const t = theme === 'system' ? detectSystemTheme() : theme;
+        document.documentElement.setAttribute('data-theme', t);
+      }
+      function initTheme() {
+        const saved = localStorage.getItem('theme') || 'dark';
+        applyTheme(saved);
+        const sel = document.getElementById('theme-select');
+        if (sel) sel.value = saved;
+      }
+
       // Settings modal wiring
       function setupSettings(importCallback) {
         const modal = document.getElementById('settings-modal');
@@ -105,6 +130,16 @@
             statusEl.textContent = `Import failed: ${e}`;
           }
         });
+
+        // Theme select
+        const themeSel = modal.querySelector('#theme-select');
+        if (themeSel) {
+          themeSel.addEventListener('change', () => {
+            const value = themeSel.value;
+            localStorage.setItem('theme', value);
+            applyTheme(value);
+          });
+        }
       }
       async function fetchGraph() {
         const url = `${window.location.origin}/api/graph`;
@@ -224,7 +259,7 @@
           document.getElementById('node-issued').textContent = d.issued_date || '–';
           document.getElementById('node-version').textContent = (d.version != null ? d.version : '–');
           document.getElementById('node-year').textContent = (d.year != null ? d.year : '–');
-          document.getElementById('node-id').textContent = d.id; // EDNS doc number
+          document.getElementById('node-id').textContent = d.doc_number || d.id; // EDNS doc number
           document.getElementById('node-pk').textContent = (d.pk != null ? d.pk : '–');
           // Summary with truncation + toggle
           const summaryText = d.summary || '–';
@@ -271,8 +306,9 @@
         dl.innerHTML = '';
         nodes.forEach(n => {
           const opt = document.createElement('option');
-          opt.value = n.id; // doc_number
-          opt.textContent = `${n.title || 'Untitled'} — ${n.id}`;
+          opt.value = n.id; // composite id: DOC#vX
+          const labelDoc = n.doc_number || n.id;
+          opt.textContent = `${labelDoc} v${n.version} — ${n.title || 'Untitled'}`;
           dl.appendChild(opt);
         });
       }
@@ -314,6 +350,7 @@
         const el = document.getElementById('graph');
         el.innerHTML = '<div class="error">Failed to load D3.js. Check network/CDN access.</div>';
       } else {
+        initTheme();
         fetchGraph()
           .then(data => {
             ORIGINAL_GRAPH = cloneGraphData(data);

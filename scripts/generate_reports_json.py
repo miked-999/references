@@ -126,7 +126,7 @@ def build_dataset(n: int, external_ref_ratio: float = 0.0) -> list[dict]:
         title = random_title()
         author = random_author()
         issued = random_date()
-        version = random.randint(1, 5)
+        version = random.randint(1, 3)
 
         report = {
             "doc_number": doc_number,
@@ -139,10 +139,11 @@ def build_dataset(n: int, external_ref_ratio: float = 0.0) -> list[dict]:
         }
 
         # Choose references only from prior docs to avoid cycles
-        prior = [d["doc_number"] for d in rng_docs]
+        prior = [(d["doc_number"], d["version"]) for d in rng_docs]
         if prior:
             k = random.randint(0, min(5, len(prior)))
-            report["references"] = random.sample(prior, k=k)
+            picked = random.sample(prior, k=k)
+            report["references"] = [ {"doc_number": dn, "version": ver} for (dn, ver) in picked ]
 
         # Optionally sprinkle in a few external refs
         if external_ref_ratio > 0 and random.random() < external_ref_ratio:
@@ -150,9 +151,9 @@ def build_dataset(n: int, external_ref_ratio: float = 0.0) -> list[dict]:
             for _ in range(ext_count):
                 report["references"].append(
                     random.choice([
-                        f"URL:https://example.com/{random.randint(1000,9999)}",
-                        f"STD:ISO-{random.choice([9001, 27001, 25010])}",
-                        f"DOI:10.1000/{random.randint(100000,999999)}",
+                        {"external": f"URL:https://example.com/{random.randint(1000,9999)}"},
+                        {"external": f"STD:ISO-{random.choice([9001, 27001, 25010])}"},
+                        {"external": f"DOI:10.1000/{random.randint(100000,999999)}"},
                     ])
                 )
 

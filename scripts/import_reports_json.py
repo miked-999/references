@@ -7,7 +7,7 @@ from typing import Dict, List
 from sqlmodel import Session, select
 
 from app.db import engine, init_db
-from app.models import Paper, PaperReference
+from app.models import Report, ReportVersion, VersionReference
 from app.services.importer import import_reports as import_reports_service
 
 
@@ -27,7 +27,7 @@ def import_reports(path: Path, truncate: bool = False) -> None:
     reports = load_reports(path)
     with Session(engine) as session:
         papers, refs = import_reports_service(reports, session=session, truncate=truncate)
-        print(f"Imported {papers} papers and {refs} references from {path}")
+        print(f"Imported {papers} versions and {refs} references from {path}")
 
 
 def main():
