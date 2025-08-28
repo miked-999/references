@@ -403,31 +403,36 @@
       }
 
       function filterGraphById(graph, selectedId, depth) {
-        // Build undirected adjacency list
+        // Build directed adjacency: source -> targets
         const idOf = v => (v && typeof v === 'object' ? v.id : v);
         const adj = new Map();
-        function ensure(id){ if(!adj.has(id)) adj.set(id, new Set()); return adj.get(id); }
-        graph.links.forEach(l => {
-          const s = idOf(l.source), t = idOf(l.target);
-          ensure(s).add(t); ensure(t).add(s);
-        });
+        function addEdge(s, t){ if(!adj.has(s)) adj.set(s, new Set()); adj.get(s).add(t); }
+        graph.links.forEach(l => { addEdge(idOf(l.source), idOf(l.target)); });
 
-        // BFS up to 'depth' hops
-        const visited = new Set([selectedId]);
+        // BFS outward only, track distances (layers)
+        const dist = new Map();
+        dist.set(selectedId, 0);
         let frontier = new Set([selectedId]);
         for (let d = 0; d < depth; d++) {
           const next = new Set();
           frontier.forEach(id => {
             const nbrs = adj.get(id);
             if (!nbrs) return;
-            nbrs.forEach(n => { if (!visited.has(n)) { visited.add(n); next.add(n); } });
+            nbrs.forEach(n => {
+              if (!dist.has(n)) { dist.set(n, (dist.get(id) || 0) + 1); next.add(n); }
+            });
           });
           frontier = next;
           if (frontier.size === 0) break;
         }
 
-        const filteredNodes = graph.nodes.filter(n => visited.has(n.id));
-        const filteredLinks = graph.links.filter(l => visited.has(idOf(l.source)) && visited.has(idOf(l.target)));
+        const filteredNodes = graph.nodes.filter(n => dist.has(n.id));
+        // Only include edges that go from layer k to k+1 within depth
+        const filteredLinks = graph.links.filter(l => {
+          const s = idOf(l.source), t = idOf(l.target);
+          const ds = dist.get(s), dt = dist.get(t);
+          return (ds !== undefined && dt !== undefined && dt === ds + 1 && ds < depth);
+        });
         return { nodes: filteredNodes, links: filteredLinks };
       }
 
