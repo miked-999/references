@@ -1,0 +1,154 @@
+[
+  {
+    "doc_number": "EDNS_0041905381",
+    "title": "Storage Privacy Ingestion",
+    "author": "Harper Chen",
+    "issued_date": "2015-01-07",
+    "version": 4,
+    "references": []
+  },
+  {
+    "doc_number": "EDNS_7830710619",
+    "title": "Inference Distributed Knowledge",
+    "author": "Indra Anderson",
+    "issued_date": "2024-05-24",
+    "version": 1,
+    "references": [
+      "EDNS_0041905381"
+    ]
+  },
+  {
+    "doc_number": "EDNS_5486590864",
+    "title": "Gateway Resolver Service Knowledge",
+    "author": "Quinn Lopez",
+    "issued_date": "2019-03-15",
+    "version": 5,
+    "references": []
+  },
+  {
+    "doc_number": "EDNS_8670423587",
+    "title": "Distributed Privacy Systems",
+    "author": "Gray White",
+    "issued_date": "2015-12-28",
+    "version": 3,
+    "references": []
+  },
+  {
+    "doc_number": "EDNS_8945802477",
+    "title": "Knowledge Pipeline Analytics Storage",
+    "author": "Owen Davis",
+    "issued_date": "2023-06-06",
+    "version": 4,
+    "references": []
+  },
+  {
+    "doc_number": "EDNS_0407696065",
+    "title": "Indexing Inference Systems Storage",
+    "author": "Morgan Patel",
+    "issued_date": "2021-02-16",
+    "version": 4,
+    "references": []
+  },
+  {
+    "doc_number": "EDNS_9247336984",
+    "title": "Resolver Analytics Metrics Design",
+    "author": "Xen Patel",
+    "issued_date": "2024-04-01",
+    "version": 1,
+    "references": [
+      "EDNS_8670423587",
+      "EDNS_8945802477",
+      "EDNS_5486590864",
+      "EDNS_0041905381"
+    ]
+  },
+  {
+    "doc_number": "EDNS_9728353115",
+    "title": "Scaling Quality Analytics",
+    "author": "Owen Smith",
+    "issued_date": "2018-12-02",
+    "version": 4,
+    "references": [
+      "EDNS_0407696065",
+      "EDNS_9247336984",
+      "EDNS_8670423587",
+      "EDNS_5486590864",
+      "EDNS_7830710619"
+    ]
+  },
+  {
+    "doc_number": "EDNS_7058515538",
+    "title": "Indexing Monitoring Graph",
+    "author": "Harper Nguyen",
+    "issued_date": "2024-12-10",
+    "version": 3,
+    "references": [
+      "EDNS_9247336984",
+      "EDNS_0041905381"
+    ]
+  },
+  {
+    "doc_number": "EDNS_9011981503",
+    "title": "Storage Analytics Knowledge",
+    "author": "Parker Davis",
+    "issued_date": "2023-09-18",
+    "version": 1,
+    "references": [
+      "EDNS_9728353115",
+      "EDNS_0407696065"
+    ]
+  },
+  {
+    "doc_number": "EDNS_3251687646",
+    "title": "Ingestion Scaling",
+    "author": "Logan Wilson",
+    "issued_date": "2019-01-22",
+    "version": 4,
+    "references": [
+      "EDNS_0407696065",
+      "EDNS_8670423587"
+    ]
+  },
+  {
+    "doc_number": "EDNS_7378190458",
+    "title": "Storage Optimization",
+    "author": "Logan Patel",
+    "issued_date": "2025-05-03",
+    "version": 3,
+    "references": []
+  },
+  {
+    "doc_number": "EDNS_9560352477",
+    "title": "Gateway Catalog",
+    "author": "Indra Wilson",
+    "issued_date": "2021-04-24",
+    "version": 5,
+    "references": [
+      "EDNS_8670423587",
+      "EDNS_9728353115"
+    ]
+  },
+  {
+    "doc_number": "EDNS_5929106740",
+    "title": "Analytics Privacy Metrics Design",
+    "author": "Taylor Lee",
+    "issued_date": "2020-03-13",
+    "version": 5,
+    "references": [
+      "EDNS_9560352477",
+      "EDNS_8945802477",
+      "EDNS_9011981503",
+      "EDNS_0041905381"
+    ]
+  },
+  {
+    "doc_number": "EDNS_3360214464",
+    "title": "Architecture Scaling",
+    "author": "Indra Thomas",
+    "issued_date": "2016-11-10",
+    "version": 5,
+    "references": [
+      "EDNS_8945802477"
+    ]
+  }
+]

@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>References Graph</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <!-- Load D3; remove SRI to avoid mismatches blocking load in dev -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>References Graph</h1>
+      <p>Visualizing connections between internal papers.</p>
+    </header>
+
+    <main>
+      <div id="graph"></div>
+      <div id="sidebar">
+        <h2 id="node-title">Select a report</h2>
+        <div class="meta">
+          <div><strong>Document #:</strong> <span id="node-id">–</span></div>
+          <div><strong>Author:</strong> <span id="node-authors">–</span></div>
+          <div><strong>Issued:</strong> <span id="node-issued">–</span></div>
+          <div><strong>Version:</strong> <span id="node-version">–</span></div>
+          <div><strong>Year:</strong> <span id="node-year">–</span></div>
+          <div><strong>Internal ID:</strong> <span id="node-pk">–</span></div>
+          <div><strong>Outbound refs:</strong> <span id="node-out">0</span></div>
+          <div><strong>Inbound refs:</strong> <span id="node-in">0</span></div>
+        </div>
+      </div>
+    </main>
+
+    <script>
+      async function fetchGraph() {
+        const url = `${window.location.origin}/api/graph`;
+        const res = await fetch(url);
+        if (!res.ok) throw new Error('Failed to load graph');
+        return res.json();
+      }
+
+      function renderGraph({ nodes, links }) {
+        const width = Math.max(600, window.innerWidth - 360);
+        const height = Math.max(400, window.innerHeight - 160);
+
+        const svg = d3.select('#graph').append('svg')
+          .attr('width', width)
+          .attr('height', height);
+
+        const color = d3.scaleOrdinal(d3.schemeCategory10);
+
+        const simulation = d3.forceSimulation(nodes)
+          .force('link', d3.forceLink(links).id(d => d.id).distance(80))
+          .force('charge', d3.forceManyBody().strength(-220))
+          .force('center', d3.forceCenter(width / 2, height / 2));
+
+        const link = svg.append('g')
+          .attr('stroke', '#999')
+          .attr('stroke-opacity', 0.6)
+          .selectAll('line')
+          .data(links)
+          .join('line')
+          .attr('stroke-width', 1.5);
+
+        const node = svg.append('g')
+          .attr('stroke', '#fff')
+          .attr('stroke-width', 1.5)
+          .selectAll('circle')
+          .data(nodes)
+          .join('circle')
+          .attr('r', 8)
+          .attr('fill', d => color(d.year || 'n/a'))
+          .call(drag(simulation))
+          .on('click', (event, d) => selectNode(d));
+
+        const label = svg.append('g')
+          .selectAll('text')
+          .data(nodes)
+          .join('text')
+          .text(d => d.title)
+          .attr('font-size', 10)
+          .attr('fill', '#333')
+          .attr('dx', 10)
+          .attr('dy', 4);
+
+        simulation.on('tick', () => {
+          link
+            .attr('x1', d => d.source.x)
+            .attr('y1', d => d.source.y)
+            .attr('x2', d => d.target.x)
+            .attr('y2', d => d.target.y);
+
+          node
+            .attr('cx', d => d.x)
+            .attr('cy', d => d.y);
+
+          label
+            .attr('x', d => d.x)
+            .attr('y', d => d.y);
+        });
+
+        function drag(simulation) {
+          function dragstarted(event) {
+            if (!event.active) simulation.alphaTarget(0.3).restart();
+            event.subject.fx = event.subject.x;
+            event.subject.fy = event.subject.y;
+          }
+
+          function dragged(event) {
+            event.subject.fx = event.x;
+            event.subject.fy = event.y;
+          }
+
+          function dragended(event) {
+            if (!event.active) simulation.alphaTarget(0);
+            event.subject.fx = null;
+            event.subject.fy = null;
+          }
+
+          return d3.drag()
+            .on('start', dragstarted)
+            .on('drag', dragged)
+            .on('end', dragended);
+        }
+
+        function selectNode(d) {
+          // Core fields from dataset
+          document.getElementById('node-title').textContent = d.title || 'Untitled';
+          document.getElementById('node-authors').textContent = d.authors || '–';
+          document.getElementById('node-issued').textContent = d.issued_date || '–';
+          document.getElementById('node-version').textContent = (d.version != null ? d.version : '–');
+          document.getElementById('node-year').textContent = (d.year != null ? d.year : '–');
+          document.getElementById('node-id').textContent = d.id; // EDNS doc number
+          document.getElementById('node-pk').textContent = (d.pk != null ? d.pk : '–');
+
+          // Compute simple inbound/outbound counts for this node
+          const getId = v => (v && typeof v === 'object' ? v.id : v);
+          const out = links.filter(l => getId(l.source) === d.id).length;
+          const inn = links.filter(l => getId(l.target) === d.id).length;
+          document.getElementById('node-out').textContent = out;
+          document.getElementById('node-in').textContent = inn;
+        }
+      }
+
+      // Ensure D3 is available before rendering
+      if (typeof d3 === 'undefined') {
+        const el = document.getElementById('graph');
+        el.innerHTML = '<div class="error">Failed to load D3.js. Check network/CDN access.</div>';
+      } else {
+        fetchGraph()
+          .then(renderGraph)
+          .catch(err => {
+            console.error(err);
+            const el = document.getElementById('graph');
+            el.innerHTML = `<div class="error">Error: ${String(err && err.message || err)}. Check /api/graph and console.</div>`;
+          });
+      }
+    </script>
+  </body>
+  
+</html>

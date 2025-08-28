@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+
+# IDE
+.DS_Store
+.idea/
+.vscode/
+
+# SQLite DB
+data.db
+*.db
+*.sqlite3
+
+# Node (if added later)
+node_modules/
+dist/
+build/
+
