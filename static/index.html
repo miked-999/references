@@ -54,6 +54,12 @@
     </div>
 
     <main>
+      <aside id="leftbar">
+        <div class="leftbar-header">
+          <h3>Visible Reports</h3>
+        </div>
+        <div id="left-list" class="left-list"></div>
+      </aside>
       <div id="controls">
         <input id="doc-search" list="doc-options" placeholder="Search doc number or title..." />
         <datalist id="doc-options"></datalist>
@@ -72,7 +78,6 @@
           <div><strong>Issued:</strong> <span id="node-issued">–</span></div>
           <div><strong>Version:</strong> <span id="node-version">–</span></div>
           <div><strong>Year:</strong> <span id="node-year">–</span></div>
-          <div><strong>Internal ID:</strong> <span id="node-pk">–</span></div>
           <div><strong>Outbound refs:</strong> <span id="node-out">0</span></div>
           <div><strong>Inbound refs:</strong> <span id="node-in">0</span></div>
           <div class="summary"><strong>Summary:</strong>
@@ -148,12 +153,22 @@
         return res.json();
       }
 
+      function getGraphDims() {
+        const graphEl = document.getElementById('graph');
+        const header = document.querySelector('header');
+        const controls = document.getElementById('controls');
+        const headerH = header ? header.offsetHeight : 0;
+        const controlsH = controls ? controls.offsetHeight : 0;
+        const width = (graphEl && graphEl.clientWidth) ? graphEl.clientWidth : Math.max(400, window.innerWidth - 260 - 320);
+        const height = Math.max(300, window.innerHeight - headerH - controlsH);
+        return { width, height };
+      }
+
       function renderGraph({ nodes, links }, selectedId = CURRENT_DOC) {
         // Clear any previous graph
         d3.select('#graph').selectAll('svg').remove();
 
-        const width = Math.max(600, window.innerWidth - 360);
-        const height = Math.max(400, window.innerHeight - 160);
+        const { width, height } = getGraphDims();
 
         const svg = d3.select('#graph').append('svg')
           .attr('width', width)
@@ -180,25 +195,26 @@
           .selectAll('circle')
           .data(nodes)
           .join('circle')
+          .attr('data-id', d => d.id)
           .attr('r', d => (selectedId && d.id === selectedId ? 12 : 8))
           .attr('fill', d => color(d.year || 'n/a'))
           .attr('stroke', d => (selectedId && d.id === selectedId ? '#ef4444' : '#fff'))
           .attr('stroke-width', d => (selectedId && d.id === selectedId ? 3 : 1.5))
           .call(drag(simulation))
           .on('click', (event, d) => {
-            updateSidebar(d);
+            updateSidebarUI(d);
             const input = document.getElementById('doc-search');
             if (input) input.value = d.id;
             const btn = document.getElementById('apply-filter');
             if (btn) btn.click();
           })
           .on('mouseover', (event, d) => {
-            updateSidebar(d);
+            updateSidebarUI(d);
           })
           .on('mouseout', () => {
             if (CURRENT_DOC) {
-              const nd = nodes.find(n => n.id === CURRENT_DOC);
-              if (nd) updateSidebar(nd);
+              const nd = (CURRENT_VIEW && CURRENT_VIEW.nodes || []).find(n => n.id === CURRENT_DOC);
+              if (nd) updateSidebarUI(nd);
             }
           });
 
@@ -228,6 +244,12 @@
             .attr('y', d => d.y);
         });
 
+        // Save current view for sidebar updates and list hover
+        CURRENT_VIEW = { nodes, links };
+
+        // Populate the left-hand list for current nodes
+        renderLeftList(nodes);
+
         function drag(simulation) {
           function dragstarted(event) {
             if (!event.active) simulation.alphaTarget(0.3).restart();
@@ -252,45 +274,7 @@
             .on('end', dragended);
         }
 
-        function updateSidebar(d) {
-          // Core fields from dataset
-          document.getElementById('node-title').textContent = d.title || 'Untitled';
-          document.getElementById('node-authors').textContent = d.authors || '–';
-          document.getElementById('node-issued').textContent = d.issued_date || '–';
-          document.getElementById('node-version').textContent = (d.version != null ? d.version : '–');
-          document.getElementById('node-year').textContent = (d.year != null ? d.year : '–');
-          document.getElementById('node-id').textContent = d.doc_number || d.id; // EDNS doc number
-          document.getElementById('node-pk').textContent = (d.pk != null ? d.pk : '–');
-          // Summary with truncation + toggle
-          const summaryText = d.summary || '–';
-          const summaryEl = document.getElementById('node-summary');
-          const toggleEl = document.getElementById('summary-toggle');
-          const THRESH = 280;
-          const showToggle = (summaryText !== '–' && summaryText.length > THRESH);
-          summaryEl.classList.remove('expanded');
-          summaryEl.dataset.full = summaryText;
-          summaryEl.dataset.truncated = showToggle ? (summaryText.slice(0, THRESH) + '…') : summaryText;
-          summaryEl.textContent = showToggle ? summaryEl.dataset.truncated : summaryText;
-          if (showToggle) {
-            toggleEl.style.display = 'inline';
-            toggleEl.textContent = 'Show more';
-            toggleEl.onclick = () => {
-              const expanded = summaryEl.classList.toggle('expanded');
-              summaryEl.textContent = expanded ? summaryEl.dataset.full : summaryEl.dataset.truncated;
-              toggleEl.textContent = expanded ? 'Show less' : 'Show more';
-            };
-          } else {
-            toggleEl.style.display = 'none';
-            toggleEl.onclick = null;
-          }
-
-          // Compute simple inbound/outbound counts for this node
-          const getId = v => (v && typeof v === 'object' ? v.id : v);
-          const out = links.filter(l => getId(l.source) === d.id).length;
-          const inn = links.filter(l => getId(l.target) === d.id).length;
-          document.getElementById('node-out').textContent = out;
-          document.getElementById('node-in').textContent = inn;
-        }
+        // (removed local updateSidebar; using global updateSidebarUI)
       }
 
       // Helpers to keep original data and create clones for rendering
@@ -311,6 +295,111 @@
           opt.textContent = `${labelDoc} v${n.version} — ${n.title || 'Untitled'}`;
           dl.appendChild(opt);
         });
+      }
+
+      function renderLeftList(nodes) {
+        const container = document.getElementById('left-list');
+        container.innerHTML = '';
+        // Sort by doc_number then version desc
+        let sorted = [...nodes].sort((a,b) => {
+          const ad = (a.doc_number||'') < (b.doc_number||'') ? -1 : (a.doc_number||'') > (b.doc_number||'') ? 1 : 0;
+          if (ad !== 0) return ad;
+          return (b.version||0) - (a.version||0);
+        });
+        // If a node is selected, move it to the top
+        if (CURRENT_DOC) {
+          const idx = sorted.findIndex(n => n.id === CURRENT_DOC);
+          if (idx > 0) {
+            const [sel] = sorted.splice(idx, 1);
+            sorted = [sel, ...sorted];
+          }
+        }
+        sorted.forEach(n => {
+          const item = document.createElement('div');
+          item.className = 'left-item';
+          item.setAttribute('data-id', n.id);
+          item.innerHTML = `
+            <div class="li-title">${n.doc_number || n.id} <span class="muted">v${n.version || ''}</span></div>
+            <div class="li-sub">${n.title || 'Untitled'}</div>
+            <div class="li-meta">${n.issued_date || ''}</div>
+          `;
+          item.addEventListener('mouseenter', () => { highlightNode(n.id, true); updateSidebarUI(n); });
+          item.addEventListener('mouseleave', () => { highlightNode(n.id, false); if (CURRENT_DOC && CURRENT_VIEW) { const nd = CURRENT_VIEW.nodes.find(x => x.id === CURRENT_DOC); if (nd) updateSidebarUI(nd); } });
+          item.addEventListener('click', () => {
+            // Clicking an item selects + filters to it
+            const input = document.getElementById('doc-search');
+            if (input) input.value = n.id;
+            const btn = document.getElementById('apply-filter');
+            if (btn) btn.click();
+          });
+          container.appendChild(item);
+        });
+      }
+
+      // Global sidebar updater using CURRENT_VIEW
+      function updateSidebarUI(dOrId) {
+        const d = (typeof dOrId === 'string') ? ((CURRENT_VIEW && CURRENT_VIEW.nodes || []).find(n => n.id === dOrId) || null) : dOrId;
+        if (!d) return;
+        document.getElementById('node-title').textContent = d.title || 'Untitled';
+        document.getElementById('node-authors').textContent = d.authors || '–';
+        document.getElementById('node-issued').textContent = d.issued_date || '–';
+        document.getElementById('node-version').textContent = (d.version != null ? d.version : '–');
+        document.getElementById('node-year').textContent = (d.year != null ? d.year : '–');
+        document.getElementById('node-id').textContent = d.doc_number || d.id;
+        // no internal ID displayed
+
+        const summaryText = d.summary || '–';
+        const summaryEl = document.getElementById('node-summary');
+        const toggleEl = document.getElementById('summary-toggle');
+        const THRESH = 280;
+        const showToggle = (summaryText !== '–' && summaryText.length > THRESH);
+        summaryEl.classList.remove('expanded');
+        summaryEl.dataset.full = summaryText;
+        summaryEl.dataset.truncated = showToggle ? (summaryText.slice(0, THRESH) + '…') : summaryText;
+        summaryEl.textContent = showToggle ? summaryEl.dataset.truncated : summaryText;
+        if (showToggle) {
+          toggleEl.style.display = 'inline';
+          toggleEl.textContent = 'Show more';
+          toggleEl.onclick = () => {
+            const expanded = summaryEl.classList.toggle('expanded');
+            summaryEl.textContent = expanded ? summaryEl.dataset.full : summaryEl.dataset.truncated;
+            toggleEl.textContent = expanded ? 'Show less' : 'Show more';
+          };
+        } else {
+          toggleEl.style.display = 'none';
+          toggleEl.onclick = null;
+        }
+
+        // Compute inbound/outbound using CURRENT_VIEW.links
+        const getId = v => (v && typeof v === 'object' ? v.id : v);
+        const links = (CURRENT_VIEW && CURRENT_VIEW.links) || [];
+        const out = links.filter(l => getId(l.source) === d.id).length;
+        const inn = links.filter(l => getId(l.target) === d.id).length;
+        document.getElementById('node-out').textContent = out;
+        document.getElementById('node-in').textContent = inn;
+      }
+
+      function highlightNode(id, on) {
+        const sel = document.querySelector(`svg circle[data-id="${CSS.escape(id)}"]`);
+        if (!sel) return;
+        const el = sel;
+        if (on) {
+          if (!el.dataset.origStroke) {
+            el.dataset.origStroke = el.getAttribute('stroke') || '';
+            el.dataset.origStrokeWidth = el.getAttribute('stroke-width') || '';
+            el.dataset.origR = el.getAttribute('r') || '';
+          }
+          el.setAttribute('stroke', '#f59e0b');
+          el.setAttribute('stroke-width', '4');
+          const r = parseFloat(el.getAttribute('r') || '8');
+          el.setAttribute('r', String(r + 2));
+        } else {
+          if (el.dataset.origStroke) {
+            el.setAttribute('stroke', el.dataset.origStroke);
+            el.setAttribute('stroke-width', el.dataset.origStrokeWidth || '1.5');
+            el.setAttribute('r', el.dataset.origR || '8');
+          }
+        }
       }
 
       function filterGraphById(graph, selectedId, depth) {
@@ -478,6 +567,17 @@
               applyFilter();
               CURRENT_DOC = qDoc;
             }
+
+            // Re-render on resize to keep graph centered
+            let resizeTimer = null;
+            window.addEventListener('resize', () => {
+              clearTimeout(resizeTimer);
+              resizeTimer = setTimeout(() => {
+                if (CURRENT_VIEW) {
+                  renderGraph(cloneGraphData(CURRENT_VIEW), CURRENT_DOC);
+                }
+              }, 100);
+            });
           })
           .catch(err => {
             console.error(err);
