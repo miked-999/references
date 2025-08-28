@@ -65,6 +65,8 @@
         <datalist id="doc-options"></datalist>
         <label id="depth-label" for="depth-slider" title="How many hops from the selected doc to include">Depth: <span id="depth-value">1</span></label>
         <input type="range" id="depth-slider" min="1" max="3" step="1" value="1" />
+        <label id="pdepth-label" for="pdepth-slider" title="How many hops of parent (incoming) references to include">Parents: <span id="pdepth-value">0</span></label>
+        <input type="range" id="pdepth-slider" min="0" max="2" step="1" value="0" />
         <button id="apply-filter" title="Show neighbors of selected doc">Filter</button>
         <button id="clear-filter" title="Show entire graph">Show All</button>
         <button id="copy-link" title="Copy current view URL">Copy Link</button>
@@ -83,6 +85,12 @@
           <div class="summary"><strong>Summary:</strong>
             <div id="node-summary">–</div>
             <button id="summary-toggle" style="display:none">Show more</button>
+          </div>
+          <div class="refs">
+            <div class="refs-header"><strong>References</strong></div>
+            <div id="refs-out" class="ref-list"></div>
+            <div class="refs-header" style="margin-top:8px;"><strong>Referenced By</strong></div>
+            <div id="refs-in" class="ref-list"></div>
           </div>
         </div>
       </div>
@@ -187,7 +195,8 @@
           .selectAll('line')
           .data(links)
           .join('line')
-          .attr('stroke-width', 1.5);
+          .attr('stroke-width', 1.5)
+          .attr('stroke-dasharray', d => d.kind === 'parent' ? '4,3' : null);
 
         const node = svg.append('g')
           .attr('stroke', '#fff')
@@ -281,7 +290,7 @@
       function cloneGraphData(data) {
         const nodes = data.nodes.map(n => ({...n}));
         const idOf = v => (v && typeof v === 'object' ? v.id : v);
-        const links = data.links.map(l => ({ source: idOf(l.source), target: idOf(l.target) }));
+        const links = data.links.map(l => ({ source: idOf(l.source), target: idOf(l.target), kind: l.kind }));
         return { nodes, links };
       }
 
@@ -377,6 +386,38 @@
         const inn = links.filter(l => getId(l.target) === d.id).length;
         document.getElementById('node-out').textContent = out;
         document.getElementById('node-in').textContent = inn;
+
+        // Populate references lists using CURRENT_VIEW
+        const nodesArr = (CURRENT_VIEW && CURRENT_VIEW.nodes) || [];
+        const byId = new Map(nodesArr.map(n => [n.id, n]));
+        const outIds = [...new Set(links.filter(l => getId(l.source) === d.id).map(l => getId(l.target)))];
+        const inIds = [...new Set(links.filter(l => getId(l.target) === d.id).map(l => getId(l.source)))];
+
+        function renderRefList(containerId, ids) {
+          const cont = document.getElementById(containerId);
+          cont.innerHTML = '';
+          if (!ids.length) { cont.textContent = '–'; return; }
+          ids.forEach(id => {
+            const n = byId.get(id);
+            if (!n) return;
+            const row = document.createElement('div');
+            row.className = 'ref-item';
+            row.setAttribute('data-id', id);
+            row.innerHTML = `<div class="ref-line"><span class="ref-doc">${n.doc_number || n.id}</span> <span class="muted">v${n.version || ''}</span></div><div class=\"ref-title\">${n.title || 'Untitled'}</div>`;
+            row.addEventListener('mouseenter', () => { highlightNode(id, true); });
+            row.addEventListener('mouseleave', () => { highlightNode(id, false); });
+            row.addEventListener('click', () => {
+              const input = document.getElementById('doc-search');
+              if (input) input.value = id;
+              const btn = document.getElementById('apply-filter');
+              if (btn) btn.click();
+            });
+            cont.appendChild(row);
+          });
+        }
+
+        renderRefList('refs-out', outIds);
+        renderRefList('refs-in', inIds);
       }
 
       function highlightNode(id, on) {
@@ -402,14 +443,16 @@
         }
       }
 
-      function filterGraphById(graph, selectedId, depth) {
-        // Build directed adjacency: source -> targets
+      function filterGraphById(graph, selectedId, depth, pdepth) {
+        // Build directed adjacency: forward (source -> target) and reverse (target -> source)
         const idOf = v => (v && typeof v === 'object' ? v.id : v);
         const adj = new Map();
+        const radj = new Map();
         function addEdge(s, t){ if(!adj.has(s)) adj.set(s, new Set()); adj.get(s).add(t); }
-        graph.links.forEach(l => { addEdge(idOf(l.source), idOf(l.target)); });
+        function addRev(t, s){ if(!radj.has(t)) radj.set(t, new Set()); radj.get(t).add(s); }
+        graph.links.forEach(l => { const s=idOf(l.source), t=idOf(l.target); addEdge(s,t); addRev(t,s); });
 
-        // BFS outward only, track distances (layers)
+        // Forward BFS
         const dist = new Map();
         dist.set(selectedId, 0);
         let frontier = new Set([selectedId]);
@@ -418,21 +461,43 @@
           frontier.forEach(id => {
             const nbrs = adj.get(id);
             if (!nbrs) return;
-            nbrs.forEach(n => {
-              if (!dist.has(n)) { dist.set(n, (dist.get(id) || 0) + 1); next.add(n); }
-            });
+            nbrs.forEach(n => { if (!dist.has(n)) { dist.set(n, (dist.get(id) || 0) + 1); next.add(n); } });
           });
           frontier = next;
           if (frontier.size === 0) break;
         }
 
-        const filteredNodes = graph.nodes.filter(n => dist.has(n.id));
-        // Only include edges that go from layer k to k+1 within depth
-        const filteredLinks = graph.links.filter(l => {
+        // Reverse BFS (parents)
+        const pdist = new Map();
+        pdist.set(selectedId, 0);
+        let pfront = new Set([selectedId]);
+        for (let d = 0; d < pdepth; d++) {
+          const next = new Set();
+          pfront.forEach(id => {
+            const nbrs = radj.get(id);
+            if (!nbrs) return;
+            nbrs.forEach(n => { if (!pdist.has(n)) { pdist.set(n, (pdist.get(id) || 0) + 1); next.add(n); } });
+          });
+          pfront = next;
+          if (pfront.size === 0) break;
+        }
+
+        // Nodes: union of forward and parent layers
+        const filteredNodes = graph.nodes.filter(n => dist.has(n.id) || pdist.has(n.id));
+
+        // Links with kinds
+        const childLinks = graph.links.filter(l => {
           const s = idOf(l.source), t = idOf(l.target);
           const ds = dist.get(s), dt = dist.get(t);
           return (ds !== undefined && dt !== undefined && dt === ds + 1 && ds < depth);
-        });
+        }).map(l => ({ source: idOf(l.source), target: idOf(l.target), kind: 'child' }));
+        const parentLinks = graph.links.filter(l => {
+          const s = idOf(l.source), t = idOf(l.target);
+          const ps = pdist.get(s), pt = pdist.get(t);
+          return (ps !== undefined && pt !== undefined && ps === (pt + 1) && ps <= pdepth);
+        }).map(l => ({ source: idOf(l.source), target: idOf(l.target), kind: 'parent' }));
+
+        const filteredLinks = [...childLinks, ...parentLinks];
         return { nodes: filteredNodes, links: filteredLinks };
       }
 
@@ -455,21 +520,35 @@
             const applyBtn = document.getElementById('apply-filter');
             const clearBtn = document.getElementById('clear-filter');
             const slider = document.getElementById('depth-slider');
+            const pslider = document.getElementById('pdepth-slider');
             const depthVal = document.getElementById('depth-value');
+            const pdepthVal = document.getElementById('pdepth-value');
             slider.addEventListener('input', () => {
               depthVal.textContent = slider.value;
               if (CURRENT_DOC) {
                 const depth = parseInt(slider.value, 10) || 1;
-                const filtered = filterGraphById(cloneGraphData(ORIGINAL_GRAPH), CURRENT_DOC, depth);
-                setURLParams(CURRENT_DOC, depth);
+                const pdepth = parseInt(pslider.value, 10) || 0;
+                const filtered = filterGraphById(cloneGraphData(ORIGINAL_GRAPH), CURRENT_DOC, depth, pdepth);
+                setURLParams(CURRENT_DOC, depth, pdepth);
+                renderGraph(filtered, CURRENT_DOC);
+              }
+            });
+            pslider.addEventListener('input', () => {
+              pdepthVal.textContent = pslider.value;
+              if (CURRENT_DOC) {
+                const depth = parseInt(slider.value, 10) || 1;
+                const pdepth = parseInt(pslider.value, 10) || 0;
+                const filtered = filterGraphById(cloneGraphData(ORIGINAL_GRAPH), CURRENT_DOC, depth, pdepth);
+                setURLParams(CURRENT_DOC, depth, pdepth);
                 renderGraph(filtered, CURRENT_DOC);
               }
             });
 
-            function setURLParams(doc, depth) {
+            function setURLParams(doc, depth, pdepth) {
               const url = new URL(window.location.href);
               if (doc) url.searchParams.set('doc', doc); else url.searchParams.delete('doc');
               if (depth) url.searchParams.set('depth', String(depth)); else url.searchParams.delete('depth');
+              url.searchParams.set('pdepth', String(pdepth ?? 0));
               window.history.replaceState({}, '', url);
             }
 
@@ -477,6 +556,7 @@
               const url = new URL(window.location.href);
               url.searchParams.delete('doc');
               url.searchParams.delete('depth');
+              url.searchParams.delete('pdepth');
               window.history.replaceState({}, '', url);
             }
 
@@ -496,8 +576,9 @@
                 }
               }
               const depth = parseInt(slider.value, 10) || 1;
-              const filtered = filterGraphById(cloneGraphData(ORIGINAL_GRAPH), input.value, depth);
-              setURLParams(input.value, depth);
+              const pdepth = parseInt(pslider.value, 10) || 0;
+              const filtered = filterGraphById(cloneGraphData(ORIGINAL_GRAPH), input.value, depth, pdepth);
+              setURLParams(input.value, depth, pdepth);
               CURRENT_DOC = input.value;
               renderGraph(filtered, CURRENT_DOC);
             }
@@ -509,6 +590,7 @@
             clearBtn.addEventListener('click', () => {
               input.value = '';
               slider.value = '1'; depthVal.textContent = '1';
+              pslider.value = '0'; pdepthVal.textContent = '0';
               clearURLParams();
               CURRENT_DOC = null;
               renderGraph(cloneGraphData(ORIGINAL_GRAPH));
@@ -565,10 +647,13 @@
             const params = new URLSearchParams(window.location.search);
             const qDoc = params.get('doc');
             const qDepth = Math.max(1, Math.min(3, parseInt(params.get('depth') || '1', 10) || 1));
+            const qPDepth = Math.max(0, Math.min(2, parseInt(params.get('pdepth') || '0', 10) || 0));
             if (qDoc) {
               input.value = qDoc;
               slider.value = String(qDepth);
               depthVal.textContent = String(qDepth);
+              pslider.value = String(qPDepth);
+              pdepthVal.textContent = String(qPDepth);
               applyFilter();
               CURRENT_DOC = qDoc;
             }

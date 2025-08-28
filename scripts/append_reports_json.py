@@ -1,0 +1,88 @@
+import argparse
+import json
+import random
+from pathlib import Path
+from typing import List, Tuple, Optional
+
+from scripts.generate_reports_json import (
+    random_doc_number,
+    random_title,
+    random_author,
+    random_date,
+    make_exec_summary,
+)
+
+
+def load(path: Path) -> List[dict]:
+    if not path.exists():
+        return []
+    with open(path, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
+def append_reports(path: Path, count: int, external_ratio: float = 0.0, seed: Optional[int] = None) -> int:
+    if seed is not None:
+        random.seed(seed)
+    data = load(path)
+
+    # Track existing doc_numbers to avoid collisions
+    existing_docs = {item.get("doc_number") for item in data if item.get("doc_number")}
+
+    # Pool of available (doc_number, version) for references, growing as we add
+    prior: List[Tuple[str, int]] = []
+    for item in data:
+        dn = item.get("doc_number")
+        ver = int(item.get("version") or 1)
+        if dn:
+            prior.append((dn, ver))
+
+    new_items: List[dict] = []
+    for _ in range(count):
+        dn = random_doc_number(existing_docs)
+        title = random_title()
+        author = random_author()
+        issued = random_date()
+        version = random.randint(1, 3)
+        refs: List[dict] = []
+        if prior:
+            k = random.randint(0, min(5, len(prior)))
+            picks = random.sample(prior, k=k)
+            refs.extend({"doc_number": d, "version": v} for d, v in picks)
+        # optionally add a couple external refs
+        if external_ratio > 0 and random.random() < external_ratio:
+            for _ in range(random.randint(1, 2)):
+                refs.append({"external": f"URL:https://example.com/{random.randint(1000,9999)}"})
+
+        item = {
+            "doc_number": dn,
+            "title": title,
+            "author": author,
+            "issued_date": issued,
+            "version": version,
+            "summary": make_exec_summary(title, author, issued, version),
+            "references": refs,
+        }
+        new_items.append(item)
+        prior.append((dn, version))
+
+    data.extend(new_items)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=2)
+    return len(new_items)
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Append synthetic reports to an existing JSON dataset")
+    ap.add_argument("-i", "--input", type=Path, default=Path("data/reports.json"))
+    ap.add_argument("-n", "--count", type=int, default=50)
+    ap.add_argument("--external-ratio", type=float, default=0.0)
+    ap.add_argument("--seed", type=int, default=None)
+    args = ap.parse_args()
+
+    added = append_reports(args.input, args.count, args.external_ratio, args.seed)
+    print(f"Appended {added} reports to {args.input}")
+
+
+if __name__ == "__main__":
+    main()

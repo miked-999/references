@@ -86,12 +86,29 @@ Notes:
 - The importer accepts the new reference format. Legacy string refs (`"EDNS_..."`) are resolved to the highest known version of that doc.
 - `/api/graph` returns one node per report version with `id = "<doc_number>#v<version>"`, plus fields `doc_number`, `version`, `title`, etc.
 
+## Append More Sample Data
+
+Append additional synthetic reports to an existing dataset and re-import:
+
+```bash
+# Append 50 new reports to data/reports.json
+python3 -m scripts.append_reports_json -i data/reports.json -n 50 --seed 777
+
+# Import into the database (rebuilds references)
+.venv/bin/python -m scripts.import_reports_json --truncate -i data/reports.json
+
+# Start or refresh the server
+make dev
+```
+
+Notes:
+- Appending grows the JSON with new doc_numbers and versions, wiring references into the existing pool.
+- The importer recreates reference edges on each run; `--truncate` also clears existing reports/versions before import.
+
 ## API Overview
 
-- `POST /api/papers` – Create a paper with optional `reference_ids` to link citations
-- `GET /api/papers` – List all papers
-- `GET /api/papers/{paper_id}` – Get a single paper and its outbound references
-- `GET /api/graph` – Return `{ nodes, links }` for visualization
+- `GET /api/graph` – Return `{ nodes, links }` (nodes are report versions; links are directed version→version)
+- `POST /api/import` – Multipart JSON upload for bulk import (Settings modal UI uses this)
 
 ## Dev Notes
 
