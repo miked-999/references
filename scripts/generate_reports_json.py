@@ -54,6 +54,63 @@ def random_date(start_year: int = 2015, end_year: int = date.today().year) -> st
     return dt.isoformat()
 
 
+def make_exec_summary(title: str, author: str, issued: str, version: int) -> str:
+    topics = [
+        "scalability and reliability",
+        "cost efficiency and throughput",
+        "governance, privacy, and security",
+        "developer productivity and operability",
+        "data quality and lineage",
+        "latency, availability, and SLAs",
+        "architecture trade-offs and best practices",
+        "risk mitigation and compliance considerations",
+        "adoption strategy and roadmap",
+        "performance tuning and benchmarking",
+    ]
+    aims = [
+        "summarizes the business context and technical motivations",
+        "defines clear objectives and success metrics",
+        "outlines constraints, assumptions, and scope",
+        "highlights key stakeholder needs and risks",
+        "maps dependencies and integration points",
+    ]
+    methods = [
+        "a literature and prior-art review",
+        "experiments and controlled benchmarks",
+        "pilot deployments and A/B tests",
+        "architecture spikes and design prototypes",
+        "subject-matter interviews and surveys",
+    ]
+    findings = [
+        "demonstrates measurable improvements with trade-offs",
+        "identifies bottlenecks and proposes mitigations",
+        "compares alternatives and recommends a path forward",
+        "quantifies impact on reliability, cost, and time-to-delivery",
+        "details residual risks and gating criteria",
+    ]
+    recs = [
+        "phased rollout with guardrails",
+        "targeted optimizations and monitoring",
+        "reference implementation and enablement plan",
+        "governance updates and clear ownership",
+        "budgeting, resourcing, and milestone tracking",
+    ]
+
+    import random
+    t1, t2 = random.sample(topics, 2)
+    a1 = random.choice(aims)
+    m1 = random.choice(methods)
+    f1 = random.choice(findings)
+    r1 = random.choice(recs)
+
+    s1 = f"This executive summary provides an overview of '{title}', authored by {author} and issued on {issued} (version {version})."
+    s2 = f"It focuses on {t1} and {t2}, and {a1}."
+    s3 = f"The analysis draws on {m1}, presenting evidence and rationale relevant to our environment."
+    s4 = f"The evaluation {f1}, with implications for teams across the organization."
+    s5 = f"We recommend {r1}, accompanied by clear next steps and success metrics."
+    return " ".join([s1, s2, s3, s4, s5])
+
+
 def build_dataset(n: int, external_ref_ratio: float = 0.0) -> list[dict]:
     """Generate n reports as a DAG: later docs may cite earlier ones.
 
@@ -65,12 +122,19 @@ def build_dataset(n: int, external_ref_ratio: float = 0.0) -> list[dict]:
 
     for i in range(n):
         doc_number = random_doc_number(seen_docs)
+        # Build core fields first so the summary can reference them
+        title = random_title()
+        author = random_author()
+        issued = random_date()
+        version = random.randint(1, 5)
+
         report = {
             "doc_number": doc_number,
-            "title": random_title(),
-            "author": random_author(),
-            "issued_date": random_date(),
-            "version": random.randint(1, 5),
+            "title": title,
+            "author": author,
+            "issued_date": issued,
+            "version": version,
+            "summary": make_exec_summary(title, author, issued, version),
             "references": [],  # filled after creation
         }
 
@@ -120,4 +184,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

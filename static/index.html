@@ -10,9 +10,38 @@
   </head>
   <body>
     <header>
-      <h1>References Graph</h1>
-      <p>Visualizing connections between internal papers.</p>
+      <div class="brand">
+        <h1>References Graph</h1>
+        <p>Visualizing connections between internal papers.</p>
+      </div>
+      <button id="settings-btn" type="button" title="Settings" aria-label="Settings">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M19.4 13.5a7.9 7.9 0 0 0 .06-3l2.1-1.6-2-3.5-2.6 1a8 8 0 0 0-2.6-1.5l-.4-2.8H12l-.9 2.7a8.1 8.1 0 0 0-2.7 1.4l-2.6-1-2 3.5 2 1.6a8 8 0 0 0-.06 3L3.2 15l2 3.5 2.6-1a8 8 0 0 0 2.6 1.5l.4 2.8h4l.9-2.7a8 8 0 0 0 2.7-1.4l2.6 1 2-3.5-2.1-1.6Z" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+      </button>
     </header>
+
+    <!-- Settings modal (static markup) -->
+    <div id="settings-modal">
+      <div class="modal-backdrop" data-close></div>
+      <div class="modal-panel">
+        <div class="modal-header">
+          <h3>Settings</h3>
+          <button class="close" data-close>&times;</button>
+        </div>
+        <div class="modal-content">
+          <h4>Bulk Import JSON</h4>
+          <p>Upload a JSON array of reports with fields: doc_number, title, author, issued_date, version, summary, references.</p>
+          <div class="import-row">
+            <input type="file" id="import-file" accept="application/json" />
+            <label class="checkbox"><input type="checkbox" id="import-truncate" /> Truncate existing data</label>
+            <button id="import-submit" type="button">Import</button>
+          </div>
+          <div id="import-status" class="muted"></div>
+        </div>
+      </div>
+    </div>
 
     <main>
       <div id="controls">
@@ -36,11 +65,47 @@
           <div><strong>Internal ID:</strong> <span id="node-pk">–</span></div>
           <div><strong>Outbound refs:</strong> <span id="node-out">0</span></div>
           <div><strong>Inbound refs:</strong> <span id="node-in">0</span></div>
+          <div class="summary"><strong>Summary:</strong>
+            <div id="node-summary">–</div>
+            <button id="summary-toggle" style="display:none">Show more</button>
+          </div>
         </div>
       </div>
     </main>
 
     <script>
+      // Settings modal wiring
+      function setupSettings(importCallback) {
+        const modal = document.getElementById('settings-modal');
+        const open = () => modal.classList.add('open');
+        const close = () => modal.classList.remove('open');
+        document.getElementById('settings-btn').addEventListener('click', open);
+        modal.addEventListener('click', (e) => { if (e.target.hasAttribute('data-close')) close(); });
+        modal.querySelector('.close').addEventListener('click', close);
+
+        const statusEl = modal.querySelector('#import-status');
+        modal.querySelector('#import-submit').addEventListener('click', async () => {
+          const fileEl = modal.querySelector('#import-file');
+          const truncate = modal.querySelector('#import-truncate').checked;
+          const file = fileEl.files && fileEl.files[0];
+          if (!file) { statusEl.textContent = 'Please choose a JSON file.'; return; }
+          statusEl.textContent = 'Importing...';
+          try {
+            const form = new FormData();
+            form.append('file', file);
+            const res = await fetch(`${window.location.origin}/api/import?truncate=${truncate}`, {
+              method: 'POST',
+              body: form,
+            });
+            if (!res.ok) throw new Error(await res.text());
+            const j = await res.json();
+            statusEl.textContent = `Imported ${j.imported_papers} papers and ${j.imported_references} references.`;
+            if (importCallback) await importCallback();
+          } catch (e) {
+            statusEl.textContent = `Import failed: ${e}`;
+          }
+        });
+      }
       async function fetchGraph() {
         const url = `${window.location.origin}/api/graph`;
         const res = await fetch(url);
@@ -48,7 +113,7 @@
         return res.json();
       }
 
-      function renderGraph({ nodes, links }) {
+      function renderGraph({ nodes, links }, selectedId = CURRENT_DOC) {
         // Clear any previous graph
         d3.select('#graph').selectAll('svg').remove();
 
@@ -80,15 +145,26 @@
           .selectAll('circle')
           .data(nodes)
           .join('circle')
-          .attr('r', 8)
+          .attr('r', d => (selectedId && d.id === selectedId ? 12 : 8))
           .attr('fill', d => color(d.year || 'n/a'))
+          .attr('stroke', d => (selectedId && d.id === selectedId ? '#ef4444' : '#fff'))
+          .attr('stroke-width', d => (selectedId && d.id === selectedId ? 3 : 1.5))
           .call(drag(simulation))
           .on('click', (event, d) => {
-            selectNode(d);
+            updateSidebar(d);
             const input = document.getElementById('doc-search');
             if (input) input.value = d.id;
             const btn = document.getElementById('apply-filter');
             if (btn) btn.click();
+          })
+          .on('mouseover', (event, d) => {
+            updateSidebar(d);
+          })
+          .on('mouseout', () => {
+            if (CURRENT_DOC) {
+              const nd = nodes.find(n => n.id === CURRENT_DOC);
+              if (nd) updateSidebar(nd);
+            }
           });
 
         const label = svg.append('g')
@@ -141,7 +217,7 @@
             .on('end', dragended);
         }
 
-        function selectNode(d) {
+        function updateSidebar(d) {
           // Core fields from dataset
           document.getElementById('node-title').textContent = d.title || 'Untitled';
           document.getElementById('node-authors').textContent = d.authors || '–';
@@ -150,6 +226,28 @@
           document.getElementById('node-year').textContent = (d.year != null ? d.year : '–');
           document.getElementById('node-id').textContent = d.id; // EDNS doc number
           document.getElementById('node-pk').textContent = (d.pk != null ? d.pk : '–');
+          // Summary with truncation + toggle
+          const summaryText = d.summary || '–';
+          const summaryEl = document.getElementById('node-summary');
+          const toggleEl = document.getElementById('summary-toggle');
+          const THRESH = 280;
+          const showToggle = (summaryText !== '–' && summaryText.length > THRESH);
+          summaryEl.classList.remove('expanded');
+          summaryEl.dataset.full = summaryText;
+          summaryEl.dataset.truncated = showToggle ? (summaryText.slice(0, THRESH) + '…') : summaryText;
+          summaryEl.textContent = showToggle ? summaryEl.dataset.truncated : summaryText;
+          if (showToggle) {
+            toggleEl.style.display = 'inline';
+            toggleEl.textContent = 'Show more';
+            toggleEl.onclick = () => {
+              const expanded = summaryEl.classList.toggle('expanded');
+              summaryEl.textContent = expanded ? summaryEl.dataset.full : summaryEl.dataset.truncated;
+              toggleEl.textContent = expanded ? 'Show less' : 'Show more';
+            };
+          } else {
+            toggleEl.style.display = 'none';
+            toggleEl.onclick = null;
+          }
 
           // Compute simple inbound/outbound counts for this node
           const getId = v => (v && typeof v === 'object' ? v.id : v);
@@ -209,6 +307,7 @@
       }
 
       let ORIGINAL_GRAPH = null;
+      let CURRENT_DOC = null; // currently selected doc_number when a filter is active
 
       // Ensure D3 is available before rendering
       if (typeof d3 === 'undefined') {
@@ -226,7 +325,15 @@
             const clearBtn = document.getElementById('clear-filter');
             const slider = document.getElementById('depth-slider');
             const depthVal = document.getElementById('depth-value');
-            slider.addEventListener('input', () => { depthVal.textContent = slider.value; });
+            slider.addEventListener('input', () => {
+              depthVal.textContent = slider.value;
+              if (CURRENT_DOC) {
+                const depth = parseInt(slider.value, 10) || 1;
+                const filtered = filterGraphById(cloneGraphData(ORIGINAL_GRAPH), CURRENT_DOC, depth);
+                setURLParams(CURRENT_DOC, depth);
+                renderGraph(filtered, CURRENT_DOC);
+              }
+            });
 
             function setURLParams(doc, depth) {
               const url = new URL(window.location.href);
@@ -260,7 +367,8 @@
               const depth = parseInt(slider.value, 10) || 1;
               const filtered = filterGraphById(cloneGraphData(ORIGINAL_GRAPH), input.value, depth);
               setURLParams(input.value, depth);
-              renderGraph(filtered);
+              CURRENT_DOC = input.value;
+              renderGraph(filtered, CURRENT_DOC);
             }
 
             input.addEventListener('keydown', (e) => {
@@ -271,6 +379,7 @@
               input.value = '';
               slider.value = '1'; depthVal.textContent = '1';
               clearURLParams();
+              CURRENT_DOC = null;
               renderGraph(cloneGraphData(ORIGINAL_GRAPH));
             });
 
@@ -305,6 +414,22 @@
               setTimeout(() => { copyBtn.textContent = prev; }, 1200);
             });
 
+            // Settings with bulk import
+            setupSettings(async () => {
+              // After import, reload graph data and reset state
+              const fresh = await fetchGraph();
+              ORIGINAL_GRAPH = cloneGraphData(fresh);
+              CURRENT_DOC = null;
+              const input = document.getElementById('doc-search');
+              if (input) input.value = '';
+              const slider = document.getElementById('depth-slider');
+              const depthVal = document.getElementById('depth-value');
+              if (slider && depthVal) { slider.value = '1'; depthVal.textContent = '1'; }
+              const url = new URL(window.location.href); url.search = ''; window.history.replaceState({}, '', url);
+              populateSearchOptions(ORIGINAL_GRAPH.nodes);
+              renderGraph(cloneGraphData(ORIGINAL_GRAPH));
+            });
+
             // Initialize from URL params
             const params = new URLSearchParams(window.location.search);
             const qDoc = params.get('doc');
@@ -314,6 +439,7 @@
               slider.value = String(qDepth);
               depthVal.textContent = String(qDepth);
               applyFilter();
+              CURRENT_DOC = qDoc;
             }
           })
           .catch(err => {

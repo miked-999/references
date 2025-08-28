@@ -24,6 +24,7 @@ def get_graph(session: Session = Depends(get_session)) -> Dict[str, List[Dict[st
             "year": p.year,
             "version": p.version,
             "issued_date": p.issued_date.isoformat() if p.issued_date else None,
+            "summary": p.summary,
         }
         for p in papers
     ]

@@ -7,6 +7,7 @@ from starlette.staticfiles import StaticFiles
 
 from app.db import init_db
 from app.routers import papers, graph
+from app.routers import admin
 
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -33,6 +34,7 @@ def on_startup():
 # API routers
 app.include_router(papers.router)
 app.include_router(graph.router)
+app.include_router(admin.router)
 
 
 # Static files and index
@@ -43,4 +45,3 @@ app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
 def index():
     index_file = STATIC_DIR / "index.html"
     return FileResponse(index_file)
-

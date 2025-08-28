@@ -1,154 +1,163 @@
 [
   {
-    "doc_number": "EDNS_0041905381",
-    "title": "Storage Privacy Ingestion",
-    "author": "Harper Chen",
-    "issued_date": "2015-01-07",
-    "version": 4,
-    "references": []
-  },
-  {
-    "doc_number": "EDNS_7830710619",
-    "title": "Inference Distributed Knowledge",
-    "author": "Indra Anderson",
-    "issued_date": "2024-05-24",
-    "version": 1,
-    "references": [
-      "EDNS_0041905381"
-    ]
-  },
-  {
-    "doc_number": "EDNS_5486590864",
-    "title": "Gateway Resolver Service Knowledge",
-    "author": "Quinn Lopez",
-    "issued_date": "2019-03-15",
-    "version": 5,
-    "references": []
-  },
-  {
-    "doc_number": "EDNS_8670423587",
-    "title": "Distributed Privacy Systems",
-    "author": "Gray White",
-    "issued_date": "2015-12-28",
+    "doc_number": "EDNS_7947668783",
+    "title": "Indexing Knowledge",
+    "author": "Winter Wilson",
+    "issued_date": "2015-06-22",
     "version": 3,
+    "summary": "This executive summary provides an overview of 'Indexing Knowledge', authored by Winter Wilson and issued on 2015-06-22 (version 3). It focuses on data quality and lineage and architecture trade-offs and best practices, and highlights key stakeholder needs and risks. The analysis draws on a literature and prior-art review, presenting evidence and rationale relevant to our environment. The evaluation demonstrates measurable improvements with trade-offs, with implications for teams across the organization. We recommend reference implementation and enablement plan, accompanied by clear next steps and success metrics.",
     "references": []
   },
   {
-    "doc_number": "EDNS_8945802477",
-    "title": "Knowledge Pipeline Analytics Storage",
-    "author": "Owen Davis",
-    "issued_date": "2023-06-06",
+    "doc_number": "EDNS_3821630721",
+    "title": "Ingestion Optimization Indexing Knowledge",
+    "author": "Xen Jackson",
+    "issued_date": "2021-08-19",
     "version": 4,
+    "summary": "This executive summary provides an overview of 'Ingestion Optimization Indexing Knowledge', authored by Xen Jackson and issued on 2021-08-19 (version 4). It focuses on risk mitigation and compliance considerations and data quality and lineage, and highlights key stakeholder needs and risks. The analysis draws on subject-matter interviews and surveys, presenting evidence and rationale relevant to our environment. The evaluation details residual risks and gating criteria, with implications for teams across the organization. We recommend governance updates and clear ownership, accompanied by clear next steps and success metrics.",
     "references": []
   },
   {
-    "doc_number": "EDNS_0407696065",
-    "title": "Indexing Inference Systems Storage",
-    "author": "Morgan Patel",
-    "issued_date": "2021-02-16",
-    "version": 4,
-    "references": []
-  },
-  {
-    "doc_number": "EDNS_9247336984",
-    "title": "Resolver Analytics Metrics Design",
-    "author": "Xen Patel",
-    "issued_date": "2024-04-01",
+    "doc_number": "EDNS_3104220746",
+    "title": "Quality Systems",
+    "author": "Bailey Jackson",
+    "issued_date": "2023-06-28",
     "version": 1,
-    "references": [
-      "EDNS_8670423587",
-      "EDNS_8945802477",
-      "EDNS_5486590864",
-      "EDNS_0041905381"
-    ]
-  },
-  {
-    "doc_number": "EDNS_9728353115",
-    "title": "Scaling Quality Analytics",
-    "author": "Owen Smith",
-    "issued_date": "2018-12-02",
-    "version": 4,
-    "references": [
-      "EDNS_0407696065",
-      "EDNS_9247336984",
-      "EDNS_8670423587",
-      "EDNS_5486590864",
-      "EDNS_7830710619"
-    ]
-  },
-  {
-    "doc_number": "EDNS_7058515538",
-    "title": "Indexing Monitoring Graph",
-    "author": "Harper Nguyen",
-    "issued_date": "2024-12-10",
-    "version": 3,
-    "references": [
-      "EDNS_9247336984",
-      "EDNS_0041905381"
-    ]
-  },
-  {
-    "doc_number": "EDNS_9011981503",
-    "title": "Storage Analytics Knowledge",
-    "author": "Parker Davis",
-    "issued_date": "2023-09-18",
-    "version": 1,
-    "references": [
-      "EDNS_9728353115",
-      "EDNS_0407696065"
-    ]
-  },
-  {
-    "doc_number": "EDNS_3251687646",
-    "title": "Ingestion Scaling",
-    "author": "Logan Wilson",
-    "issued_date": "2019-01-22",
-    "version": 4,
-    "references": [
-      "EDNS_0407696065",
-      "EDNS_8670423587"
-    ]
-  },
-  {
-    "doc_number": "EDNS_7378190458",
-    "title": "Storage Optimization",
-    "author": "Logan Patel",
-    "issued_date": "2025-05-03",
-    "version": 3,
+    "summary": "This executive summary provides an overview of 'Quality Systems', authored by Bailey Jackson and issued on 2023-06-28 (version 1). It focuses on risk mitigation and compliance considerations and adoption strategy and roadmap, and highlights key stakeholder needs and risks. The analysis draws on a literature and prior-art review, presenting evidence and rationale relevant to our environment. The evaluation compares alternatives and recommends a path forward, with implications for teams across the organization. We recommend budgeting, resourcing, and milestone tracking, accompanied by clear next steps and success metrics.",
     "references": []
   },
   {
-    "doc_number": "EDNS_9560352477",
-    "title": "Gateway Catalog",
-    "author": "Indra Wilson",
-    "issued_date": "2021-04-24",
-    "version": 5,
+    "doc_number": "EDNS_5143614095",
+    "title": "Catalog Knowledge",
+    "author": "Logan Thomas",
+    "issued_date": "2015-12-01",
+    "version": 4,
+    "summary": "This executive summary provides an overview of 'Catalog Knowledge', authored by Logan Thomas and issued on 2015-12-01 (version 4). It focuses on cost efficiency and throughput and risk mitigation and compliance considerations, and maps dependencies and integration points. The analysis draws on a literature and prior-art review, presenting evidence and rationale relevant to our environment. The evaluation identifies bottlenecks and proposes mitigations, with implications for teams across the organization. We recommend phased rollout with guardrails, accompanied by clear next steps and success metrics.",
+    "references": []
+  },
+  {
+    "doc_number": "EDNS_9657718149",
+    "title": "Metrics Pipeline Indexing Ingestion",
+    "author": "Alex Martinez",
+    "issued_date": "2023-09-29",
+    "version": 4,
+    "summary": "This executive summary provides an overview of 'Metrics Pipeline Indexing Ingestion', authored by Alex Martinez and issued on 2023-09-29 (version 4). It focuses on adoption strategy and roadmap and developer productivity and operability, and outlines constraints, assumptions, and scope. The analysis draws on pilot deployments and A/B tests, presenting evidence and rationale relevant to our environment. The evaluation quantifies impact on reliability, cost, and time-to-delivery, with implications for teams across the organization. We recommend targeted optimizations and monitoring, accompanied by clear next steps and success metrics.",
     "references": [
-      "EDNS_8670423587",
-      "EDNS_9728353115"
+      "EDNS_5143614095",
+      "EDNS_7947668783"
     ]
   },
   {
-    "doc_number": "EDNS_5929106740",
-    "title": "Analytics Privacy Metrics Design",
-    "author": "Taylor Lee",
-    "issued_date": "2020-03-13",
+    "doc_number": "EDNS_7030511942",
+    "title": "Indexing Quality Metrics Privacy",
+    "author": "Indra Jackson",
+    "issued_date": "2021-05-07",
+    "version": 2,
+    "summary": "This executive summary provides an overview of 'Indexing Quality Metrics Privacy', authored by Indra Jackson and issued on 2021-05-07 (version 2). It focuses on governance, privacy, and security and adoption strategy and roadmap, and defines clear objectives and success metrics. The analysis draws on experiments and controlled benchmarks, presenting evidence and rationale relevant to our environment. The evaluation quantifies impact on reliability, cost, and time-to-delivery, with implications for teams across the organization. We recommend targeted optimizations and monitoring, accompanied by clear next steps and success metrics.",
+    "references": []
+  },
+  {
+    "doc_number": "EDNS_7415668787",
+    "title": "Indexing Inference Gateway",
+    "author": "Logan Martinez",
+    "issued_date": "2022-05-22",
+    "version": 1,
+    "summary": "This executive summary provides an overview of 'Indexing Inference Gateway', authored by Logan Martinez and issued on 2022-05-22 (version 1). It focuses on cost efficiency and throughput and latency, availability, and SLAs, and maps dependencies and integration points. The analysis draws on pilot deployments and A/B tests, presenting evidence and rationale relevant to our environment. The evaluation quantifies impact on reliability, cost, and time-to-delivery, with implications for teams across the organization. We recommend phased rollout with guardrails, accompanied by clear next steps and success metrics.",
+    "references": []
+  },
+  {
+    "doc_number": "EDNS_9704534882",
+    "title": "Optimization Inference",
+    "author": "Kai Thomas",
+    "issued_date": "2017-09-01",
     "version": 5,
+    "summary": "This executive summary provides an overview of 'Optimization Inference', authored by Kai Thomas and issued on 2017-09-01 (version 5). It focuses on architecture trade-offs and best practices and cost efficiency and throughput, and highlights key stakeholder needs and risks. The analysis draws on subject-matter interviews and surveys, presenting evidence and rationale relevant to our environment. The evaluation details residual risks and gating criteria, with implications for teams across the organization. We recommend targeted optimizations and monitoring, accompanied by clear next steps and success metrics.",
     "references": [
-      "EDNS_9560352477",
-      "EDNS_8945802477",
-      "EDNS_9011981503",
-      "EDNS_0041905381"
+      "EDNS_7415668787",
+      "EDNS_9657718149",
+      "EDNS_7030511942",
+      "EDNS_5143614095"
     ]
   },
   {
-    "doc_number": "EDNS_3360214464",
-    "title": "Architecture Scaling",
-    "author": "Indra Thomas",
-    "issued_date": "2016-11-10",
+    "doc_number": "EDNS_0071161751",
+    "title": "Catalog Search Storage Pipeline",
+    "author": "Kai Chen",
+    "issued_date": "2018-09-24",
     "version": 5,
+    "summary": "This executive summary provides an overview of 'Catalog Search Storage Pipeline', authored by Kai Chen and issued on 2018-09-24 (version 5). It focuses on data quality and lineage and scalability and reliability, and maps dependencies and integration points. The analysis draws on a literature and prior-art review, presenting evidence and rationale relevant to our environment. The evaluation details residual risks and gating criteria, with implications for teams across the organization. We recommend phased rollout with guardrails, accompanied by clear next steps and success metrics.",
     "references": [
-      "EDNS_8945802477"
+      "EDNS_9704534882"
     ]
+  },
+  {
+    "doc_number": "EDNS_1822356664",
+    "title": "Quality Resolver Service Pipeline",
+    "author": "Yuri Nguyen",
+    "issued_date": "2019-12-30",
+    "version": 5,
+    "summary": "This executive summary provides an overview of 'Quality Resolver Service Pipeline', authored by Yuri Nguyen and issued on 2019-12-30 (version 5). It focuses on performance tuning and benchmarking and scalability and reliability, and highlights key stakeholder needs and risks. The analysis draws on experiments and controlled benchmarks, presenting evidence and rationale relevant to our environment. The evaluation quantifies impact on reliability, cost, and time-to-delivery, with implications for teams across the organization. We recommend governance updates and clear ownership, accompanied by clear next steps and success metrics.",
+    "references": [
+      "EDNS_0071161751"
+    ]
+  },
+  {
+    "doc_number": "EDNS_7769535623",
+    "title": "Ingestion Distributed Analytics Knowledge",
+    "author": "Parker Kim",
+    "issued_date": "2018-08-30",
+    "version": 3,
+    "summary": "This executive summary provides an overview of 'Ingestion Distributed Analytics Knowledge', authored by Parker Kim and issued on 2018-08-30 (version 3). It focuses on risk mitigation and compliance considerations and cost efficiency and throughput, and maps dependencies and integration points. The analysis draws on subject-matter interviews and surveys, presenting evidence and rationale relevant to our environment. The evaluation compares alternatives and recommends a path forward, with implications for teams across the organization. We recommend governance updates and clear ownership, accompanied by clear next steps and success metrics.",
+    "references": [
+      "EDNS_7947668783",
+      "EDNS_1822356664",
+      "EDNS_7030511942",
+      "EDNS_9704534882"
+    ]
+  },
+  {
+    "doc_number": "EDNS_2005375367",
+    "title": "Gateway Monitoring Metrics Knowledge",
+    "author": "Gray Harris",
+    "issued_date": "2021-11-02",
+    "version": 4,
+    "summary": "This executive summary provides an overview of 'Gateway Monitoring Metrics Knowledge', authored by Gray Harris and issued on 2021-11-02 (version 4). It focuses on latency, availability, and SLAs and risk mitigation and compliance considerations, and highlights key stakeholder needs and risks. The analysis draws on subject-matter interviews and surveys, presenting evidence and rationale relevant to our environment. The evaluation identifies bottlenecks and proposes mitigations, with implications for teams across the organization. We recommend governance updates and clear ownership, accompanied by clear next steps and success metrics.",
+    "references": []
+  },
+  {
+    "doc_number": "EDNS_5333486375",
+    "title": "Analytics Storage Search Inference",
+    "author": "Gray Williams",
+    "issued_date": "2022-01-18",
+    "version": 3,
+    "summary": "This executive summary provides an overview of 'Analytics Storage Search Inference', authored by Gray Williams and issued on 2022-01-18 (version 3). It focuses on risk mitigation and compliance considerations and adoption strategy and roadmap, and maps dependencies and integration points. The analysis draws on experiments and controlled benchmarks, presenting evidence and rationale relevant to our environment. The evaluation quantifies impact on reliability, cost, and time-to-delivery, with implications for teams across the organization. We recommend phased rollout with guardrails, accompanied by clear next steps and success metrics.",
+    "references": [
+      "EDNS_5143614095",
+      "EDNS_9704534882",
+      "EDNS_7947668783",
+      "EDNS_7030511942"
+    ]
+  },
+  {
+    "doc_number": "EDNS_6182865640",
+    "title": "Pipeline Knowledge",
+    "author": "Jules Garc\u00eda",
+    "issued_date": "2025-07-11",
+    "version": 2,
+    "summary": "This executive summary provides an overview of 'Pipeline Knowledge', authored by Jules Garc\u00eda and issued on 2025-07-11 (version 2). It focuses on cost efficiency and throughput and scalability and reliability, and defines clear objectives and success metrics. The analysis draws on experiments and controlled benchmarks, presenting evidence and rationale relevant to our environment. The evaluation quantifies impact on reliability, cost, and time-to-delivery, with implications for teams across the organization. We recommend reference implementation and enablement plan, accompanied by clear next steps and success metrics.",
+    "references": [
+      "EDNS_3821630721",
+      "EDNS_7415668787",
+      "EDNS_7030511942"
+    ]
+  },
+  {
+    "doc_number": "EDNS_6775573522",
+    "title": "Indexing Analytics Catalog",
+    "author": "Harper Lee",
+    "issued_date": "2019-05-15",
+    "version": 1,
+    "summary": "This executive summary provides an overview of 'Indexing Analytics Catalog', authored by Harper Lee and issued on 2019-05-15 (version 1). It focuses on adoption strategy and roadmap and scalability and reliability, and summarizes the business context and technical motivations. The analysis draws on subject-matter interviews and surveys, presenting evidence and rationale relevant to our environment. The evaluation compares alternatives and recommends a path forward, with implications for teams across the organization. We recommend reference implementation and enablement plan, accompanied by clear next steps and success metrics.",
+    "references": []
   }
 ]

@@ -11,6 +11,7 @@ class Paper(SQLModel, table=True):
     authors: Optional[str] = Field(default=None)
     issued_date: Optional[date] = Field(default=None, index=True)
     version: Optional[int] = Field(default=None)
+    summary: Optional[str] = Field(default=None)
     # For legacy/demo data and quick color coding
     year: Optional[int] = Field(default=None, index=True)
 
