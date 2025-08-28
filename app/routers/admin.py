@@ -1,3 +1,5 @@
+"""Admin endpoints (bulk import via JSON upload)."""
+
 from typing import Any, Dict
 
 from fastapi import APIRouter, Depends, File, HTTPException, UploadFile
@@ -29,4 +31,3 @@ async def import_reports_api(
 
     papers, refs = import_reports(data, session=session, truncate=truncate)
     return {"imported_papers": papers, "imported_references": refs}
-

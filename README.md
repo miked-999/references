@@ -114,3 +114,9 @@ Notes:
 
 - Data persists to `./data.db` (SQLite). Delete the file to reset.
 - The frontend is intentionally minimal and uses D3 via CDN. Swap in React/Vite later if desired.
+
+## Further Reading
+
+- Architecture: `docs/ARCHITECTURE.md`
+- Data model: `docs/DATA_MODEL.md`
+- Operations & common tasks: `docs/OPERATIONS.md`

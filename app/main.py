@@ -1,3 +1,12 @@
+"""FastAPI app setup: mounts APIs and serves static frontend.
+
+Routes
+- /            → static/index.html
+- /static/*    → static assets
+- /api/graph   → versioned graph data (see app.routers.graph)
+- /api/import  → bulk JSON import (see app.routers.admin)
+"""
+
 from pathlib import Path
 
 from fastapi import FastAPI
@@ -28,6 +37,7 @@ app.add_middleware(
 
 @app.on_event("startup")
 def on_startup():
+    """Create tables if missing (idempotent)."""
     init_db()
 
 
@@ -42,5 +52,6 @@ app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
 
 @app.get("/")
 def index():
+    """Serve the single-page app (SPA)."""
     index_file = STATIC_DIR / "index.html"
     return FileResponse(index_file)

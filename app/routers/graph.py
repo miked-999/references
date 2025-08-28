@@ -1,3 +1,12 @@
+"""Graph endpoint returning nodes (report versions) and directed links.
+
+Each node includes:
+- id: "<doc_number>#v<version>"
+- doc_number, version, title, authors, issued_date, summary, year, pk, report_id
+
+Links are directed version→version and returned as `{ source, target }` ids.
+"""
+
 from typing import Any, Dict, List
 
 from fastapi import APIRouter, Depends

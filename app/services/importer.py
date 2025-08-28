@@ -1,5 +1,15 @@
 from __future__ import annotations
 
+"""Import service for EDNS-style JSON into the versioned schema.
+
+Usage:
+    import_reports(records, session, truncate=False) -> (versions_count, refs_count)
+
+Input format (per record):
+- doc_number, title, author, issued_date (YYYY-MM-DD), version, summary
+- references: list of either {doc_number, version} or {external: 'URL:...' | ...}
+"""
+
 from datetime import date
 from typing import Dict, Iterable, List, Tuple
 
@@ -19,10 +29,9 @@ def _parse_date(s: str) -> date | None:
 
 
 def import_reports(records: Iterable[dict], session: Session, truncate: bool = False) -> Tuple[int, int]:
-    """
-    Import EDNS-style reports and references.
+    """Import EDNS-style reports and references.
 
-    Returns (papers_count, references_count).
+    Returns (versions_count, references_count).
     """
     if truncate:
         session.query(VersionReference).delete()

@@ -12,7 +12,7 @@
     <header>
       <div class="brand">
         <h1>References Graph</h1>
-        <p>Visualizing connections between internal papers.</p>
+        <p>Visualizing connections between reports.</p>
       </div>
       <button id="settings-btn" type="button" title="Settings" aria-label="Settings">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -103,6 +103,15 @@
     </main>
 
     <script>
+      // Frontend app (D3 force graph + UI controls)
+      //
+      // Key concepts
+      // - ORIGINAL_GRAPH: baseline graph from /api/graph (all nodes/links)
+      // - CURRENT_VIEW: currently filtered/visible graph for rendering
+      // - CURRENT_DOC: selected node id (filters pivot)
+      // - Depth (children) and Parents (inbound) sliders constrain visible hops
+      // - Left sidebar lists CURRENT_VIEW nodes; right sidebar shows details
+      // - Zoom/pan controls manage the graph viewport
       // Theme
       function detectSystemTheme() {
         try { return window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch { return 'dark'; }
