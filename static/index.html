@@ -15,6 +15,15 @@
     </header>
 
     <main>
+      <div id="controls">
+        <input id="doc-search" list="doc-options" placeholder="Search doc number or title..." />
+        <datalist id="doc-options"></datalist>
+        <label id="depth-label" for="depth-slider" title="How many hops from the selected doc to include">Depth: <span id="depth-value">1</span></label>
+        <input type="range" id="depth-slider" min="1" max="3" step="1" value="1" />
+        <button id="apply-filter" title="Show neighbors of selected doc">Filter</button>
+        <button id="clear-filter" title="Show entire graph">Show All</button>
+        <button id="copy-link" title="Copy current view URL">Copy Link</button>
+      </div>
       <div id="graph"></div>
       <div id="sidebar">
         <h2 id="node-title">Select a report</h2>
@@ -40,6 +49,9 @@
       }
 
       function renderGraph({ nodes, links }) {
+        // Clear any previous graph
+        d3.select('#graph').selectAll('svg').remove();
+
         const width = Math.max(600, window.innerWidth - 360);
         const height = Math.max(400, window.innerHeight - 160);
 
@@ -71,7 +83,13 @@
           .attr('r', 8)
           .attr('fill', d => color(d.year || 'n/a'))
           .call(drag(simulation))
-          .on('click', (event, d) => selectNode(d));
+          .on('click', (event, d) => {
+            selectNode(d);
+            const input = document.getElementById('doc-search');
+            if (input) input.value = d.id;
+            const btn = document.getElementById('apply-filter');
+            if (btn) btn.click();
+          });
 
         const label = svg.append('g')
           .selectAll('text')
@@ -142,13 +160,162 @@
         }
       }
 
+      // Helpers to keep original data and create clones for rendering
+      function cloneGraphData(data) {
+        const nodes = data.nodes.map(n => ({...n}));
+        const idOf = v => (v && typeof v === 'object' ? v.id : v);
+        const links = data.links.map(l => ({ source: idOf(l.source), target: idOf(l.target) }));
+        return { nodes, links };
+      }
+
+      function populateSearchOptions(nodes) {
+        const dl = document.getElementById('doc-options');
+        dl.innerHTML = '';
+        nodes.forEach(n => {
+          const opt = document.createElement('option');
+          opt.value = n.id; // doc_number
+          opt.textContent = `${n.title || 'Untitled'} — ${n.id}`;
+          dl.appendChild(opt);
+        });
+      }
+
+      function filterGraphById(graph, selectedId, depth) {
+        // Build undirected adjacency list
+        const idOf = v => (v && typeof v === 'object' ? v.id : v);
+        const adj = new Map();
+        function ensure(id){ if(!adj.has(id)) adj.set(id, new Set()); return adj.get(id); }
+        graph.links.forEach(l => {
+          const s = idOf(l.source), t = idOf(l.target);
+          ensure(s).add(t); ensure(t).add(s);
+        });
+
+        // BFS up to 'depth' hops
+        const visited = new Set([selectedId]);
+        let frontier = new Set([selectedId]);
+        for (let d = 0; d < depth; d++) {
+          const next = new Set();
+          frontier.forEach(id => {
+            const nbrs = adj.get(id);
+            if (!nbrs) return;
+            nbrs.forEach(n => { if (!visited.has(n)) { visited.add(n); next.add(n); } });
+          });
+          frontier = next;
+          if (frontier.size === 0) break;
+        }
+
+        const filteredNodes = graph.nodes.filter(n => visited.has(n.id));
+        const filteredLinks = graph.links.filter(l => visited.has(idOf(l.source)) && visited.has(idOf(l.target)));
+        return { nodes: filteredNodes, links: filteredLinks };
+      }
+
+      let ORIGINAL_GRAPH = null;
+
       // Ensure D3 is available before rendering
       if (typeof d3 === 'undefined') {
         const el = document.getElementById('graph');
         el.innerHTML = '<div class="error">Failed to load D3.js. Check network/CDN access.</div>';
       } else {
         fetchGraph()
-          .then(renderGraph)
+          .then(data => {
+            ORIGINAL_GRAPH = cloneGraphData(data);
+            populateSearchOptions(ORIGINAL_GRAPH.nodes);
+            renderGraph(cloneGraphData(ORIGINAL_GRAPH));
+
+            const input = document.getElementById('doc-search');
+            const applyBtn = document.getElementById('apply-filter');
+            const clearBtn = document.getElementById('clear-filter');
+            const slider = document.getElementById('depth-slider');
+            const depthVal = document.getElementById('depth-value');
+            slider.addEventListener('input', () => { depthVal.textContent = slider.value; });
+
+            function setURLParams(doc, depth) {
+              const url = new URL(window.location.href);
+              if (doc) url.searchParams.set('doc', doc); else url.searchParams.delete('doc');
+              if (depth) url.searchParams.set('depth', String(depth)); else url.searchParams.delete('depth');
+              window.history.replaceState({}, '', url);
+            }
+
+            function clearURLParams() {
+              const url = new URL(window.location.href);
+              url.searchParams.delete('doc');
+              url.searchParams.delete('depth');
+              window.history.replaceState({}, '', url);
+            }
+
+            function applyFilter() {
+              const value = input.value && input.value.trim();
+              if (!value) return;
+              const exists = ORIGINAL_GRAPH.nodes.find(n => n.id === value);
+              if (!exists) {
+                // Try a title contains search to find a single candidate
+                const lc = value.toLowerCase();
+                const candidates = ORIGINAL_GRAPH.nodes.filter(n => (n.title || '').toLowerCase().includes(lc));
+                if (candidates.length === 1) {
+                  input.value = candidates[0].id;
+                } else {
+                  alert('No exact doc_number match. Pick from dropdown or type full doc_number.');
+                  return;
+                }
+              }
+              const depth = parseInt(slider.value, 10) || 1;
+              const filtered = filterGraphById(cloneGraphData(ORIGINAL_GRAPH), input.value, depth);
+              setURLParams(input.value, depth);
+              renderGraph(filtered);
+            }
+
+            input.addEventListener('keydown', (e) => {
+              if (e.key === 'Enter') applyFilter();
+            });
+            applyBtn.addEventListener('click', applyFilter);
+            clearBtn.addEventListener('click', () => {
+              input.value = '';
+              slider.value = '1'; depthVal.textContent = '1';
+              clearURLParams();
+              renderGraph(cloneGraphData(ORIGINAL_GRAPH));
+            });
+
+            // Copy link button
+            const copyBtn = document.getElementById('copy-link');
+            copyBtn.addEventListener('click', async () => {
+              // Ensure URL reflects current selection if any
+              const value = (input.value || '').trim();
+              const depth = parseInt(slider.value, 10) || 1;
+              if (value) setURLParams(value, depth);
+              const link = window.location.href;
+              let ok = false;
+              try {
+                if (navigator.clipboard && window.isSecureContext) {
+                  await navigator.clipboard.writeText(link);
+                  ok = true;
+                }
+              } catch {}
+              if (!ok) {
+                const ta = document.createElement('textarea');
+                ta.value = link;
+                ta.style.position = 'fixed';
+                ta.style.opacity = '0';
+                document.body.appendChild(ta);
+                ta.focus();
+                ta.select();
+                try { ok = document.execCommand('copy'); } catch {}
+                document.body.removeChild(ta);
+              }
+              const prev = copyBtn.textContent;
+              copyBtn.textContent = ok ? 'Copied!' : 'Copy failed';
+              setTimeout(() => { copyBtn.textContent = prev; }, 1200);
+            });
+
+            // Initialize from URL params
+            const params = new URLSearchParams(window.location.search);
+            const qDoc = params.get('doc');
+            const qDepth = Math.max(1, Math.min(3, parseInt(params.get('depth') || '1', 10) || 1));
+            if (qDoc) {
+              input.value = qDoc;
+              slider.value = String(qDepth);
+              depthVal.textContent = String(qDepth);
+              applyFilter();
+            }
+          })
           .catch(err => {
             console.error(err);
             const el = document.getElementById('graph');
