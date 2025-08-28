@@ -71,7 +71,13 @@
         <button id="clear-filter" title="Show entire graph">Show All</button>
         <button id="copy-link" title="Copy current view URL">Copy Link</button>
       </div>
-      <div id="graph"></div>
+      <div id="graph">
+        <div id="graph-controls">
+          <button id="zoom-in" type="button" title="Zoom In">+</button>
+          <button id="zoom-out" type="button" title="Zoom Out">−</button>
+          <button id="zoom-reset" type="button" title="Reset View">⟲</button>
+        </div>
+      </div>
       <div id="sidebar">
         <h2 id="node-title">Select a report</h2>
         <div class="meta">
@@ -172,6 +178,29 @@
         return { width, height };
       }
 
+      let CURRENT_SVG = null;
+      let CURRENT_ZOOM = null;
+      let ZOOM_TRANSFORM = d3.zoomIdentity;
+
+      function setupGraphControls() {
+        const container = document.getElementById('graph-controls');
+        if (!container || container.dataset.wired) return;
+        container.dataset.wired = '1';
+        const zin = document.getElementById('zoom-in');
+        const zout = document.getElementById('zoom-out');
+        const zreset = document.getElementById('zoom-reset');
+        const step = 1.2;
+        zin.addEventListener('click', () => {
+          if (CURRENT_SVG && CURRENT_ZOOM) CURRENT_SVG.transition().duration(200).call(CURRENT_ZOOM.scaleBy, step);
+        });
+        zout.addEventListener('click', () => {
+          if (CURRENT_SVG && CURRENT_ZOOM) CURRENT_SVG.transition().duration(200).call(CURRENT_ZOOM.scaleBy, 1/step);
+        });
+        zreset.addEventListener('click', () => {
+          if (CURRENT_SVG && CURRENT_ZOOM) CURRENT_SVG.transition().duration(200).call(CURRENT_ZOOM.transform, d3.zoomIdentity);
+        });
+      }
+
       function renderGraph({ nodes, links }, selectedId = CURRENT_DOC) {
         // Clear any previous graph
         d3.select('#graph').selectAll('svg').remove();
@@ -181,6 +210,16 @@
         const svg = d3.select('#graph').append('svg')
           .attr('width', width)
           .attr('height', height);
+        CURRENT_SVG = svg;
+
+        // Zoom/pan behavior
+        const viewport = svg.append('g').attr('class', 'viewport');
+        const zoom = d3.zoom().scaleExtent([0.2, 5]).on('zoom', (event) => {
+          viewport.attr('transform', event.transform);
+          ZOOM_TRANSFORM = event.transform;
+        });
+        svg.call(zoom);
+        CURRENT_ZOOM = zoom;
 
         const color = d3.scaleOrdinal(d3.schemeCategory10);
 
@@ -189,7 +228,7 @@
           .force('charge', d3.forceManyBody().strength(-220))
           .force('center', d3.forceCenter(width / 2, height / 2));
 
-        const link = svg.append('g')
+        const link = viewport.append('g')
           .attr('stroke', '#999')
           .attr('stroke-opacity', 0.6)
           .selectAll('line')
@@ -198,7 +237,7 @@
           .attr('stroke-width', 1.5)
           .attr('stroke-dasharray', d => d.kind === 'parent' ? '4,3' : null);
 
-        const node = svg.append('g')
+        const node = viewport.append('g')
           .attr('stroke', '#fff')
           .attr('stroke-width', 1.5)
           .selectAll('circle')
@@ -227,7 +266,7 @@
             }
           });
 
-        const label = svg.append('g')
+        const label = viewport.append('g')
           .selectAll('text')
           .data(nodes)
           .join('text')
@@ -255,6 +294,12 @@
 
         // Save current view for sidebar updates and list hover
         CURRENT_VIEW = { nodes, links };
+
+        // Restore previous zoom transform if any
+        try { if (ZOOM_TRANSFORM) svg.call(zoom.transform, ZOOM_TRANSFORM); } catch {}
+
+        // Ensure controls wired
+        setupGraphControls();
 
         // Populate the left-hand list for current nodes
         renderLeftList(nodes);
