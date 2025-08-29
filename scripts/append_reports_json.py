@@ -32,7 +32,7 @@ def append_reports(path: Path, count: int, external_ratio: float = 0.0, seed: Op
     prior: List[Tuple[str, int]] = []
     for item in data:
         dn = item.get("doc_number")
-        ver = int(item.get("version") or 1)
+        ver = str(item.get("version") or "1.0")
         if dn:
             prior.append((dn, ver))
 
@@ -42,7 +42,13 @@ def append_reports(path: Path, count: int, external_ratio: float = 0.0, seed: Op
         title = random_title()
         author = random_author()
         issued = random_date()
-        version = random.randint(1, 3)
+        # Versions: mostly issued X.0, some drafts X.Y
+        major = random.randint(1, 3)
+        if random.random() < 0.8:
+            version = f"{major}.0"
+        else:
+            minor = random.randint(1, 5)
+            version = f"{major}.{minor}"
         refs: List[dict] = []
         if prior:
             k = random.randint(0, min(5, len(prior)))

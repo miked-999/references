@@ -54,7 +54,7 @@ def random_date(start_year: int = 2015, end_year: int = date.today().year) -> st
     return dt.isoformat()
 
 
-def make_exec_summary(title: str, author: str, issued: str, version: int) -> str:
+def make_exec_summary(title: str, author: str, issued: str, version: str) -> str:
     topics = [
         "scalability and reliability",
         "cost efficiency and throughput",
@@ -126,7 +126,13 @@ def build_dataset(n: int, external_ref_ratio: float = 0.0) -> list[dict]:
         title = random_title()
         author = random_author()
         issued = random_date()
-        version = random.randint(1, 3)
+        # Versions: mostly issued (X.0), some draft (X.Y)
+        major = random.randint(1, 3)
+        if random.random() < 0.8:
+            version = f"{major}.0"
+        else:
+            minor = random.randint(1, 5)
+            version = f"{major}.{minor}"
 
         report = {
             "doc_number": doc_number,

@@ -22,7 +22,8 @@ class ReportVersion(SQLModel, table=True):
     """A specific version of a report and its metadata."""
     id: Optional[int] = Field(default=None, primary_key=True)
     report_id: int = Field(foreign_key="report.id", index=True)
-    version: int = Field(index=True)
+    # Version string like "1.0", "2.3"; issued versions typically X.0
+    version: str = Field(index=True)
 
     title: str = Field(index=True)
     authors: Optional[str] = Field(default=None)

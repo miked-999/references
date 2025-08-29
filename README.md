@@ -45,7 +45,8 @@ Create a JSON dataset of internal reports matching the EDNS schema:
 
 - Fields per report version:
   - `doc_number` (EDNS_XXXXXXXXXX)
-  - `title`, `author`, `issued_date` (YYYY-MM-DD), `version` (int)
+  - `title`, `author`, `issued_date` (YYYY-MM-DD)
+  - `version` (string): issued versions are `X.0` (e.g., `1.0`, `2.0`), drafts may be `X.Y` (e.g., `1.1`, `2.4`)
   - `summary` (string)
   - `references` (list) where each item is either:
     - `{ "doc_number": "EDNS_...", "version": N }` referencing a specific report version, or
@@ -85,6 +86,7 @@ Notes:
   - references link `reportversion -> reportversion`
 - The importer accepts the new reference format. Legacy string refs (`"EDNS_..."`) are resolved to the highest known version of that doc.
 - `/api/graph` returns one node per report version with `id = "<doc_number>#v<version>"`, plus fields `doc_number`, `version`, `title`, etc.
+- Version numbers are strings. If migrating from older datasets with integer versions, the importer normalizes them to `X.0`.
 
 ## Append More Sample Data
 

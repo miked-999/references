@@ -130,8 +130,8 @@
       // Settings modal wiring
       function setupSettings(importCallback) {
         const modal = document.getElementById('settings-modal');
-        const open = () => modal.classList.add('open');
-        const close = () => modal.classList.remove('open');
+        const open = () => { modal.classList.add('open'); document.body.classList.add('modal-open'); };
+        const close = () => { modal.classList.remove('open'); document.body.classList.remove('modal-open'); };
         document.getElementById('settings-btn').addEventListener('click', open);
         modal.addEventListener('click', (e) => { if (e.target.hasAttribute('data-close')) close(); });
         modal.querySelector('.close').addEventListener('click', close);
@@ -244,19 +244,42 @@
           .data(links)
           .join('line')
           .attr('stroke-width', 1.5)
-          .attr('stroke-dasharray', d => d.kind === 'parent' ? '4,3' : null);
+          .attr('stroke-dasharray', d => d.kind === 'parent' ? '4,3' : null)
+          .attr('stroke', d => {
+            // Color red when an issued report references a draft report (child direction only)
+            const idOf = v => (v && typeof v === 'object' ? v.id : v);
+            const byId = new Map(nodes.map(n => [n.id, n]));
+            const s = byId.get(idOf(d.source));
+            const t = byId.get(idOf(d.target));
+            const srcIssued = s && !isDraft(s);
+            const tgtDraft = t && isDraft(t);
+            return (d.kind !== 'parent' && srcIssued && tgtDraft) ? '#ef4444' : '#999';
+          });
+
+        function isDraft(d) {
+          const v = String(d.version || '');
+          return !v.endsWith('.0');
+        }
+
+        const nodeSymbol = d3.symbol()
+          .type(d => isDraft(d) ? d3.symbolDiamond : d3.symbolCircle)
+          .size(d => {
+            const r = (selectedId && d.id === selectedId) ? 12 : 8;
+            return Math.PI * r * r; // area for d3.symbol
+          });
 
         const node = viewport.append('g')
           .attr('stroke', '#fff')
           .attr('stroke-width', 1.5)
-          .selectAll('circle')
+          .selectAll('path')
           .data(nodes)
-          .join('circle')
+          .join('path')
           .attr('data-id', d => d.id)
-          .attr('r', d => (selectedId && d.id === selectedId ? 12 : 8))
+          .attr('d', nodeSymbol)
           .attr('fill', d => color(d.year || 'n/a'))
           .attr('stroke', d => (selectedId && d.id === selectedId ? '#ef4444' : '#fff'))
           .attr('stroke-width', d => (selectedId && d.id === selectedId ? 3 : 1.5))
+          .attr('stroke-dasharray', d => isDraft(d) ? '4,2' : null)
           .call(drag(simulation))
           .on('click', (event, d) => {
             updateSidebarUI(d);
@@ -293,8 +316,7 @@
             .attr('y2', d => d.target.y);
 
           node
-            .attr('cx', d => d.x)
-            .attr('cy', d => d.y);
+            .attr('transform', d => `translate(${d.x},${d.y})`);
 
           label
             .attr('x', d => d.x)
@@ -360,6 +382,13 @@
         });
       }
 
+      function versionRank(v) {
+        const parts = String(v || '0.0').split('.');
+        const maj = parseInt(parts[0] || '0', 10) || 0;
+        const min = parseInt(parts[1] || '0', 10) || 0;
+        return maj * 1000 + min;
+      }
+
       function renderLeftList(nodes) {
         const container = document.getElementById('left-list');
         container.innerHTML = '';
@@ -367,7 +396,7 @@
         let sorted = [...nodes].sort((a,b) => {
           const ad = (a.doc_number||'') < (b.doc_number||'') ? -1 : (a.doc_number||'') > (b.doc_number||'') ? 1 : 0;
           if (ad !== 0) return ad;
-          return (b.version||0) - (a.version||0);
+          return versionRank(b.version) - versionRank(a.version);
         });
         // If a node is selected, move it to the top
         if (CURRENT_DOC) {
@@ -475,24 +504,20 @@
       }
 
       function highlightNode(id, on) {
-        const sel = document.querySelector(`svg circle[data-id="${CSS.escape(id)}"]`);
+        const sel = document.querySelector(`svg [data-id="${CSS.escape(id)}"]`);
         if (!sel) return;
         const el = sel;
         if (on) {
           if (!el.dataset.origStroke) {
             el.dataset.origStroke = el.getAttribute('stroke') || '';
             el.dataset.origStrokeWidth = el.getAttribute('stroke-width') || '';
-            el.dataset.origR = el.getAttribute('r') || '';
           }
           el.setAttribute('stroke', '#f59e0b');
           el.setAttribute('stroke-width', '4');
-          const r = parseFloat(el.getAttribute('r') || '8');
-          el.setAttribute('r', String(r + 2));
         } else {
           if (el.dataset.origStroke) {
             el.setAttribute('stroke', el.dataset.origStroke);
             el.setAttribute('stroke-width', el.dataset.origStrokeWidth || '1.5');
-            el.setAttribute('r', el.dataset.origR || '8');
           }
         }
       }

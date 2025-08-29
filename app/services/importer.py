@@ -11,7 +11,7 @@ Input format (per record):
 """
 
 from datetime import date
-from typing import Dict, Iterable, List, Tuple
+from typing import Dict, Iterable, List, Tuple, Optional
 
 from sqlmodel import Session, select
 
@@ -26,6 +26,35 @@ def _parse_date(s: str) -> date | None:
         return date(int(y), int(m), int(d))
     except Exception:
         return None
+
+
+def _normalize_version(v: Optional[object]) -> str:
+    """Return a version string 'X.Y' from input variants (int/float/str/None)."""
+    if v is None:
+        return "1.0"
+    if isinstance(v, int):
+        return f"{v}.0"
+    if isinstance(v, float):
+        # round to one decimal for consistency
+        return f"{v:.1f}"
+    s = str(v).strip()
+    if s.isdigit():
+        return f"{s}.0"
+    # basic sanity: enforce single dot
+    try:
+        major, minor = s.split(".")
+        int(major); int(minor)
+        return f"{int(major)}.{int(minor)}"
+    except Exception:
+        return "1.0"
+
+
+def _version_key(s: str) -> Tuple[int, int]:
+    try:
+        major, minor = s.split(".")
+        return int(major), int(minor)
+    except Exception:
+        return 0, 0
 
 
 def import_reports(records: Iterable[dict], session: Session, truncate: bool = False) -> Tuple[int, int]:
@@ -49,7 +78,7 @@ def import_reports(records: Iterable[dict], session: Session, truncate: bool = F
         title = r.get("title")
         author = r.get("author")
         issued = r.get("issued_date")
-        version = r.get("version") or 1
+        version = _normalize_version(r.get("version"))
         summary = r.get("summary")
 
         issued_date_val = _parse_date(issued) if isinstance(issued, str) else None
@@ -100,7 +129,7 @@ def import_reports(records: Iterable[dict], session: Session, truncate: bool = F
     refs_added = 0
     for r in records:
         source_doc = r.get("doc_number")
-        source_version = r.get("version") or 1
+        source_version = _normalize_version(r.get("version"))
         src_ver = key_to_version.get((source_doc, source_version))
         if not src_ver:
             continue
@@ -110,14 +139,14 @@ def import_reports(records: Iterable[dict], session: Session, truncate: bool = F
             ref_ver = None
             if isinstance(ref, dict):
                 ref_doc = ref.get("doc_number") or ref.get("doc")
-                ref_ver = ref.get("version") or 1
+                ref_ver = _normalize_version(ref.get("version")) if ("version" in ref) else None
             elif isinstance(ref, str):
                 ref_doc = ref if ref.startswith("EDNS_") else None
                 # choose highest version we have for that doc
                 if ref_doc:
                     candidates = [k for k in key_to_version.keys() if k[0] == ref_doc]
                     if candidates:
-                        ref_ver = max(v for _, v in candidates)
+                        ref_ver = max((v for _, v in candidates), key=_version_key)
             if not ref_doc or ref_ver is None:
                 continue
             tgt_ver = key_to_version.get((ref_doc, ref_ver))
