@@ -67,6 +67,9 @@
         <input type="range" id="depth-slider" min="1" max="3" step="1" value="1" />
         <label id="pdepth-label" for="pdepth-slider" title="How many hops of parent (incoming) references to include">Parents: <span id="pdepth-value">0</span></label>
         <input type="range" id="pdepth-slider" min="0" max="2" step="1" value="0" />
+        <label class="checkbox" title="Include references that are not present in the DB as virtual nodes">
+          <input type="checkbox" id="virtual-toggle" /> Include missing refs
+        </label>
         <button id="apply-filter" title="Show neighbors of selected doc">Filter</button>
         <button id="clear-filter" title="Show entire graph">Show All</button>
         <button id="copy-link" title="Copy current view URL">Copy Link</button>
@@ -276,10 +279,10 @@
           .join('path')
           .attr('data-id', d => d.id)
           .attr('d', nodeSymbol)
-          .attr('fill', d => color(d.year || 'n/a'))
+          .attr('fill', d => d.virtual ? '#777' : color(d.year || 'n/a'))
           .attr('stroke', d => (selectedId && d.id === selectedId ? '#ef4444' : '#fff'))
           .attr('stroke-width', d => (selectedId && d.id === selectedId ? 3 : 1.5))
-          .attr('stroke-dasharray', d => isDraft(d) ? '4,2' : null)
+          .attr('stroke-dasharray', d => (isDraft(d) ? '4,2' : (d.virtual ? '2,2' : null)))
           .call(drag(simulation))
           .on('click', (event, d) => {
             updateSidebarUI(d);
@@ -462,45 +465,47 @@
           toggleEl.onclick = null;
         }
 
-        // Compute inbound/outbound using CURRENT_VIEW.links
-        const getId = v => (v && typeof v === 'object' ? v.id : v);
-        const links = (CURRENT_VIEW && CURRENT_VIEW.links) || [];
-        const out = links.filter(l => getId(l.source) === d.id).length;
-        const inn = links.filter(l => getId(l.target) === d.id).length;
-        document.getElementById('node-out').textContent = out;
-        document.getElementById('node-in').textContent = inn;
+        // Fetch references from API (uses enriched metadata if available)
+        const doc = d.doc_number || (String(d.id).split('#v')[0]);
+        const ver = String(d.version || (String(d.id).split('#v')[1] || '')).trim();
+        fetch(`${window.location.origin}/api/references?doc=${encodeURIComponent(doc)}&version=${encodeURIComponent(ver)}`)
+          .then(r => r.ok ? r.json() : Promise.reject(r.statusText))
+          .then(refs => {
+            const out = Array.isArray(refs.out) ? refs.out : [];
+            const inn = Array.isArray(refs.in) ? refs.in : [];
+            document.getElementById('node-out').textContent = out.length;
+            document.getElementById('node-in').textContent = inn.length;
 
-        // Populate references lists using CURRENT_VIEW
-        const nodesArr = (CURRENT_VIEW && CURRENT_VIEW.nodes) || [];
-        const byId = new Map(nodesArr.map(n => [n.id, n]));
-        const outIds = [...new Set(links.filter(l => getId(l.source) === d.id).map(l => getId(l.target)))];
-        const inIds = [...new Set(links.filter(l => getId(l.target) === d.id).map(l => getId(l.source)))];
+            function renderRefList(containerId, items) {
+              const cont = document.getElementById(containerId);
+              cont.innerHTML = '';
+              if (!items.length) { cont.textContent = '–'; return; }
+              items.forEach(it => {
+                const id = (it.doc_number && it.version) ? `${it.doc_number}#v${it.version}` : '';
+                const row = document.createElement('div');
+                row.className = 'ref-item';
+                if (id) row.setAttribute('data-id', id);
+                const labelDoc = it.doc_number || (it.external ? 'External' : 'Unknown');
+                const vstr = it.version ? `v${it.version}` : '';
+                row.innerHTML = `<div class="ref-line"><span class="ref-doc">${labelDoc}</span> <span class="muted">${vstr}</span></div><div class=\"ref-title\">${it.title || 'Untitled'}</div>`;
+                // Hover disabled by request; keep click to select only
+                row.addEventListener('click', () => {
+                  if (!id) return;
+                  const input = document.getElementById('doc-search');
+                  if (input) input.value = id;
+                  const btn = document.getElementById('apply-filter');
+                  if (btn) btn.click();
+                });
+                cont.appendChild(row);
+              });
+            }
 
-        function renderRefList(containerId, ids) {
-          const cont = document.getElementById(containerId);
-          cont.innerHTML = '';
-          if (!ids.length) { cont.textContent = '–'; return; }
-          ids.forEach(id => {
-            const n = byId.get(id);
-            if (!n) return;
-            const row = document.createElement('div');
-            row.className = 'ref-item';
-            row.setAttribute('data-id', id);
-            row.innerHTML = `<div class="ref-line"><span class="ref-doc">${n.doc_number || n.id}</span> <span class="muted">v${n.version || ''}</span></div><div class=\"ref-title\">${n.title || 'Untitled'}</div>`;
-            row.addEventListener('mouseenter', () => { highlightNode(id, true); });
-            row.addEventListener('mouseleave', () => { highlightNode(id, false); });
-            row.addEventListener('click', () => {
-              const input = document.getElementById('doc-search');
-              if (input) input.value = id;
-              const btn = document.getElementById('apply-filter');
-              if (btn) btn.click();
-            });
-            cont.appendChild(row);
+            renderRefList('refs-out', out);
+            renderRefList('refs-in', inn);
+          })
+          .catch(() => {
+            // Fallback: leave counts as-is and lists empty
           });
-        }
-
-        renderRefList('refs-out', outIds);
-        renderRefList('refs-in', inIds);
       }
 
       function highlightNode(id, on) {
@@ -600,6 +605,7 @@
             const clearBtn = document.getElementById('clear-filter');
             const slider = document.getElementById('depth-slider');
             const pslider = document.getElementById('pdepth-slider');
+            const virtualToggle = document.getElementById('virtual-toggle');
             const depthVal = document.getElementById('depth-value');
             const pdepthVal = document.getElementById('pdepth-value');
             slider.addEventListener('input', () => {
@@ -607,9 +613,13 @@
               if (CURRENT_DOC) {
                 const depth = parseInt(slider.value, 10) || 1;
                 const pdepth = parseInt(pslider.value, 10) || 0;
-                const filtered = filterGraphById(cloneGraphData(ORIGINAL_GRAPH), CURRENT_DOC, depth, pdepth);
-                setURLParams(CURRENT_DOC, depth, pdepth);
-                renderGraph(filtered, CURRENT_DOC);
+                let filtered = filterGraphById(cloneGraphData(ORIGINAL_GRAPH), CURRENT_DOC, depth, pdepth);
+                if (virtualToggle && virtualToggle.checked) {
+                  addVirtualRefsToView(filtered, CURRENT_DOC).then(vf => renderGraph(vf, CURRENT_DOC));
+                } else {
+                  setURLParams(CURRENT_DOC, depth, pdepth, virtualToggle && virtualToggle.checked);
+                  renderGraph(filtered, CURRENT_DOC);
+                }
               }
             });
             pslider.addEventListener('input', () => {
@@ -617,17 +627,22 @@
               if (CURRENT_DOC) {
                 const depth = parseInt(slider.value, 10) || 1;
                 const pdepth = parseInt(pslider.value, 10) || 0;
-                const filtered = filterGraphById(cloneGraphData(ORIGINAL_GRAPH), CURRENT_DOC, depth, pdepth);
-                setURLParams(CURRENT_DOC, depth, pdepth);
-                renderGraph(filtered, CURRENT_DOC);
+                let filtered = filterGraphById(cloneGraphData(ORIGINAL_GRAPH), CURRENT_DOC, depth, pdepth);
+                if (virtualToggle && virtualToggle.checked) {
+                  addVirtualRefsToView(filtered, CURRENT_DOC).then(vf => renderGraph(vf, CURRENT_DOC));
+                } else {
+                  setURLParams(CURRENT_DOC, depth, pdepth, virtualToggle && virtualToggle.checked);
+                  renderGraph(filtered, CURRENT_DOC);
+                }
               }
             });
 
-            function setURLParams(doc, depth, pdepth) {
+            function setURLParams(doc, depth, pdepth, virtual) {
               const url = new URL(window.location.href);
               if (doc) url.searchParams.set('doc', doc); else url.searchParams.delete('doc');
               if (depth) url.searchParams.set('depth', String(depth)); else url.searchParams.delete('depth');
               url.searchParams.set('pdepth', String(pdepth ?? 0));
+              url.searchParams.set('virtual', (virtual ? '1' : '0'));
               window.history.replaceState({}, '', url);
             }
 
@@ -656,10 +671,14 @@
               }
               const depth = parseInt(slider.value, 10) || 1;
               const pdepth = parseInt(pslider.value, 10) || 0;
-              const filtered = filterGraphById(cloneGraphData(ORIGINAL_GRAPH), input.value, depth, pdepth);
-              setURLParams(input.value, depth, pdepth);
+              let filtered = filterGraphById(cloneGraphData(ORIGINAL_GRAPH), input.value, depth, pdepth);
+              setURLParams(input.value, depth, pdepth, virtualToggle && virtualToggle.checked);
               CURRENT_DOC = input.value;
-              renderGraph(filtered, CURRENT_DOC);
+              if (virtualToggle && virtualToggle.checked) {
+                addVirtualRefsToView(filtered, CURRENT_DOC).then(vf => renderGraph(vf, CURRENT_DOC));
+              } else {
+                renderGraph(filtered, CURRENT_DOC);
+              }
             }
 
             input.addEventListener('keydown', (e) => {
@@ -670,6 +689,7 @@
               input.value = '';
               slider.value = '1'; depthVal.textContent = '1';
               pslider.value = '0'; pdepthVal.textContent = '0';
+              if (virtualToggle) virtualToggle.checked = false;
               clearURLParams();
               CURRENT_DOC = null;
               renderGraph(cloneGraphData(ORIGINAL_GRAPH));
@@ -681,7 +701,9 @@
               // Ensure URL reflects current selection if any
               const value = (input.value || '').trim();
               const depth = parseInt(slider.value, 10) || 1;
-              if (value) setURLParams(value, depth);
+              const pdepth = parseInt(pslider.value, 10) || 0;
+              const virt = virtualToggle && virtualToggle.checked;
+              if (value) setURLParams(value, depth, pdepth, virt);
               const link = window.location.href;
               let ok = false;
               try {
@@ -706,6 +728,23 @@
               setTimeout(() => { copyBtn.textContent = prev; }, 1200);
             });
 
+            // Virtual toggle: auto-update graph
+            if (virtualToggle) {
+              virtualToggle.addEventListener('change', async () => {
+                if (!CURRENT_DOC) return;
+                const depth = parseInt(slider.value, 10) || 1;
+                const pdepth = parseInt(pslider.value, 10) || 0;
+                setURLParams(CURRENT_DOC, depth, pdepth, virtualToggle.checked);
+                let filtered = filterGraphById(cloneGraphData(ORIGINAL_GRAPH), CURRENT_DOC, depth, pdepth);
+                if (virtualToggle.checked) {
+                  const vf = await addVirtualRefsToView(filtered, CURRENT_DOC);
+                  renderGraph(vf, CURRENT_DOC);
+                } else {
+                  renderGraph(filtered, CURRENT_DOC);
+                }
+              });
+            }
+
             // Settings with bulk import
             setupSettings(async () => {
               // After import, reload graph data and reset state
@@ -727,12 +766,14 @@
             const qDoc = params.get('doc');
             const qDepth = Math.max(1, Math.min(3, parseInt(params.get('depth') || '1', 10) || 1));
             const qPDepth = Math.max(0, Math.min(2, parseInt(params.get('pdepth') || '0', 10) || 0));
+            const qVirtual = params.get('virtual') === '1';
             if (qDoc) {
               input.value = qDoc;
               slider.value = String(qDepth);
               depthVal.textContent = String(qDepth);
               pslider.value = String(qPDepth);
               pdepthVal.textContent = String(qPDepth);
+              if (virtualToggle) virtualToggle.checked = qVirtual;
               applyFilter();
               CURRENT_DOC = qDoc;
             }
@@ -753,6 +794,35 @@
             const el = document.getElementById('graph');
             el.innerHTML = `<div class="error">Error: ${String(err && err.message || err)}. Check /api/graph and console.</div>`;
           });
+      }
+
+      // Augment a filtered graph with virtual child nodes for a given doc#version
+      async function addVirtualRefsToView(view, selectedId) {
+        try {
+          const parts = String(selectedId).split('#v');
+          const doc = parts[0];
+          const ver = parts[1] || '';
+          const res = await fetch(`${window.location.origin}/api/references?doc=${encodeURIComponent(doc)}&version=${encodeURIComponent(ver)}`);
+          if (!res.ok) return view;
+          const refs = await res.json();
+          const byId = new Map(view.nodes.map(n => [n.id, n]));
+          const toAddNodes = [];
+          const toAddLinks = [];
+          (refs.out || []).forEach(it => {
+            if (it.external) return; // skip external in graph
+            if (!it.doc_number || !it.version) return;
+            const id = `${it.doc_number}#v${it.version}`;
+            if (!byId.has(id)) {
+              const yr = it.issued_date ? parseInt(String(it.issued_date).slice(0,4),10) : null;
+              toAddNodes.push({ id, doc_number: it.doc_number, version: it.version, title: it.title, authors: it.author, issued_date: it.issued_date, year: yr, virtual: true });
+              byId.set(id, true);
+            }
+            toAddLinks.push({ source: selectedId, target: `${it.doc_number}#v${it.version}`, kind: 'child' });
+          });
+          return { nodes: [...view.nodes, ...toAddNodes], links: [...view.links, ...toAddLinks] };
+        } catch {
+          return view;
+        }
       }
     </script>
   </body>

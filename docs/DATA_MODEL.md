@@ -4,7 +4,7 @@ The schema supports multiple versions per report and version-to-version referenc
 
 - `report` (Report)
   - `id` (PK)
-  - `doc_number` (unique business identifier, e.g., EDNS_XXXXXXXXXX)
+  - `doc_number` (unique business identifier, format is organization-specific)
 
 - `reportversion` (ReportVersion)
   - `id` (PK)
@@ -21,4 +21,3 @@ Notes
 - The pair `(doc_number, version)` uniquely identifies a report version.
 - References are directed from source version to target version.
 - The frontend displays each version as a node with id `<doc_number>#v<version>`.
-

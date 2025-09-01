@@ -27,11 +27,17 @@
     "references": [
       {
         "doc_number": "EDNS_5477117096",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Systems Catalog Graph Pipeline",
+        "author": "Noa Nguyen",
+        "issued_date": "2020-02-05"
       },
       {
         "doc_number": "EDNS_1459951956",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Design Privacy",
+        "author": "Morgan Williams",
+        "issued_date": "2025-02-13"
       }
     ]
   },
@@ -45,15 +51,24 @@
     "references": [
       {
         "doc_number": "EDNS_5477117096",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Systems Catalog Graph Pipeline",
+        "author": "Noa Nguyen",
+        "issued_date": "2020-02-05"
       },
       {
         "doc_number": "EDNS_0294043007",
-        "version": "3.3"
+        "version": "3.3",
+        "title": "Scaling Quality",
+        "author": "Sawyer Thomas",
+        "issued_date": "2016-09-14"
       },
       {
         "doc_number": "EDNS_1459951956",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Design Privacy",
+        "author": "Morgan Williams",
+        "issued_date": "2025-02-13"
       }
     ]
   },
@@ -85,7 +100,10 @@
     "references": [
       {
         "doc_number": "EDNS_2794105945",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Optimization Scaling Systems",
+        "author": "Casey Williams",
+        "issued_date": "2023-01-04"
       }
     ]
   },
@@ -99,23 +117,38 @@
     "references": [
       {
         "doc_number": "EDNS_0340020184",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Catalog Distributed Indexing Gateway",
+        "author": "Flynn Lopez",
+        "issued_date": "2022-08-13"
       },
       {
         "doc_number": "EDNS_2794105945",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Optimization Scaling Systems",
+        "author": "Casey Williams",
+        "issued_date": "2023-01-04"
       },
       {
         "doc_number": "EDNS_5477117096",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Systems Catalog Graph Pipeline",
+        "author": "Noa Nguyen",
+        "issued_date": "2020-02-05"
       },
       {
         "doc_number": "EDNS_0294043007",
-        "version": "3.3"
+        "version": "3.3",
+        "title": "Scaling Quality",
+        "author": "Sawyer Thomas",
+        "issued_date": "2016-09-14"
       },
       {
         "doc_number": "EDNS_0116814820",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Systems Ingestion",
+        "author": "Noa Jackson",
+        "issued_date": "2017-03-18"
       }
     ]
   },
@@ -129,15 +162,24 @@
     "references": [
       {
         "doc_number": "EDNS_5477117096",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Systems Catalog Graph Pipeline",
+        "author": "Noa Nguyen",
+        "issued_date": "2020-02-05"
       },
       {
         "doc_number": "EDNS_2794105945",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Optimization Scaling Systems",
+        "author": "Casey Williams",
+        "issued_date": "2023-01-04"
       },
       {
         "doc_number": "EDNS_3433702614",
-        "version": "3.5"
+        "version": "3.5",
+        "title": "Architecture Search Inference",
+        "author": "Quinn Jackson",
+        "issued_date": "2020-12-17"
       }
     ]
   },
@@ -151,7 +193,17 @@
     "references": [
       {
         "doc_number": "EDNS_3433702614",
-        "version": "3.5"
+        "version": "3.5",
+        "title": "Architecture Search Inference",
+        "author": "Quinn Jackson",
+        "issued_date": "2020-12-17"
+      },
+      {
+        "doc_number": "EDNS_8721128906",
+        "version": "2.0",
+        "title": "Scaling Security",
+        "author": "Dana Kim",
+        "issued_date": "2024-02-17"
       }
     ]
   },
@@ -165,7 +217,10 @@
     "references": [
       {
         "doc_number": "EDNS_0340020184",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Catalog Distributed Indexing Gateway",
+        "author": "Flynn Lopez",
+        "issued_date": "2022-08-13"
       }
     ]
   },
@@ -179,15 +234,31 @@
     "references": [
       {
         "doc_number": "EDNS_0340020184",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Catalog Distributed Indexing Gateway",
+        "author": "Flynn Lopez",
+        "issued_date": "2022-08-13"
       },
       {
         "doc_number": "EDNS_0116814820",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Systems Ingestion",
+        "author": "Noa Jackson",
+        "issued_date": "2017-03-18"
       },
       {
         "doc_number": "EDNS_4596383596",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Ingestion Knowledge Pipeline",
+        "author": "Yuri Johnson",
+        "issued_date": "2021-06-20"
+      },
+      {
+        "doc_number": "EDNS_1812539659",
+        "version": "2.0",
+        "title": "Resolver Analytics",
+        "author": "Dana Nguyen",
+        "issued_date": "2025-07-21"
       }
     ]
   },
@@ -201,7 +272,10 @@
     "references": [
       {
         "doc_number": "EDNS_3433702614",
-        "version": "3.5"
+        "version": "3.5",
+        "title": "Architecture Search Inference",
+        "author": "Quinn Jackson",
+        "issued_date": "2020-12-17"
       }
     ]
   },
@@ -224,23 +298,38 @@
     "references": [
       {
         "doc_number": "EDNS_9697162498",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Resolver Security Analytics Scaling",
+        "author": "Bailey Khan",
+        "issued_date": "2017-08-27"
       },
       {
         "doc_number": "EDNS_5477117096",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Systems Catalog Graph Pipeline",
+        "author": "Noa Nguyen",
+        "issued_date": "2020-02-05"
       },
       {
         "doc_number": "EDNS_2027385531",
-        "version": "3.4"
+        "version": "3.4",
+        "title": "Gateway Resolver Pipeline",
+        "author": "Casey Smith",
+        "issued_date": "2020-04-12"
       },
       {
         "doc_number": "EDNS_4596383596",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Ingestion Knowledge Pipeline",
+        "author": "Yuri Johnson",
+        "issued_date": "2021-06-20"
       },
       {
         "doc_number": "EDNS_1380474451",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Graph Gateway Optimization",
+        "author": "Indra Nguyen",
+        "issued_date": "2020-11-04"
       }
     ]
   },
@@ -254,11 +343,17 @@
     "references": [
       {
         "doc_number": "EDNS_2027385531",
-        "version": "3.4"
+        "version": "3.4",
+        "title": "Gateway Resolver Pipeline",
+        "author": "Casey Smith",
+        "issued_date": "2020-04-12"
       },
       {
         "doc_number": "EDNS_1380474451",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Graph Gateway Optimization",
+        "author": "Indra Nguyen",
+        "issued_date": "2020-11-04"
       }
     ]
   },
@@ -272,7 +367,17 @@
     "references": [
       {
         "doc_number": "EDNS_4596383596",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Ingestion Knowledge Pipeline",
+        "author": "Yuri Johnson",
+        "issued_date": "2021-06-20"
+      },
+      {
+        "doc_number": "EDNS_8054045108",
+        "version": "3.0",
+        "title": "Service Analytics Knowledge Search",
+        "author": "Casey Khan",
+        "issued_date": "2023-06-21"
       }
     ]
   },
@@ -286,23 +391,52 @@
     "references": [
       {
         "doc_number": "EDNS_1459951956",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Design Privacy",
+        "author": "Morgan Williams",
+        "issued_date": "2025-02-13"
       },
       {
         "doc_number": "EDNS_1946021320",
-        "version": "2.2"
+        "version": "2.2",
+        "title": "Metrics Quality",
+        "author": "Winter Jackson",
+        "issued_date": "2022-07-12"
       },
       {
         "doc_number": "EDNS_5477117096",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Systems Catalog Graph Pipeline",
+        "author": "Noa Nguyen",
+        "issued_date": "2020-02-05"
       },
       {
         "doc_number": "EDNS_6771672369",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Scaling Security Indexing",
+        "author": "Alex Smith",
+        "issued_date": "2018-04-07"
       },
       {
         "doc_number": "EDNS_0116814820",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Systems Ingestion",
+        "author": "Noa Jackson",
+        "issued_date": "2017-03-18"
+      },
+      {
+        "doc_number": "EDNS_3230068396",
+        "version": "2.0",
+        "title": "Service Monitoring Metrics",
+        "author": "Dana Kim",
+        "issued_date": "2024-08-03"
+      },
+      {
+        "doc_number": "EDNS_1884515467",
+        "version": "1.0",
+        "title": "Pipeline Storage Quality",
+        "author": "Morgan Smith",
+        "issued_date": "2023-04-24"
       }
     ]
   },
@@ -322,7 +456,22 @@
     "issued_date": "2024-08-23",
     "version": "1.0",
     "summary": "This executive summary provides an overview of 'Inference Metrics', authored by Logan Wilson and issued on 2024-08-23 (version 1.0). It focuses on latency, availability, and SLAs and developer productivity and operability, and outlines constraints, assumptions, and scope. The analysis draws on subject-matter interviews and surveys, presenting evidence and rationale relevant to our environment. The evaluation identifies bottlenecks and proposes mitigations, with implications for teams across the organization. We recommend targeted optimizations and monitoring, accompanied by clear next steps and success metrics.",
-    "references": []
+    "references": [
+      {
+        "doc_number": "EDNS_3786507793",
+        "version": "3.0",
+        "title": "Indexing Analytics Security",
+        "author": "Xen Thomas",
+        "issued_date": "2020-02-02"
+      },
+      {
+        "doc_number": "EDNS_6643799918",
+        "version": "2.0",
+        "title": "Knowledge Gateway",
+        "author": "Flynn Thomas",
+        "issued_date": "2022-01-10"
+      }
+    ]
   },
   {
     "doc_number": "EDNS_8992584083",
@@ -334,11 +483,31 @@
     "references": [
       {
         "doc_number": "EDNS_9697162498",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Resolver Security Analytics Scaling",
+        "author": "Bailey Khan",
+        "issued_date": "2017-08-27"
       },
       {
         "doc_number": "EDNS_8254014996",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Resolver Pipeline Distributed",
+        "author": "Noa Brown",
+        "issued_date": "2019-10-10"
+      },
+      {
+        "doc_number": "EDNS_1346368081",
+        "version": "1.0",
+        "title": "Indexing Design Gateway Inference",
+        "author": "Taylor Nguyen",
+        "issued_date": "2021-04-15"
+      },
+      {
+        "doc_number": "EDNS_8811131512",
+        "version": "2.0",
+        "title": "Architecture Scaling Knowledge",
+        "author": "Harper Thomas",
+        "issued_date": "2020-06-19"
       }
     ]
   },
@@ -352,23 +521,45 @@
     "references": [
       {
         "doc_number": "EDNS_3433702614",
-        "version": "3.5"
+        "version": "3.5",
+        "title": "Architecture Search Inference",
+        "author": "Quinn Jackson",
+        "issued_date": "2020-12-17"
       },
       {
         "doc_number": "EDNS_5477117096",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Systems Catalog Graph Pipeline",
+        "author": "Noa Nguyen",
+        "issued_date": "2020-02-05"
       },
       {
         "doc_number": "EDNS_0340020184",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Catalog Distributed Indexing Gateway",
+        "author": "Flynn Lopez",
+        "issued_date": "2022-08-13"
       },
       {
         "doc_number": "EDNS_4596383596",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Ingestion Knowledge Pipeline",
+        "author": "Yuri Johnson",
+        "issued_date": "2021-06-20"
       },
       {
         "doc_number": "EDNS_8992584083",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Search Inference Storage Gateway",
+        "author": "Alex Johnson",
+        "issued_date": "2016-02-18"
+      },
+      {
+        "doc_number": "EDNS_1286805859",
+        "version": "2.0",
+        "title": "Service Monitoring Architecture",
+        "author": "Uma Lee",
+        "issued_date": "2022-04-28"
       }
     ]
   },
@@ -382,7 +573,10 @@
     "references": [
       {
         "doc_number": "EDNS_0116814820",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Systems Ingestion",
+        "author": "Noa Jackson",
+        "issued_date": "2017-03-18"
       }
     ]
   },
@@ -396,19 +590,31 @@
     "references": [
       {
         "doc_number": "EDNS_9697162498",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Resolver Security Analytics Scaling",
+        "author": "Bailey Khan",
+        "issued_date": "2017-08-27"
       },
       {
         "doc_number": "EDNS_0294043007",
-        "version": "3.3"
+        "version": "3.3",
+        "title": "Scaling Quality",
+        "author": "Sawyer Thomas",
+        "issued_date": "2016-09-14"
       },
       {
         "doc_number": "EDNS_8254014996",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Resolver Pipeline Distributed",
+        "author": "Noa Brown",
+        "issued_date": "2019-10-10"
       },
       {
         "doc_number": "EDNS_3433702614",
-        "version": "3.5"
+        "version": "3.5",
+        "title": "Architecture Search Inference",
+        "author": "Quinn Jackson",
+        "issued_date": "2020-12-17"
       }
     ]
   },
@@ -422,7 +628,10 @@
     "references": [
       {
         "doc_number": "EDNS_6771672369",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Scaling Security Indexing",
+        "author": "Alex Smith",
+        "issued_date": "2018-04-07"
       }
     ]
   },
@@ -436,7 +645,10 @@
     "references": [
       {
         "doc_number": "EDNS_4596383596",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Ingestion Knowledge Pipeline",
+        "author": "Yuri Johnson",
+        "issued_date": "2021-06-20"
       }
     ]
   },
@@ -450,15 +662,24 @@
     "references": [
       {
         "doc_number": "EDNS_6771672369",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Scaling Security Indexing",
+        "author": "Alex Smith",
+        "issued_date": "2018-04-07"
       },
       {
         "doc_number": "EDNS_6502396423",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Design Scaling Security Analytics",
+        "author": "Taylor Martinez",
+        "issued_date": "2015-12-17"
       },
       {
         "doc_number": "EDNS_4596383596",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Ingestion Knowledge Pipeline",
+        "author": "Yuri Johnson",
+        "issued_date": "2021-06-20"
       }
     ]
   },
@@ -472,15 +693,24 @@
     "references": [
       {
         "doc_number": "EDNS_6502396423",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Design Scaling Security Analytics",
+        "author": "Taylor Martinez",
+        "issued_date": "2015-12-17"
       },
       {
         "doc_number": "EDNS_2027385531",
-        "version": "3.4"
+        "version": "3.4",
+        "title": "Gateway Resolver Pipeline",
+        "author": "Casey Smith",
+        "issued_date": "2020-04-12"
       },
       {
         "doc_number": "EDNS_0116814820",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Systems Ingestion",
+        "author": "Noa Jackson",
+        "issued_date": "2017-03-18"
       }
     ]
   },
@@ -494,23 +724,38 @@
     "references": [
       {
         "doc_number": "EDNS_3433702614",
-        "version": "3.5"
+        "version": "3.5",
+        "title": "Architecture Search Inference",
+        "author": "Quinn Jackson",
+        "issued_date": "2020-12-17"
       },
       {
         "doc_number": "EDNS_1946021320",
-        "version": "2.2"
+        "version": "2.2",
+        "title": "Metrics Quality",
+        "author": "Winter Jackson",
+        "issued_date": "2022-07-12"
       },
       {
         "doc_number": "EDNS_6771672369",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Scaling Security Indexing",
+        "author": "Alex Smith",
+        "issued_date": "2018-04-07"
       },
       {
         "doc_number": "EDNS_3674456530",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Service Graph",
+        "author": "Dana Williams",
+        "issued_date": "2018-04-10"
       },
       {
         "doc_number": "EDNS_8992584083",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Search Inference Storage Gateway",
+        "author": "Alex Johnson",
+        "issued_date": "2016-02-18"
       }
     ]
   },
@@ -533,19 +778,38 @@
     "references": [
       {
         "doc_number": "EDNS_4654383702",
-        "version": "3.4"
+        "version": "3.4",
+        "title": "Service Ingestion Design",
+        "author": "Jules Lopez",
+        "issued_date": "2020-08-22"
       },
       {
         "doc_number": "EDNS_7484815212",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Resolver Graph Catalog",
+        "author": "Sawyer Anderson",
+        "issued_date": "2023-05-29"
       },
       {
         "doc_number": "EDNS_6502396423",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Design Scaling Security Analytics",
+        "author": "Taylor Martinez",
+        "issued_date": "2015-12-17"
       },
       {
         "doc_number": "EDNS_9697162498",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Resolver Security Analytics Scaling",
+        "author": "Bailey Khan",
+        "issued_date": "2017-08-27"
+      },
+      {
+        "doc_number": "EDNS_4121940793",
+        "version": "2.0",
+        "title": "Graph Design Storage Optimization",
+        "author": "Indra Davis",
+        "issued_date": "2017-03-23"
       }
     ]
   },
@@ -559,23 +823,45 @@
     "references": [
       {
         "doc_number": "EDNS_7484815212",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Resolver Graph Catalog",
+        "author": "Sawyer Anderson",
+        "issued_date": "2023-05-29"
       },
       {
         "doc_number": "EDNS_7521046699",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Inference Metrics",
+        "author": "Logan Wilson",
+        "issued_date": "2024-08-23"
       },
       {
         "doc_number": "EDNS_8569469926",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Pipeline Distributed",
+        "author": "Gray Lee",
+        "issued_date": "2019-10-09"
       },
       {
         "doc_number": "EDNS_2027385531",
-        "version": "3.4"
+        "version": "3.4",
+        "title": "Gateway Resolver Pipeline",
+        "author": "Casey Smith",
+        "issued_date": "2020-04-12"
       },
       {
         "doc_number": "EDNS_4596383596",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Ingestion Knowledge Pipeline",
+        "author": "Yuri Johnson",
+        "issued_date": "2021-06-20"
+      },
+      {
+        "doc_number": "EDNS_3741427115",
+        "version": "3.0",
+        "title": "Scaling Ingestion Analytics",
+        "author": "Uma Brown",
+        "issued_date": "2016-08-09"
       }
     ]
   },
@@ -589,19 +875,31 @@
     "references": [
       {
         "doc_number": "EDNS_0146810607",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Catalog Design Metrics Optimization",
+        "author": "Dana Lopez",
+        "issued_date": "2024-09-20"
       },
       {
         "doc_number": "EDNS_1826700757",
-        "version": "1.4"
+        "version": "1.4",
+        "title": "Architecture Monitoring Storage Security",
+        "author": "Parker Lee",
+        "issued_date": "2021-11-08"
       },
       {
         "doc_number": "EDNS_7521046699",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Inference Metrics",
+        "author": "Logan Wilson",
+        "issued_date": "2024-08-23"
       },
       {
         "doc_number": "EDNS_6502396423",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Design Scaling Security Analytics",
+        "author": "Taylor Martinez",
+        "issued_date": "2015-12-17"
       }
     ]
   },
@@ -615,15 +913,24 @@
     "references": [
       {
         "doc_number": "EDNS_1946021320",
-        "version": "2.2"
+        "version": "2.2",
+        "title": "Metrics Quality",
+        "author": "Winter Jackson",
+        "issued_date": "2022-07-12"
       },
       {
         "doc_number": "EDNS_5831316849",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Quality Knowledge",
+        "author": "Riley Khan",
+        "issued_date": "2024-07-28"
       },
       {
         "doc_number": "EDNS_0340020184",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Catalog Distributed Indexing Gateway",
+        "author": "Flynn Lopez",
+        "issued_date": "2022-08-13"
       }
     ]
   },
@@ -637,23 +944,38 @@
     "references": [
       {
         "doc_number": "EDNS_8992584083",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Search Inference Storage Gateway",
+        "author": "Alex Johnson",
+        "issued_date": "2016-02-18"
       },
       {
         "doc_number": "EDNS_2027385531",
-        "version": "3.4"
+        "version": "3.4",
+        "title": "Gateway Resolver Pipeline",
+        "author": "Casey Smith",
+        "issued_date": "2020-04-12"
       },
       {
         "doc_number": "EDNS_8569469926",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Pipeline Distributed",
+        "author": "Gray Lee",
+        "issued_date": "2019-10-09"
       },
       {
         "doc_number": "EDNS_1826700757",
-        "version": "1.4"
+        "version": "1.4",
+        "title": "Architecture Monitoring Storage Security",
+        "author": "Parker Lee",
+        "issued_date": "2021-11-08"
       },
       {
         "doc_number": "EDNS_5552181752",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Scaling Architecture Systems Inference",
+        "author": "Quinn Nguyen",
+        "issued_date": "2022-04-30"
       }
     ]
   },
@@ -667,23 +989,38 @@
     "references": [
       {
         "doc_number": "EDNS_0146810607",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Catalog Design Metrics Optimization",
+        "author": "Dana Lopez",
+        "issued_date": "2024-09-20"
       },
       {
         "doc_number": "EDNS_8569469926",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Pipeline Distributed",
+        "author": "Gray Lee",
+        "issued_date": "2019-10-09"
       },
       {
         "doc_number": "EDNS_5477117096",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Systems Catalog Graph Pipeline",
+        "author": "Noa Nguyen",
+        "issued_date": "2020-02-05"
       },
       {
         "doc_number": "EDNS_0340020184",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Catalog Distributed Indexing Gateway",
+        "author": "Flynn Lopez",
+        "issued_date": "2022-08-13"
       },
       {
         "doc_number": "EDNS_0294043007",
-        "version": "3.3"
+        "version": "3.3",
+        "title": "Scaling Quality",
+        "author": "Sawyer Thomas",
+        "issued_date": "2016-09-14"
       }
     ]
   },
@@ -697,11 +1034,17 @@
     "references": [
       {
         "doc_number": "EDNS_1826700757",
-        "version": "1.4"
+        "version": "1.4",
+        "title": "Architecture Monitoring Storage Security",
+        "author": "Parker Lee",
+        "issued_date": "2021-11-08"
       },
       {
         "doc_number": "EDNS_7521046699",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Inference Metrics",
+        "author": "Logan Wilson",
+        "issued_date": "2024-08-23"
       }
     ]
   },
@@ -715,7 +1058,17 @@
     "references": [
       {
         "doc_number": "EDNS_9648803828",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Systems Monitoring",
+        "author": "Flynn Chen",
+        "issued_date": "2023-08-05"
+      },
+      {
+        "doc_number": "EDNS_8520086088",
+        "version": "1.0",
+        "title": "Knowledge Scaling Metrics",
+        "author": "Zee Wilson",
+        "issued_date": "2023-01-23"
       }
     ]
   },
@@ -729,23 +1082,38 @@
     "references": [
       {
         "doc_number": "EDNS_0146810607",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Catalog Design Metrics Optimization",
+        "author": "Dana Lopez",
+        "issued_date": "2024-09-20"
       },
       {
         "doc_number": "EDNS_0294043007",
-        "version": "3.3"
+        "version": "3.3",
+        "title": "Scaling Quality",
+        "author": "Sawyer Thomas",
+        "issued_date": "2016-09-14"
       },
       {
         "doc_number": "EDNS_1946021320",
-        "version": "2.2"
+        "version": "2.2",
+        "title": "Metrics Quality",
+        "author": "Winter Jackson",
+        "issued_date": "2022-07-12"
       },
       {
         "doc_number": "EDNS_8254014996",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Resolver Pipeline Distributed",
+        "author": "Noa Brown",
+        "issued_date": "2019-10-10"
       },
       {
         "doc_number": "EDNS_5515797969",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Service Graph Scaling",
+        "author": "Sawyer Chen",
+        "issued_date": "2023-09-24"
       }
     ]
   },
@@ -759,23 +1127,38 @@
     "references": [
       {
         "doc_number": "EDNS_1291985808",
-        "version": "3.3"
+        "version": "3.3",
+        "title": "Optimization Privacy",
+        "author": "Dana Lopez",
+        "issued_date": "2015-07-26"
       },
       {
         "doc_number": "EDNS_2027385531",
-        "version": "3.4"
+        "version": "3.4",
+        "title": "Gateway Resolver Pipeline",
+        "author": "Casey Smith",
+        "issued_date": "2020-04-12"
       },
       {
         "doc_number": "EDNS_7099654121",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Distributed Catalog Search Indexing",
+        "author": "Dana Williams",
+        "issued_date": "2015-04-30"
       },
       {
         "doc_number": "EDNS_4099281400",
-        "version": "1.4"
+        "version": "1.4",
+        "title": "Design Distributed",
+        "author": "Winter Wilson",
+        "issued_date": "2025-02-08"
       },
       {
         "doc_number": "EDNS_9697162498",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Resolver Security Analytics Scaling",
+        "author": "Bailey Khan",
+        "issued_date": "2017-08-27"
       }
     ]
   },
@@ -789,23 +1172,38 @@
     "references": [
       {
         "doc_number": "EDNS_0294043007",
-        "version": "3.3"
+        "version": "3.3",
+        "title": "Scaling Quality",
+        "author": "Sawyer Thomas",
+        "issued_date": "2016-09-14"
       },
       {
         "doc_number": "EDNS_1291985808",
-        "version": "3.3"
+        "version": "3.3",
+        "title": "Optimization Privacy",
+        "author": "Dana Lopez",
+        "issued_date": "2015-07-26"
       },
       {
         "doc_number": "EDNS_3433702614",
-        "version": "3.5"
+        "version": "3.5",
+        "title": "Architecture Search Inference",
+        "author": "Quinn Jackson",
+        "issued_date": "2020-12-17"
       },
       {
         "doc_number": "EDNS_8569469926",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Pipeline Distributed",
+        "author": "Gray Lee",
+        "issued_date": "2019-10-09"
       },
       {
         "doc_number": "EDNS_7722384580",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Indexing Search Analytics",
+        "author": "Owen Lopez",
+        "issued_date": "2025-02-15"
       }
     ]
   },
@@ -819,7 +1217,24 @@
     "references": [
       {
         "doc_number": "EDNS_6771672369",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Scaling Security Indexing",
+        "author": "Alex Smith",
+        "issued_date": "2018-04-07"
+      },
+      {
+        "doc_number": "EDNS_4964164641",
+        "version": "1.0",
+        "title": "Scaling Privacy",
+        "author": "Kai Lee",
+        "issued_date": "2016-12-22"
+      },
+      {
+        "doc_number": "EDNS_9352348658",
+        "version": "3.0",
+        "title": "Resolver Gateway Privacy Distributed",
+        "author": "Jules Johnson",
+        "issued_date": "2025-06-21"
       }
     ]
   },
@@ -830,7 +1245,15 @@
     "issued_date": "2017-08-14",
     "version": "3.0",
     "summary": "This executive summary provides an overview of 'Search Catalog', authored by Logan Jackson and issued on 2017-08-14 (version 3.0). It focuses on data quality and lineage and performance tuning and benchmarking, and defines clear objectives and success metrics. The analysis draws on experiments and controlled benchmarks, presenting evidence and rationale relevant to our environment. The evaluation quantifies impact on reliability, cost, and time-to-delivery, with implications for teams across the organization. We recommend governance updates and clear ownership, accompanied by clear next steps and success metrics.",
-    "references": []
+    "references": [
+      {
+        "doc_number": "EDNS_9823697333",
+        "version": "1.0",
+        "title": "Pipeline Indexing Graph",
+        "author": "Emery Khan",
+        "issued_date": "2022-07-01"
+      }
+    ]
   },
   {
     "doc_number": "EDNS_9597255254",
@@ -839,7 +1262,22 @@
     "issued_date": "2022-02-23",
     "version": "1.0",
     "summary": "This executive summary provides an overview of 'Architecture Security', authored by Alex Lee and issued on 2022-02-23 (version 1.0). It focuses on data quality and lineage and latency, availability, and SLAs, and maps dependencies and integration points. The analysis draws on a literature and prior-art review, presenting evidence and rationale relevant to our environment. The evaluation identifies bottlenecks and proposes mitigations, with implications for teams across the organization. We recommend phased rollout with guardrails, accompanied by clear next steps and success metrics.",
-    "references": []
+    "references": [
+      {
+        "doc_number": "EDNS_2018558099",
+        "version": "3.5",
+        "title": "Distributed Analytics Graph Optimization",
+        "author": "Kai Thomas",
+        "issued_date": "2017-10-06"
+      },
+      {
+        "doc_number": "EDNS_3084022689",
+        "version": "1.0",
+        "title": "Search Distributed",
+        "author": "Noa Nguyen",
+        "issued_date": "2025-06-28"
+      }
+    ]
   },
   {
     "doc_number": "EDNS_1613007313",
@@ -851,15 +1289,38 @@
     "references": [
       {
         "doc_number": "EDNS_8254014996",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Resolver Pipeline Distributed",
+        "author": "Noa Brown",
+        "issued_date": "2019-10-10"
       },
       {
         "doc_number": "EDNS_5515797969",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Service Graph Scaling",
+        "author": "Sawyer Chen",
+        "issued_date": "2023-09-24"
       },
       {
         "doc_number": "EDNS_0294043007",
-        "version": "3.3"
+        "version": "3.3",
+        "title": "Scaling Quality",
+        "author": "Sawyer Thomas",
+        "issued_date": "2016-09-14"
+      },
+      {
+        "doc_number": "EDNS_8731645441",
+        "version": "3.0",
+        "title": "Distributed Search Resolver Security",
+        "author": "Noa Jackson",
+        "issued_date": "2021-06-28"
+      },
+      {
+        "doc_number": "EDNS_3348603956",
+        "version": "2.5",
+        "title": "Gateway Inference Service",
+        "author": "Val Wilson",
+        "issued_date": "2020-07-14"
       }
     ]
   },
@@ -873,15 +1334,24 @@
     "references": [
       {
         "doc_number": "EDNS_3674456530",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Service Graph",
+        "author": "Dana Williams",
+        "issued_date": "2018-04-10"
       },
       {
         "doc_number": "EDNS_7754035383",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Gateway Security",
+        "author": "Jules Harris",
+        "issued_date": "2017-03-25"
       },
       {
         "doc_number": "EDNS_0294043007",
-        "version": "3.3"
+        "version": "3.3",
+        "title": "Scaling Quality",
+        "author": "Sawyer Thomas",
+        "issued_date": "2016-09-14"
       }
     ]
   },
@@ -895,23 +1365,52 @@
     "references": [
       {
         "doc_number": "EDNS_0340020184",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Catalog Distributed Indexing Gateway",
+        "author": "Flynn Lopez",
+        "issued_date": "2022-08-13"
       },
       {
         "doc_number": "EDNS_7484815212",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Resolver Graph Catalog",
+        "author": "Sawyer Anderson",
+        "issued_date": "2023-05-29"
       },
       {
         "doc_number": "EDNS_7075214789",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Security Distributed",
+        "author": "Logan Jackson",
+        "issued_date": "2016-01-29"
       },
       {
         "doc_number": "EDNS_5831316849",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Quality Knowledge",
+        "author": "Riley Khan",
+        "issued_date": "2024-07-28"
       },
       {
         "doc_number": "EDNS_8254014996",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Resolver Pipeline Distributed",
+        "author": "Noa Brown",
+        "issued_date": "2019-10-10"
+      },
+      {
+        "doc_number": "EDNS_5456122796",
+        "version": "2.0",
+        "title": "Analytics Storage",
+        "author": "Harper Johnson",
+        "issued_date": "2018-12-05"
+      },
+      {
+        "doc_number": "EDNS_4649468024",
+        "version": "3.0",
+        "title": "Scaling Metrics",
+        "author": "Noa Brown",
+        "issued_date": "2024-09-17"
       }
     ]
   },
@@ -925,19 +1424,31 @@
     "references": [
       {
         "doc_number": "EDNS_1826700757",
-        "version": "1.4"
+        "version": "1.4",
+        "title": "Architecture Monitoring Storage Security",
+        "author": "Parker Lee",
+        "issued_date": "2021-11-08"
       },
       {
         "doc_number": "EDNS_7722384580",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Indexing Search Analytics",
+        "author": "Owen Lopez",
+        "issued_date": "2025-02-15"
       },
       {
         "doc_number": "EDNS_0146810607",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Catalog Design Metrics Optimization",
+        "author": "Dana Lopez",
+        "issued_date": "2024-09-20"
       },
       {
         "doc_number": "EDNS_1380474451",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Graph Gateway Optimization",
+        "author": "Indra Nguyen",
+        "issued_date": "2020-11-04"
       }
     ]
   },
@@ -951,7 +1462,10 @@
     "references": [
       {
         "doc_number": "EDNS_9597255254",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Architecture Security",
+        "author": "Alex Lee",
+        "issued_date": "2022-02-23"
       }
     ]
   },
@@ -965,23 +1479,38 @@
     "references": [
       {
         "doc_number": "EDNS_5477117096",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Systems Catalog Graph Pipeline",
+        "author": "Noa Nguyen",
+        "issued_date": "2020-02-05"
       },
       {
         "doc_number": "EDNS_0340020184",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Catalog Distributed Indexing Gateway",
+        "author": "Flynn Lopez",
+        "issued_date": "2022-08-13"
       },
       {
         "doc_number": "EDNS_3433702614",
-        "version": "3.5"
+        "version": "3.5",
+        "title": "Architecture Search Inference",
+        "author": "Quinn Jackson",
+        "issued_date": "2020-12-17"
       },
       {
         "doc_number": "EDNS_9597255254",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Architecture Security",
+        "author": "Alex Lee",
+        "issued_date": "2022-02-23"
       },
       {
         "doc_number": "EDNS_6502396423",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Design Scaling Security Analytics",
+        "author": "Taylor Martinez",
+        "issued_date": "2015-12-17"
       }
     ]
   },
@@ -1004,7 +1533,10 @@
     "references": [
       {
         "doc_number": "EDNS_9648803828",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Systems Monitoring",
+        "author": "Flynn Chen",
+        "issued_date": "2023-08-05"
       }
     ]
   },
@@ -1018,15 +1550,31 @@
     "references": [
       {
         "doc_number": "EDNS_3674456530",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Service Graph",
+        "author": "Dana Williams",
+        "issued_date": "2018-04-10"
       },
       {
         "doc_number": "EDNS_0340020184",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Catalog Distributed Indexing Gateway",
+        "author": "Flynn Lopez",
+        "issued_date": "2022-08-13"
       },
       {
         "doc_number": "EDNS_2777844064",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Security Service Ingestion Analytics",
+        "author": "Xen Johnson",
+        "issued_date": "2015-07-08"
+      },
+      {
+        "doc_number": "EDNS_2146212015",
+        "version": "1.2",
+        "title": "Ingestion Privacy Scaling Service",
+        "author": "Flynn Jackson",
+        "issued_date": "2025-02-27"
       }
     ]
   },
@@ -1058,19 +1606,45 @@
     "references": [
       {
         "doc_number": "EDNS_8767077440",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Storage Service Knowledge",
+        "author": "Quinn Chen",
+        "issued_date": "2023-04-24"
       },
       {
         "doc_number": "EDNS_2410784885",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Resolver Search",
+        "author": "Owen White",
+        "issued_date": "2016-02-21"
       },
       {
         "doc_number": "EDNS_4888009134",
-        "version": "2.4"
+        "version": "2.4",
+        "title": "Knowledge Distributed Catalog Search",
+        "author": "Casey White",
+        "issued_date": "2020-05-18"
       },
       {
         "doc_number": "EDNS_1826700757",
-        "version": "1.4"
+        "version": "1.4",
+        "title": "Architecture Monitoring Storage Security",
+        "author": "Parker Lee",
+        "issued_date": "2021-11-08"
+      },
+      {
+        "doc_number": "EDNS_4127172122",
+        "version": "1.0",
+        "title": "Storage Analytics Optimization Gateway",
+        "author": "Uma Nguyen",
+        "issued_date": "2017-05-04"
+      },
+      {
+        "doc_number": "EDNS_0918208128",
+        "version": "2.0",
+        "title": "Systems Analytics Indexing Ingestion",
+        "author": "Alex Johnson",
+        "issued_date": "2017-05-27"
       }
     ]
   },
@@ -1084,15 +1658,24 @@
     "references": [
       {
         "doc_number": "EDNS_7075214789",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Security Distributed",
+        "author": "Logan Jackson",
+        "issued_date": "2016-01-29"
       },
       {
         "doc_number": "EDNS_8767077440",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Storage Service Knowledge",
+        "author": "Quinn Chen",
+        "issued_date": "2023-04-24"
       },
       {
         "doc_number": "EDNS_9697162498",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Resolver Security Analytics Scaling",
+        "author": "Bailey Khan",
+        "issued_date": "2017-08-27"
       }
     ]
   },
@@ -1106,15 +1689,38 @@
     "references": [
       {
         "doc_number": "EDNS_3674456530",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Service Graph",
+        "author": "Dana Williams",
+        "issued_date": "2018-04-10"
       },
       {
         "doc_number": "EDNS_2365908776",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Monitoring Systems Indexing",
+        "author": "Winter Johnson",
+        "issued_date": "2023-07-07"
       },
       {
         "doc_number": "EDNS_3433702614",
-        "version": "3.5"
+        "version": "3.5",
+        "title": "Architecture Search Inference",
+        "author": "Quinn Jackson",
+        "issued_date": "2020-12-17"
+      },
+      {
+        "doc_number": "EDNS_1000837783",
+        "version": "1.0",
+        "title": "Quality Distributed",
+        "author": "Gray Harris",
+        "issued_date": "2015-06-22"
+      },
+      {
+        "doc_number": "EDNS_3173663517",
+        "version": "1.2",
+        "title": "Scaling Quality Graph Security",
+        "author": "Zee Garc\u00eda",
+        "issued_date": "2016-08-12"
       }
     ]
   },
@@ -1137,19 +1743,31 @@
     "references": [
       {
         "doc_number": "EDNS_2888359527",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Design Monitoring",
+        "author": "Indra Harris",
+        "issued_date": "2024-05-05"
       },
       {
         "doc_number": "EDNS_9697162498",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Resolver Security Analytics Scaling",
+        "author": "Bailey Khan",
+        "issued_date": "2017-08-27"
       },
       {
         "doc_number": "EDNS_8808351257",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Quality Security Ingestion Resolver",
+        "author": "Uma Kim",
+        "issued_date": "2022-06-10"
       },
       {
         "doc_number": "EDNS_1613007313",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Analytics Indexing Service",
+        "author": "Kai Chen",
+        "issued_date": "2021-12-26"
       }
     ]
   },
@@ -1163,23 +1781,45 @@
     "references": [
       {
         "doc_number": "EDNS_9943833365",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Pipeline Privacy Analytics",
+        "author": "Taylor Smith",
+        "issued_date": "2022-01-22"
       },
       {
         "doc_number": "EDNS_2802157292",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Pipeline Optimization",
+        "author": "Winter Davis",
+        "issued_date": "2015-07-26"
       },
       {
         "doc_number": "EDNS_4163494330",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Ingestion Security",
+        "author": "Winter Jackson",
+        "issued_date": "2021-03-15"
       },
       {
         "doc_number": "EDNS_2410784885",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Resolver Search",
+        "author": "Owen White",
+        "issued_date": "2016-02-21"
       },
       {
         "doc_number": "EDNS_2888359527",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Design Monitoring",
+        "author": "Indra Harris",
+        "issued_date": "2024-05-05"
+      },
+      {
+        "doc_number": "EDNS_8365544963",
+        "version": "2.0",
+        "title": "Metrics Pipeline",
+        "author": "Zee Garc\u00eda",
+        "issued_date": "2022-01-15"
       }
     ]
   },
@@ -1193,19 +1833,31 @@
     "references": [
       {
         "doc_number": "EDNS_7521046699",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Inference Metrics",
+        "author": "Logan Wilson",
+        "issued_date": "2024-08-23"
       },
       {
         "doc_number": "EDNS_3674456530",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Service Graph",
+        "author": "Dana Williams",
+        "issued_date": "2018-04-10"
       },
       {
         "doc_number": "EDNS_5552181752",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Scaling Architecture Systems Inference",
+        "author": "Quinn Nguyen",
+        "issued_date": "2022-04-30"
       },
       {
         "doc_number": "EDNS_5171845899",
-        "version": "2.3"
+        "version": "2.3",
+        "title": "Systems Indexing Graph",
+        "author": "Zee Kim",
+        "issued_date": "2020-05-06"
       }
     ]
   },
@@ -1219,23 +1871,52 @@
     "references": [
       {
         "doc_number": "EDNS_1459951956",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Design Privacy",
+        "author": "Morgan Williams",
+        "issued_date": "2025-02-13"
       },
       {
         "doc_number": "EDNS_3674456530",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Service Graph",
+        "author": "Dana Williams",
+        "issued_date": "2018-04-10"
       },
       {
         "doc_number": "EDNS_0146810607",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Catalog Design Metrics Optimization",
+        "author": "Dana Lopez",
+        "issued_date": "2024-09-20"
       },
       {
         "doc_number": "EDNS_1826700757",
-        "version": "1.4"
+        "version": "1.4",
+        "title": "Architecture Monitoring Storage Security",
+        "author": "Parker Lee",
+        "issued_date": "2021-11-08"
       },
       {
         "doc_number": "EDNS_5552181752",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Scaling Architecture Systems Inference",
+        "author": "Quinn Nguyen",
+        "issued_date": "2022-04-30"
+      },
+      {
+        "doc_number": "EDNS_7958169121",
+        "version": "2.0",
+        "title": "Privacy Security Gateway Monitoring",
+        "author": "Bailey Smith",
+        "issued_date": "2022-06-29"
+      },
+      {
+        "doc_number": "EDNS_0734178566",
+        "version": "1.0",
+        "title": "Monitoring Systems",
+        "author": "Val Anderson",
+        "issued_date": "2024-12-06"
       }
     ]
   },
@@ -1249,19 +1930,31 @@
     "references": [
       {
         "doc_number": "EDNS_2802157292",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Pipeline Optimization",
+        "author": "Winter Davis",
+        "issued_date": "2015-07-26"
       },
       {
         "doc_number": "EDNS_0294043007",
-        "version": "3.3"
+        "version": "3.3",
+        "title": "Scaling Quality",
+        "author": "Sawyer Thomas",
+        "issued_date": "2016-09-14"
       },
       {
         "doc_number": "EDNS_7042916061",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Ingestion Resolver Indexing Monitoring",
+        "author": "Flynn Patel",
+        "issued_date": "2025-05-02"
       },
       {
         "doc_number": "EDNS_9597255254",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Architecture Security",
+        "author": "Alex Lee",
+        "issued_date": "2022-02-23"
       }
     ]
   },
@@ -1275,11 +1968,24 @@
     "references": [
       {
         "doc_number": "EDNS_4357887019",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Metrics Pipeline Storage Architecture",
+        "author": "Jules Martinez",
+        "issued_date": "2021-04-21"
       },
       {
         "doc_number": "EDNS_8910388247",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Privacy Indexing Metrics",
+        "author": "Gray Patel",
+        "issued_date": "2024-02-23"
+      },
+      {
+        "doc_number": "EDNS_4951526560",
+        "version": "2.0",
+        "title": "Analytics Privacy Distributed",
+        "author": "Winter Lopez",
+        "issued_date": "2020-07-25"
       }
     ]
   },
@@ -1293,23 +1999,38 @@
     "references": [
       {
         "doc_number": "EDNS_2027385531",
-        "version": "3.4"
+        "version": "3.4",
+        "title": "Gateway Resolver Pipeline",
+        "author": "Casey Smith",
+        "issued_date": "2020-04-12"
       },
       {
         "doc_number": "EDNS_5552181752",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Scaling Architecture Systems Inference",
+        "author": "Quinn Nguyen",
+        "issued_date": "2022-04-30"
       },
       {
         "doc_number": "EDNS_2365908776",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Monitoring Systems Indexing",
+        "author": "Winter Johnson",
+        "issued_date": "2023-07-07"
       },
       {
         "doc_number": "EDNS_8239086064",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Gateway Indexing",
+        "author": "Xen Davis",
+        "issued_date": "2015-12-08"
       },
       {
         "doc_number": "EDNS_0146810607",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Catalog Design Metrics Optimization",
+        "author": "Dana Lopez",
+        "issued_date": "2024-09-20"
       }
     ]
   },
@@ -1323,15 +2044,31 @@
     "references": [
       {
         "doc_number": "EDNS_5515797969",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Service Graph Scaling",
+        "author": "Sawyer Chen",
+        "issued_date": "2023-09-24"
       },
       {
         "doc_number": "EDNS_5171845899",
-        "version": "2.3"
+        "version": "2.3",
+        "title": "Systems Indexing Graph",
+        "author": "Zee Kim",
+        "issued_date": "2020-05-06"
       },
       {
         "doc_number": "EDNS_3433702614",
-        "version": "3.5"
+        "version": "3.5",
+        "title": "Architecture Search Inference",
+        "author": "Quinn Jackson",
+        "issued_date": "2020-12-17"
+      },
+      {
+        "doc_number": "EDNS_5261676537",
+        "version": "1.0",
+        "title": "Gateway Knowledge",
+        "author": "Owen Wilson",
+        "issued_date": "2018-08-20"
       }
     ]
   },
@@ -1345,15 +2082,24 @@
     "references": [
       {
         "doc_number": "EDNS_7042916061",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Ingestion Resolver Indexing Monitoring",
+        "author": "Flynn Patel",
+        "issued_date": "2025-05-02"
       },
       {
         "doc_number": "EDNS_6963076594",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Search Catalog Monitoring",
+        "author": "Alex White",
+        "issued_date": "2024-02-16"
       },
       {
         "doc_number": "EDNS_8569469926",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Pipeline Distributed",
+        "author": "Gray Lee",
+        "issued_date": "2019-10-09"
       }
     ]
   },
@@ -1376,15 +2122,24 @@
     "references": [
       {
         "doc_number": "EDNS_3920496238",
-        "version": "2.5"
+        "version": "2.5",
+        "title": "Gateway Security",
+        "author": "Dana Jackson",
+        "issued_date": "2025-02-03"
       },
       {
         "doc_number": "EDNS_0340020184",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Catalog Distributed Indexing Gateway",
+        "author": "Flynn Lopez",
+        "issued_date": "2022-08-13"
       },
       {
         "doc_number": "EDNS_0921261677",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Scaling Systems Design",
+        "author": "Jules Thomas",
+        "issued_date": "2017-05-03"
       }
     ]
   },
@@ -1398,7 +2153,10 @@
     "references": [
       {
         "doc_number": "EDNS_8456073754",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Systems Graph Architecture",
+        "author": "Logan Smith",
+        "issued_date": "2022-08-16"
       }
     ]
   },
@@ -1412,11 +2170,17 @@
     "references": [
       {
         "doc_number": "EDNS_4654383702",
-        "version": "3.4"
+        "version": "3.4",
+        "title": "Service Ingestion Design",
+        "author": "Jules Lopez",
+        "issued_date": "2020-08-22"
       },
       {
         "doc_number": "EDNS_4596383596",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Ingestion Knowledge Pipeline",
+        "author": "Yuri Johnson",
+        "issued_date": "2021-06-20"
       }
     ]
   },
@@ -1439,11 +2203,17 @@
     "references": [
       {
         "doc_number": "EDNS_3920496238",
-        "version": "2.5"
+        "version": "2.5",
+        "title": "Gateway Security",
+        "author": "Dana Jackson",
+        "issued_date": "2025-02-03"
       },
       {
         "doc_number": "EDNS_5515797969",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Service Graph Scaling",
+        "author": "Sawyer Chen",
+        "issued_date": "2023-09-24"
       }
     ]
   },
@@ -1457,23 +2227,45 @@
     "references": [
       {
         "doc_number": "EDNS_8767077440",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Storage Service Knowledge",
+        "author": "Quinn Chen",
+        "issued_date": "2023-04-24"
       },
       {
         "doc_number": "EDNS_4357887019",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Metrics Pipeline Storage Architecture",
+        "author": "Jules Martinez",
+        "issued_date": "2021-04-21"
       },
       {
         "doc_number": "EDNS_1787015616",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Monitoring Knowledge Metrics",
+        "author": "Jules Chen",
+        "issued_date": "2016-05-14"
       },
       {
         "doc_number": "EDNS_7075214789",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Security Distributed",
+        "author": "Logan Jackson",
+        "issued_date": "2016-01-29"
       },
       {
         "doc_number": "EDNS_8254014996",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Resolver Pipeline Distributed",
+        "author": "Noa Brown",
+        "issued_date": "2019-10-10"
+      },
+      {
+        "doc_number": "EDNS_0754131305",
+        "version": "3.0",
+        "title": "Design Catalog Security",
+        "author": "Riley Khan",
+        "issued_date": "2024-12-03"
       }
     ]
   },
@@ -1487,15 +2279,24 @@
     "references": [
       {
         "doc_number": "EDNS_5477117096",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Systems Catalog Graph Pipeline",
+        "author": "Noa Nguyen",
+        "issued_date": "2020-02-05"
       },
       {
         "doc_number": "EDNS_7431015196",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Gateway Inference",
+        "author": "Logan Lopez",
+        "issued_date": "2025-03-31"
       },
       {
         "doc_number": "EDNS_8992584083",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Search Inference Storage Gateway",
+        "author": "Alex Johnson",
+        "issued_date": "2016-02-18"
       }
     ]
   },
@@ -1518,15 +2319,38 @@
     "references": [
       {
         "doc_number": "EDNS_5441961020",
-        "version": "2.5"
+        "version": "2.5",
+        "title": "Search Systems",
+        "author": "Flynn Jackson",
+        "issued_date": "2015-06-18"
       },
       {
         "doc_number": "EDNS_8239086064",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Gateway Indexing",
+        "author": "Xen Davis",
+        "issued_date": "2015-12-08"
       },
       {
         "doc_number": "EDNS_9202949178",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Inference Systems Storage",
+        "author": "Gray Johnson",
+        "issued_date": "2022-07-21"
+      },
+      {
+        "doc_number": "EDNS_5475612666",
+        "version": "2.0",
+        "title": "Quality Ingestion Distributed Catalog",
+        "author": "Riley Johnson",
+        "issued_date": "2022-10-24"
+      },
+      {
+        "doc_number": "EDNS_8688330082",
+        "version": "1.5",
+        "title": "Knowledge Storage Metrics",
+        "author": "Casey Kim",
+        "issued_date": "2016-04-13"
       }
     ]
   },
@@ -1540,15 +2364,31 @@
     "references": [
       {
         "doc_number": "EDNS_1826700757",
-        "version": "1.4"
+        "version": "1.4",
+        "title": "Architecture Monitoring Storage Security",
+        "author": "Parker Lee",
+        "issued_date": "2021-11-08"
       },
       {
         "doc_number": "EDNS_4099281400",
-        "version": "1.4"
+        "version": "1.4",
+        "title": "Design Distributed",
+        "author": "Winter Wilson",
+        "issued_date": "2025-02-08"
       },
       {
         "doc_number": "EDNS_2794105945",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Optimization Scaling Systems",
+        "author": "Casey Williams",
+        "issued_date": "2023-01-04"
+      },
+      {
+        "doc_number": "EDNS_2214634256",
+        "version": "1.4",
+        "title": "Monitoring Graph",
+        "author": "Taylor Garc\u00eda",
+        "issued_date": "2017-06-05"
       }
     ]
   },
@@ -1562,23 +2402,38 @@
     "references": [
       {
         "doc_number": "EDNS_1946021320",
-        "version": "2.2"
+        "version": "2.2",
+        "title": "Metrics Quality",
+        "author": "Winter Jackson",
+        "issued_date": "2022-07-12"
       },
       {
         "doc_number": "EDNS_7521046699",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Inference Metrics",
+        "author": "Logan Wilson",
+        "issued_date": "2024-08-23"
       },
       {
         "doc_number": "EDNS_7754035383",
-        "version": "3.0"
+        "version": "3.0",
+        "title": "Gateway Security",
+        "author": "Jules Harris",
+        "issued_date": "2017-03-25"
       },
       {
         "doc_number": "EDNS_7226019118",
-        "version": "2.0"
+        "version": "2.0",
+        "title": "Graph Privacy",
+        "author": "Taylor Williams",
+        "issued_date": "2019-05-03"
       },
       {
         "doc_number": "EDNS_9697162498",
-        "version": "1.0"
+        "version": "1.0",
+        "title": "Resolver Security Analytics Scaling",
+        "author": "Bailey Khan",
+        "issued_date": "2017-08-27"
       }
     ]
   }

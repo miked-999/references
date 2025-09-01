@@ -15,7 +15,7 @@ from typing import Dict, Iterable, List, Tuple, Optional
 
 from sqlmodel import Session, select
 
-from app.models import Report, ReportVersion, VersionReference
+from app.models import Report, ReportVersion, VersionReference, ReferenceDetail
 
 
 def _parse_date(s: str) -> date | None:
@@ -63,6 +63,7 @@ def import_reports(records: Iterable[dict], session: Session, truncate: bool = F
     Returns (versions_count, references_count).
     """
     if truncate:
+        session.query(ReferenceDetail).delete()
         session.query(VersionReference).delete()
         session.query(ReportVersion).delete()
         session.query(Report).delete()
@@ -124,6 +125,7 @@ def import_reports(records: Iterable[dict], session: Session, truncate: bool = F
 
     # Second pass: references
     session.query(VersionReference).delete()
+    session.query(ReferenceDetail).delete()
     session.commit()
 
     refs_added = 0
@@ -137,9 +139,22 @@ def import_reports(records: Iterable[dict], session: Session, truncate: bool = F
             # Support old string format (doc only) by resolving to latest known version for that doc
             ref_doc = None
             ref_ver = None
+            ref_title = None
+            ref_author = None
+            ref_issued_date = None
+            is_external = False
             if isinstance(ref, dict):
-                ref_doc = ref.get("doc_number") or ref.get("doc")
-                ref_ver = _normalize_version(ref.get("version")) if ("version" in ref) else None
+                if ref.get("external"):
+                    is_external = True
+                    ref_title = ref.get("external")
+                else:
+                    ref_doc = ref.get("doc_number") or ref.get("doc")
+                    ref_ver = _normalize_version(ref.get("version")) if ("version" in ref) else None
+                    ref_title = ref.get("title")
+                    ref_author = ref.get("author")
+                    iv = ref.get("issued_date")
+                    if isinstance(iv, str):
+                        ref_issued_date = _parse_date(iv)
             elif isinstance(ref, str):
                 ref_doc = ref if ref.startswith("EDNS_") else None
                 # choose highest version we have for that doc
@@ -147,6 +162,17 @@ def import_reports(records: Iterable[dict], session: Session, truncate: bool = F
                     candidates = [k for k in key_to_version.keys() if k[0] == ref_doc]
                     if candidates:
                         ref_ver = max((v for _, v in candidates), key=_version_key)
+            # Always persist a ReferenceDetail for visibility
+            session.add(ReferenceDetail(
+                source_version_id=src_ver.id,
+                ref_doc_number=ref_doc,
+                ref_version=ref_ver,
+                ref_title=ref_title,
+                ref_author=ref_author,
+                ref_issued_date=ref_issued_date,
+                is_external=is_external,
+            ))
+            # If we don't have a proper target, skip creating a graph edge
             if not ref_doc or ref_ver is None:
                 continue
             tgt_ver = key_to_version.get((ref_doc, ref_ver))

@@ -149,7 +149,21 @@ def build_dataset(n: int, external_ref_ratio: float = 0.0) -> list[dict]:
         if prior:
             k = random.randint(0, min(5, len(prior)))
             picked = random.sample(prior, k=k)
-            report["references"] = [ {"doc_number": dn, "version": ver} for (dn, ver) in picked ]
+            # Build rich reference objects including key metadata
+            lookup = {(d["doc_number"], d["version"]): d for d in rng_docs}
+            rich_refs = []
+            for (dn, ver) in picked:
+                target = lookup.get((dn, ver))
+                if not target:
+                    continue
+                rich_refs.append({
+                    "doc_number": dn,
+                    "version": ver,
+                    "title": target.get("title"),
+                    "author": target.get("author"),
+                    "issued_date": target.get("issued_date"),
+                })
+            report["references"] = rich_refs
 
         # Optionally sprinkle in a few external refs
         if external_ref_ratio > 0 and random.random() < external_ref_ratio:

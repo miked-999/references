@@ -38,3 +38,21 @@ class VersionReference(SQLModel, table=True):
     id: Optional[int] = Field(default=None, primary_key=True)
     source_version_id: int = Field(foreign_key="reportversion.id", index=True)
     target_version_id: int = Field(foreign_key="reportversion.id", index=True)
+
+
+class ReferenceDetail(SQLModel, table=True):
+    """Denormalized reference metadata captured during import.
+
+    Stores outbound references for a source ReportVersion, including basic
+    fields for the referenced item even if it does not exist as a ReportVersion
+    in the database.
+    """
+
+    id: Optional[int] = Field(default=None, primary_key=True)
+    source_version_id: int = Field(foreign_key="reportversion.id", index=True)
+    ref_doc_number: Optional[str] = Field(default=None, index=True)
+    ref_version: Optional[str] = Field(default=None, index=True)
+    ref_title: Optional[str] = Field(default=None)
+    ref_author: Optional[str] = Field(default=None)
+    ref_issued_date: Optional[date] = Field(default=None)
+    is_external: bool = Field(default=False, index=True)

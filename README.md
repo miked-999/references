@@ -44,13 +44,13 @@ Minimal internal web app to visualize relationships between papers (like Connect
 Create a JSON dataset of internal reports matching the EDNS schema:
 
 - Fields per report version:
-  - `doc_number` (EDNS_XXXXXXXXXX)
+  - `doc_number` (string; organization-specific identifier)
   - `title`, `author`, `issued_date` (YYYY-MM-DD)
   - `version` (string): issued versions are `X.0` (e.g., `1.0`, `2.0`), drafts may be `X.Y` (e.g., `1.1`, `2.4`)
   - `summary` (string)
   - `references` (list) where each item is either:
-    - `{ "doc_number": "EDNS_...", "version": N }` referencing a specific report version, or
-    - `{ "external": "URL:..." | "STD:..." | "DOI:..." }` which is ignored by importer
+    - Rich ref object (recommended): `{ "doc_number": "EDNS_...", "version": "X.Y", "title": "...", "author": "...", "issued_date": "YYYY-MM-DD" }`
+    - External ref: `{ "external": "URL:..." | "STD:..." | "DOI:..." }` (ignored by importer)
 
 Commands:
 
@@ -63,6 +63,12 @@ python3 -m scripts.generate_reports_json -n 50 -o data/custom.json --external-ra
 ```
 
 You can later import this JSON into the app by mapping fields to the database schema.
+
+Enrich references in an existing dataset (add title/author/issued_date to each reference):
+
+```bash
+python3 -m scripts.enrich_references_json -i data/reports.json
+```
 
 ## Import JSON into DB
 
@@ -84,7 +90,8 @@ Notes:
   - `report` holds unique `doc_number`
   - `reportversion` holds each version’s metadata
   - references link `reportversion -> reportversion`
-- The importer accepts the new reference format. Legacy string refs (`"EDNS_..."`) are resolved to the highest known version of that doc.
+- The importer accepts rich reference objects but only requires `doc_number` and `version`; extra metadata is ignored on import.
+- Legacy string refs (`"EDNS_..."`) are resolved to the highest known version of that doc if no version is included.
 - `/api/graph` returns one node per report version with `id = "<doc_number>#v<version>"`, plus fields `doc_number`, `version`, `title`, etc.
 - Version numbers are strings. If migrating from older datasets with integer versions, the importer normalizes them to `X.0`.
 
@@ -122,3 +129,4 @@ Notes:
 - Architecture: `docs/ARCHITECTURE.md`
 - Data model: `docs/DATA_MODEL.md`
 - Operations & common tasks: `docs/OPERATIONS.md`
+- JSON Schema: `schemas/reports.schema.json`

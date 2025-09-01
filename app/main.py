@@ -17,6 +17,7 @@ from starlette.staticfiles import StaticFiles
 from app.db import init_db
 from app.routers import graph
 from app.routers import admin
+from app.routers import references
 
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -44,6 +45,7 @@ def on_startup():
 # API routers
 app.include_router(graph.router)
 app.include_router(admin.router)
+app.include_router(references.router)
 
 
 # Static files and index

@@ -29,12 +29,19 @@ def append_reports(path: Path, count: int, external_ratio: float = 0.0, seed: Op
     existing_docs = {item.get("doc_number") for item in data if item.get("doc_number")}
 
     # Pool of available (doc_number, version) for references, growing as we add
-    prior: List[Tuple[str, int]] = []
+    # Also build a lookup to enrich reference metadata
+    prior: List[Tuple[str, str]] = []
+    lookup = {}
     for item in data:
         dn = item.get("doc_number")
         ver = str(item.get("version") or "1.0")
         if dn:
             prior.append((dn, ver))
+            lookup[(dn, ver)] = {
+                "title": item.get("title"),
+                "author": item.get("author"),
+                "issued_date": item.get("issued_date"),
+            }
 
     new_items: List[dict] = []
     for _ in range(count):
@@ -53,7 +60,15 @@ def append_reports(path: Path, count: int, external_ratio: float = 0.0, seed: Op
         if prior:
             k = random.randint(0, min(5, len(prior)))
             picks = random.sample(prior, k=k)
-            refs.extend({"doc_number": d, "version": v} for d, v in picks)
+            for d, v in picks:
+                meta = lookup.get((d, v), {})
+                refs.append({
+                    "doc_number": d,
+                    "version": v,
+                    "title": meta.get("title"),
+                    "author": meta.get("author"),
+                    "issued_date": meta.get("issued_date"),
+                })
         # optionally add a couple external refs
         if external_ratio > 0 and random.random() < external_ratio:
             for _ in range(random.randint(1, 2)):
@@ -70,6 +85,11 @@ def append_reports(path: Path, count: int, external_ratio: float = 0.0, seed: Op
         }
         new_items.append(item)
         prior.append((dn, version))
+        lookup[(dn, version)] = {
+            "title": title,
+            "author": author,
+            "issued_date": issued,
+        }
 
     data.extend(new_items)
     path.parent.mkdir(parents=True, exist_ok=True)
