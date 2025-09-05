@@ -1,0 +1,78 @@
+import argparse
+import json
+from pathlib import Path
+from typing import Dict, List
+
+from scripts.utils.text_extract import (
+    find_references_section,
+    iter_files,
+    join_pages,
+    load_docx_text,
+    load_pdf_text,
+)
+from scripts.utils.ref_parse import parse_references
+
+
+def extract_from_file(path: Path) -> Dict:
+    warnings: List[str] = []
+    lines: List[str] = []
+    method = "regex"
+
+    if path.suffix.lower() == ".pdf":
+        pages = load_pdf_text(path)
+        lines = join_pages(pages)
+    elif path.suffix.lower() == ".docx":
+        lines = load_docx_text(path)
+    else:
+        return {
+            "file": str(path),
+            "method": method,
+            "error": f"Unsupported file type: {path.suffix}",
+        }
+
+    idx, tail, warns = find_references_section(lines)
+    warnings.extend(warns)
+    if idx is None:
+        return {
+            "file": str(path),
+            "method": method,
+            "warnings": warnings,
+            "references": [],
+        }
+
+    refs = parse_references(tail)
+    # Basic quality checks
+    if not refs:
+        warnings.append("No references parsed after heading")
+    return {
+        "file": str(path),
+        "method": method,
+        "warnings": warnings,
+        "references": [r.to_dict() for r in refs],
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Extract references using regex/NLP heuristics")
+    parser.add_argument("input", type=Path, help="PDF/DOCX file or directory to scan")
+    parser.add_argument("-o", "--out", type=Path, default=None, help="Write JSON to file")
+    args = parser.parse_args()
+
+    results: List[Dict] = []
+    for p in iter_files(args.input):
+        try:
+            results.append(extract_from_file(p))
+        except Exception as e:
+            results.append({"file": str(p), "method": "regex", "error": str(e)})
+
+    if args.out:
+        args.out.parent.mkdir(parents=True, exist_ok=True)
+        with open(args.out, "w", encoding="utf-8") as f:
+            json.dump(results, f, indent=2)
+    else:
+        print(json.dumps(results, indent=2))
+
+
+if __name__ == "__main__":
+    main()
+

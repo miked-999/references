@@ -1,0 +1,532 @@
+{
+  "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-2---generic-site-characteristics-v2-public-issue-clean.pdf",
+  "method": "regex",
+  "warnings": [],
+  "references": [
+    {
+      "index": 1,
+      "raw": "Rolls-Royce SMR Limited, SMR0001535 Issue 2, \u201cRR SMR GB Generic Site Envelope,\u201d June 2023.",
+      "primary_id": "SMR0001535",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRR SMR GB Generic Site Envelope \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 2,
+      "raw": "Office for Nuclear Regulation, \u201cNew Nuclear Power Plants: Generic Design Assessment Technical Guidance, ONR-GDA-GD-007 Revision 0,\u201d Office for Nuclear Regulation, Bootle, United Kingdom, 2019.",
+      "primary_id": "ONR-GDA-GD-007",
+      "alt_ids": [],
+      "title": "Office for Nuclear Regulation \u201cNew Nuclear Power Plants Generic Design Assessment Technical Guidance Revision 0 \u201d Office for Nuclear Regulation Bootle United Kingdom 2019",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 3,
+      "raw": "Environment Agency, Natural Resources Wales and the Office for Nuclear Regulation, \u201cNew nuclear power plants: Generic Design Assessment guidance for Requesting Parties,\u201d Environment Agency, Natural Resources Wales and the Office for Nuclear Regulation, 19 October 2023. [Online]. Available: https://www.gov.uk/government/publications/new- nuclear-power-plants-generic-design-assessment-guidance-for-requesting-parties/new- nuclear-power-plants-generic-design-assessment-guidance-for-requesting-parties. [Accessed 24 January 2024].",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "Environment Agency Natural Resources Wales and the Office for Nuclear Regulation \u201cNew nuclear power plants Generic Design Assessment guidance for Requesting Parties \u201d Environment Agency Natural Resources Wales and the Office for Nuclear Regulation 19 . . Available https //www.gov.uk/government/publications/new nuclear power plants generic design assessment guidance for requesting parties/new nuclear power plants generic design assessment guidance for requesting parties",
+      "version": null,
+      "issue": null,
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 4,
+      "raw": "Rolls-Royce SMR Limited, SMR0004294 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 1: Introduction,\u201d May 2024.",
+      "primary_id": "SMR0004294",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 1 Introduction \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 5,
+      "raw": "Rolls-Royce SMR Limited, SMR0002155 Issue 3, \u201cE3S Case Route Map,\u201d November 2023.",
+      "primary_id": "SMR0002155",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited \u201c Case Route Map \u201d",
+      "version": null,
+      "issue": "3",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 6,
+      "raw": "Office for Nuclear Regulation, \u201cExternal Hazards, Nuclear Safety Technical Assessment Guide NS-TASG-GD-013 Issue 9,\u201d Office for Nuclear Regulation, Bootle, United Kingdom, 2023.",
+      "primary_id": "NS-TASG-GD-013",
+      "alt_ids": [],
+      "title": "Office for Nuclear Regulation \u201cExternal Hazards Nuclear Safety Technical Assessment Guide \u201d Office for Nuclear Regulation Bootle United Kingdom 2023",
+      "version": null,
+      "issue": "9",
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 7,
+      "raw": "European Utilities Requirements, \u201cEuropean Utility Requirements, LWR Nuclear Power Plants Volume 2, Generic Nuclear Island Requirement, Chapter 4: Design Basis, Revision E,\u201d European Utilities Requirements, Lyon, France, October 2016.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "European Utilities Requirements \u201cEuropean Utility Requirements LWR Nuclear Power Plants Volume 2 Generic Nuclear Island Requirement Chapter 4 Design Basis Revision E \u201d European Utilities Requirements Lyon France",
+      "version": null,
+      "issue": null,
+      "date_text": "October 2016",
+      "date_norm": "2016-10"
+    },
+    {
+      "index": 8,
+      "raw": "Rolls-Royce SMR Limited. SMR0003778 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 9B: Civil Engineering Works and Structures,\u201d May 2024.",
+      "primary_id": "SMR0003778",
+      "alt_ids": [
+        "9B"
+      ],
+      "title": "Rolls Royce SMR Limited. \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter Civil Engineering Works and Structures \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 9,
+      "raw": "Met Office, \u201cUK Climate Projections (UKCP),\u201d Met Office, 2024. [Online]. Available: https://www.metoffice.gov.uk/research/approach/collaboration/ukcp. [Accessed 22 January 2024].",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "Met Office \u201cUK Climate Projections UKCP \u201d Met Office 2024. . Available https //www.metoffice.gov.uk/research/approach/collaboration/ukcp",
+      "version": null,
+      "issue": null,
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 10,
+      "raw": "Office for Nuclear Regulation, \u201cSafety Assessment Principles, 2014 Edition, Revision 1,\u201d Office for Nuclear Regulation, Bootle, United Kingdom, January 2020.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "Office for Nuclear Regulation \u201cSafety Assessment Principles 2014 Edition Revision 1 \u201d Office for Nuclear Regulation Bootle United Kingdom",
+      "version": null,
+      "issue": null,
+      "date_text": "January 2020",
+      "date_norm": "2020-01"
+    },
+    {
+      "index": 11,
+      "raw": "British Standards Institution, \u201cBS EN 1991-1-4:2005+A1:2010 Eurocode 1. Actions on structures. General actions. Wind actions,\u201d British Standards Institution, London, United Kingdom, April 2005.",
+      "primary_id": "A1",
+      "alt_ids": [],
+      "title": "British Standards Institution \u201cBS EN 1991 1 4 2005+ 2010 Eurocode 1. Actions on structures. General actions. Wind actions \u201d British Standards Institution London United Kingdom",
+      "version": null,
+      "issue": null,
+      "date_text": "April 2005",
+      "date_norm": "2005-04"
+    },
+    {
+      "index": 12,
+      "raw": "G. Meaden, \u201cA study of tornadoes in Britain, with assessments of the general tornado risk potential and the specific risk potential at particular regional sites.,\u201d Nuclear Installations Inspectorate and the Health and Safety Executive, Bootle, United Kingdom, July 1986.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "G. Meaden \u201cA study of tornadoes in Britain with assessments of the general tornado risk potential and the specific risk potential at particular regional sites. \u201d Nuclear Installations Inspectorate and the Health and Safety Executive Bootle United Kingdom",
+      "version": null,
+      "issue": null,
+      "date_text": "July 1986",
+      "date_norm": "1986-07"
+    },
+    {
+      "index": 13,
+      "raw": "Met Office, \u201cTechnical Notes on Storm Projections,\u201d Met Office, Exeter, United Kingdom, 2009.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "Met Office \u201cTechnical Notes on Storm Projections \u201d Met Office Exeter United Kingdom 2009",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 14,
+      "raw": "The Tornado and Storm Research Organisation, \u201cThe International Tornado Intensity Scale,\u201d The Tornado and Storm Research Organisation, 2024. [Online]. Available: https://www.torro.org.uk/research/tornadoes/tscale. [Accessed 29 January 2024].",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "The Tornado and Storm Research Organisation \u201cThe International Tornado Intensity Scale \u201d The Tornado and Storm Research Organisation 2024. . Available https //www.torro.org.uk/research/tornadoes/tscale",
+      "version": null,
+      "issue": null,
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 15,
+      "raw": "United States Nuclear Regulatory Commission, \u201cRegulatory Guide 1.76, Design-Basis Tornado and Tornado Missiles for Nuclear Power Plants, Revision 1,\u201d United States Nuclear Regulatory Commission, Washington D.C., United States of America, March 2007. Page 36 of 41 Retention Category A Public \u2013 Not Listed \u2013 Not Subject to Export Controls",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "United States Nuclear Regulatory Commission \u201cRegulatory Guide 1.76 Design Basis Tornado and Tornado Missiles for Nuclear Power Plants Revision 1 \u201d United States Nuclear Regulatory Commission Washington D.C. United States of America . Page 36 of 41 Retention Category A Public Not Listed Not Subject to Export Controls",
+      "version": null,
+      "issue": null,
+      "date_text": "March 2007",
+      "date_norm": "2007-03"
+    },
+    {
+      "index": 16,
+      "raw": "The British Standards Institution, \u201cEurocode 3. Design of steel structures. Towers, masts and chimneys. Towers and masts. BS EN 1993-3-1:2006 (including corrigendum July 2009),\u201d The British Standards Institution, London, United Kingdom, 2006.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "The British Standards Institution \u201cEurocode 3. Design of steel structures. Towers masts and chimneys. Towers and masts. BS EN 1993 3 1 2006 including corrigendum \u201d The British Standards Institution London United Kingdom 2006",
+      "version": null,
+      "issue": null,
+      "date_text": "July 2009",
+      "date_norm": "2009-07"
+    },
+    {
+      "index": 17,
+      "raw": "The British Standards Institution, \u201cUK National Annex to Eurocode 3. Design of steel structures. Towers, masts and chimneys. Towers and masts. NA to BS EN 1993-3-1:2006,\u201d The British Standards Institution, London, United Kingdom, 2010.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "The British Standards Institution \u201cUK National Annex to Eurocode 3. Design of steel structures. Towers masts and chimneys. Towers and masts. NA to BS EN 1993 3 1 2006 \u201d The British Standards Institution London United Kingdom 2010",
+      "version": null,
+      "issue": null,
+      "date_text": "1993-3",
+      "date_norm": "1993-03"
+    },
+    {
+      "index": 18,
+      "raw": "The British Standards Institution, \u201cProtection Against Lightning, Part 2: Risk Management. BS EN 62305-2:2012,\u201d The British Standards Institution, London, United Kingdom, 2012.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "The British Standards Institution \u201cProtection Against Lightning Part 2 Risk Management. BS EN 62305 2 2012 \u201d The British Standards Institution London United Kingdom 2012",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 19,
+      "raw": "CIGRE, \u201cLightning Parameters for Engineering Applications,\u201d CIGRE, Paris, France, 2013.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "CIGRE \u201cLightning Parameters for Engineering Applications \u201d CIGRE Paris France 2013",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 20,
+      "raw": "Aktins, \u201cOperating Basis Earthquake Considerations, EDNS01000973998, Issue 1,\u201d Atkins, Bristol, United Kingdom, June 2021.",
+      "primary_id": "EDNS01000973998",
+      "alt_ids": [],
+      "title": "Aktins \u201cOperating Basis Earthquake Considerations \u201d Atkins Bristol United Kingdom",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2021",
+      "date_norm": "2021-06"
+    },
+    {
+      "index": 21,
+      "raw": "Rolls-Royce SMR Limited, EDNS01000888380 Issue 1, \u201cDesign Input Spectra for UK Generic Design Assessment,\u201d January 2021.",
+      "primary_id": "EDNS01000888380",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cDesign Input Spectra for UK Generic Design Assessment \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "January 2021",
+      "date_norm": "2021-01"
+    },
+    {
+      "index": 22,
+      "raw": "Rolls-Royce SMR Limited, SMR0007038 Issue 2, \u201cAnalysis of Background Accidental Aircraft Crash Frequency,\u201d November 2023.",
+      "primary_id": "SMR0007038",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cAnalysis of Background Accidental Aircraft Crash Frequency \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 23,
+      "raw": "Rolls-Royce SMR Limited, SMR0007920 Issue 1, \u201cSupporting Information for the Calculation of Aircraft Accident Frequencies,\u201d November 2023.",
+      "primary_id": "SMR0007920",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSupporting Information for the Calculation of Aircraft Accident Frequencies \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 24,
+      "raw": "Rolls-Royce SMR Limited, SMR0005695 Issue 1, \u201cAircraft Impact Hazard Definition Report,\u201d January 2024.",
+      "primary_id": "SMR0005695",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cAircraft Impact Hazard Definition Report \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 25,
+      "raw": "Rolls-Royce SMR Limited, SMR0008879 Issue 1, \u201cSpace Weather Hazard Methodology,\u201d December 2023.",
+      "primary_id": "SMR0008879",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSpace Weather Hazard Methodology \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "December 2023",
+      "date_norm": "2023-12"
+    },
+    {
+      "index": 26,
+      "raw": "V. Vasyliunas, \u201cThe largest imaginable magnetic storm,\u201d Journal of Atmospheric and Solar-Terrestrial Physics, vol. 73, no. 11-12, pp. 1444-1446, 2011.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "V. Vasyliunas \u201cThe largest imaginable magnetic storm \u201d Journal of Atmospheric and Solar Terrestrial Physics vol. 73 no. 11 12 pp. 1444 1446 2011",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 27,
+      "raw": "C. Dyer, A. Hands, K. Ryden and F. Lei, \u201cExtreme Atmospheric Radiation Environment and Single Event Effects,\u201d IEEE Transactions on Nuclear Science, vol. 65, no. 1, pp. 432-438, 2018.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "C. Dyer A. Hands K. Ryden and F. Lei \u201cExtreme Atmospheric Radiation Environment and Single Event Effects \u201d IEEE Transactions on Nuclear Science vol. 65 no. 1 pp. 432 438 2018",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 28,
+      "raw": "Rolls-Royce SMR Limited, SMR0009084 Issue 1, \u201cExternal Combined Hazards,\u201d December 2023.",
+      "primary_id": "SMR0009084",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cExternal Combined Hazards \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "December 2023",
+      "date_norm": "2023-12"
+    },
+    {
+      "index": 29,
+      "raw": "Rolls-Royce SMR Limited, SMR0003863 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 9A: Auxiliary Systems,\u201d May 2024.",
+      "primary_id": "SMR0003863",
+      "alt_ids": [
+        "9A"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter Auxiliary Systems \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 30,
+      "raw": "Rolls-Royce SMR Limited, SMR0003771 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 6: Engineered Safety Features,\u201d May 2024.",
+      "primary_id": "SMR0003771",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 6 Engineered Safety Features \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 31,
+      "raw": "Department of Energy and Climate Change, \u201cNational Policy Statement for Nuclear Power Generation (EN-6) \u2013 Volume I of II, Part 4,\u201d The Stationery Office, 23 June 2011. [Online]. Available: https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachmen t_data/file/47859/2009-nps-for-nuclear-volumeI.pdf. [Accessed 20 August 2023].",
+      "primary_id": "EN-6",
+      "alt_ids": [
+        "t_data/file/47859/2009-nps-for-nuclear-volumeI.pdf"
+      ],
+      "title": "Department of Energy and Climate Change \u201cNational Policy Statement for Nuclear Power Generation Volume I of II Part 4 \u201d The Stationery Office 23 . . Available https //assets.publishing.service.gov.uk/government/uploads/system/uploads/attachmen",
+      "version": null,
+      "issue": null,
+      "date_text": "June 2011",
+      "date_norm": "2011-06"
+    },
+    {
+      "index": 32,
+      "raw": "Department for Energy and Climate Change, \u201cNational Policy Statement for Nuclear Power Generation (EN-6), Volume II of II,\u201d Department of Energy and Climate Change, London, United Kingdom, 2011.",
+      "primary_id": "EN-6",
+      "alt_ids": [],
+      "title": "Department for Energy and Climate Change \u201cNational Policy Statement for Nuclear Power Generation Volume II of II \u201d Department of Energy and Climate Change London United Kingdom 2011",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 33,
+      "raw": "Office for Nuclear Regulation, \u201cLand Use Planning and the Siting of Nuclear Installations NS-LUP-GD-001 Revision 0,\u201d Office for Nuclear Regulation, Bootle, United Kingdom, 2018.",
+      "primary_id": "NS-LUP-GD-001",
+      "alt_ids": [],
+      "title": "Office for Nuclear Regulation \u201cLand Use Planning and the Siting of Nuclear Installations Revision 0 \u201d Office for Nuclear Regulation Bootle United Kingdom 2018",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 34,
+      "raw": "Rolls-Royce SMR Limited, SMR0004571 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 19: Emergency Preparedness and Response,\u201d May 2024.",
+      "primary_id": "SMR0004571",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 19 Emergency Preparedness and Response \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 35,
+      "raw": "Rolls-Royce SMR Limited, SMR0004010 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 8: Electrical Power,\u201d May 2024. Page 37 of 41 Retention Category A Public \u2013 Not Listed \u2013 Not Subject to Export Controls",
+      "primary_id": "SMR0004010",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 8 Electrical Power \u201d . Page 37 of 41 Retention Category A Public Not Listed Not Subject to Export Controls",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 36,
+      "raw": "National Grid Electricity System Operator Limited, \u201cThe Grid Code, Issue 6, Revision 20,\u201d National Grid Electricity System Operator Limited, London, United Kingdom, 15 December 2023.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "National Grid Electricity System Operator Limited \u201cThe Grid Code Revision 20 \u201d National Grid Electricity System Operator Limited London United Kingdom 15",
+      "version": null,
+      "issue": "6",
+      "date_text": "December 2023",
+      "date_norm": "2023-12"
+    },
+    {
+      "index": 37,
+      "raw": "Rolls-Royce SMR Limited, SMR0001389 Issue 4, \u201cRolls-Royce SMR Definition of Postulated Initiating Events and Derivation of Initiating Event Frequencies,\u201d January 2024.",
+      "primary_id": "SMR0001389",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRolls Royce SMR Definition of Postulated Initiating Events and Derivation of Initiating Event Frequencies \u201d",
+      "version": null,
+      "issue": "4",
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 38,
+      "raw": "Rolls-Royce SMR Limited, EDNS0100921630 Issue 1, \u201cFoundation Preliminary Concept Design Report,\u201d 2021.",
+      "primary_id": "EDNS0100921630",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cFoundation Preliminary Concept Design Report \u201d 2021",
+      "version": null,
+      "issue": "1",
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 39,
+      "raw": "International Atomic Energy Agency, \u201cGeotechnical Aspects of Site Evaluation and Foundations for Nuclear Power Plants, IAEA Safety Standards Series NS-G-3.6,\u201d International Atomic Energy Agency, Vienna, Austria, 2005.",
+      "primary_id": "NS-G-3.6",
+      "alt_ids": [],
+      "title": "International Atomic Energy Agency \u201cGeotechnical Aspects of Site Evaluation and Foundations for Nuclear Power Plants IAEA Safety Standards Series \u201d International Atomic Energy Agency Vienna Austria 2005",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 40,
+      "raw": "Rolls-Royce SMR Limited, SMR0001541 Issue 1, \u201cGeneric Site Description,\u201d August 2022.",
+      "primary_id": "SMR0001541",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cGeneric Site Description \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "August 2022",
+      "date_norm": "2022-08"
+    },
+    {
+      "index": 41,
+      "raw": "Environment Agency, \u201cRSR generic developed principles: regulatory assessment,\u201d Environment Agency, 01 December 2021. [Online]. Available: https://www.gov.uk/government/publications/rsr-generic-developed-principles- regulatory-assessment. [Accessed 24 January 2024].",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "Environment Agency \u201cRSR generic developed principles regulatory assessment \u201d Environment Agency 01 . . Available https //www.gov.uk/government/publications/rsr generic developed principles regulatory assessment",
+      "version": null,
+      "issue": null,
+      "date_text": "December 2021",
+      "date_norm": "2021-12"
+    },
+    {
+      "index": 42,
+      "raw": "Rolls-Royce SMR Limited, EDNS01000962396 Issue 1, \u201cSMR Preliminary Environmental Report,\u201d June 2022.",
+      "primary_id": "EDNS01000962396",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSMR Preliminary Environmental Report \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2022",
+      "date_norm": "2022-06"
+    },
+    {
+      "index": 43,
+      "raw": "Rolls-Royce SMR Limited, SMR0004490 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 30: Prospective Radiological Assessment at the Proposed Limits for Discharges and for an On-Site Incineration,\u201d May 2024.",
+      "primary_id": "SMR0004490",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 30 Prospective Radiological Assessment at the Proposed Limits for Discharges and for an On Site Incineration \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 44,
+      "raw": "Rolls-Royce SMR Limited, SMR0004514 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 31: Conventional Impact Assessment,\u201d May 2024.",
+      "primary_id": "SMR0004514",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 31 Conventional Impact Assessment \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 45,
+      "raw": "EUR, \u201cEuropean Utility Requirements LWR Nuclear Power Plants Volume 2 Generic Nuclear Island Requirements, Chapter 4: Design Basis, Revision E,\u201d October 2016. Page 38 of 41 Retention Category A Public \u2013 Not Listed \u2013 Not Subject to Export Controls 2.7 Appendix A: Claims, Arguments, Evidence Table 2.7-1 provides a mapping of the claims to the corresponding sections of the chapter that summarise the arguments and/or evidence. The full decomposition of claims and link to underpinning Tier 2 and Tier 3 information containing the detailed arguments and evidence is presented in the \u2018E3S Case Route Map\u2019",
+      "primary_id": "E3S",
+      "alt_ids": [],
+      "title": "EUR \u201cEuropean Utility Requirements LWR Nuclear Power Plants Volume 2 Generic Nuclear Island Requirements Chapter 4 Design Basis Revision E \u201d . Page 38 of 41 Retention Category A Public Not Listed Not Subject to Export Controls 2.7 Appendix A Claims Arguments Evidence Table 2.7 1 provides a mapping of the claims to the corresponding sections of the chapter that summarise the arguments and/or evidence. The full decomposition of claims and link to underpinning Tier 2 and Tier 3 information containing the detailed arguments and evidence is presented in the \u2018 Case Route Map\u2019",
+      "version": null,
+      "issue": null,
+      "date_text": "October 2016",
+      "date_norm": "2016-10"
+    },
+    {
+      "index": 5,
+      "raw": ". The route map includes the trajectory of Tier 2 and Tier 3  information as the generic E3S Case develops, which will be incorporated into Tier 1 chapters as it becomes available and in line with generic E3S Case issues described in",
+      "primary_id": "E3S",
+      "alt_ids": [],
+      "title": "The route map includes the trajectory of Tier 2 and Tier 3 information as the generic Case develops which will be incorporated into Tier 1 chapters as it becomes available and in line with generic E3S Case issues described in",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 4,
+      "raw": ". Table 2.7-1: Mapping of Claims to Chapter Sections Claim  Section of Chapter 2 containing Arguments / Evidence summary All credible external hazards are identified and screened in a systematic manner using RGP 2.2.1, 2.2.2 Combined external hazards are identified and screened in a systematic manner using RGP 2.2.19 Design basis external hazard values are determined using codes and RGP 2.2.5 \u2013 2.2.18, 2.3 The generic site envelope considers climate change for the expected life of the RR SMR 2.2.3 The generic site envelope provides a suitable basis for environmental assessment 2.4",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "Table 2.7 1 Mapping of Claims to Chapter Sections Claim Section of Chapter 2 containing Arguments / Evidence summary All credible external hazards are identified and screened in a systematic manner using RGP 2.2.1 2.2.2 Combined external hazards are identified and screened in a systematic manner using RGP 2.2.19 Design basis external hazard values are determined using codes and RGP 2.2.5 2.2.18 2.3 The generic site envelope considers climate change for the expected life of the RR SMR 2.2.3 The generic site envelope provides a suitable basis for environmental assessment 2.4",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-9b---civil-engineering-works-and-structures-v2-public-issue-clean.pdf",
+  "method": "regex",
+  "warnings": [
+    "References heading not found"
+  ],
+  "references": []
+}

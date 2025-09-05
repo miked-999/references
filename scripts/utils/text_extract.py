@@ -1,0 +1,167 @@
+import re
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Iterable, List, Optional, Tuple
+
+
+@dataclass
+class PageText:
+    index: int
+    lines: List[str]
+
+
+HEADER_FOOTER_SAMPLE_PAGES = 10
+
+
+def _clean_lines(blob: str) -> List[str]:
+    return [ln.rstrip() for ln in blob.splitlines()]
+
+
+def _most_common(items: Iterable[str], min_fraction: float, total_pages: int) -> set[str]:
+    from collections import Counter
+    c = Counter(items)
+    threshold = max(2, int(total_pages * min_fraction))
+    return {k for k, v in c.items() if v >= threshold and k.strip()}
+
+
+def _remove_headers_footers(pages: List[PageText]) -> List[PageText]:
+    if not pages:
+        return pages
+    sample = pages[:HEADER_FOOTER_SAMPLE_PAGES]
+    first_lines: list[str] = []
+    second_lines: list[str] = []
+    last_lines: list[str] = []
+    penult_lines: list[str] = []
+    for p in sample:
+        if p.lines:
+            first_lines.append(p.lines[0])
+        if len(p.lines) > 1:
+            second_lines.append(p.lines[1])
+        if p.lines:
+            last_lines.append(p.lines[-1])
+        if len(p.lines) > 1:
+            penult_lines.append(p.lines[-2])
+
+    total = len(sample)
+    common_headers = _most_common(first_lines + second_lines, min_fraction=0.6, total_pages=total)
+    common_footers = _most_common(last_lines + penult_lines, min_fraction=0.6, total_pages=total)
+
+    cleaned: List[PageText] = []
+    for p in pages:
+        new_lines = [ln for ln in p.lines if ln not in common_headers and ln not in common_footers]
+        cleaned.append(PageText(index=p.index, lines=new_lines))
+    return cleaned
+
+
+def load_pdf_text(path: Path, remove_headers_footers: bool = True) -> List[PageText]:
+    """Return per-page text as lines. Tries PyPDF then pdfminer."""
+    # Try PyPDF
+    try:
+        from pypdf import PdfReader  # type: ignore
+        reader = PdfReader(str(path))
+        pages = []
+        for i, page in enumerate(reader.pages):
+            txt = page.extract_text() or ""
+            pages.append(PageText(index=i, lines=_clean_lines(txt)))
+        return _remove_headers_footers(pages) if remove_headers_footers else pages
+    except Exception:
+        pass
+
+    # Fallback to pdfminer.six
+    try:
+        from pdfminer.high_level import extract_text  # type: ignore
+        text = extract_text(str(path)) or ""
+        # pdfminer doesn't give pages easily here; split on form feed if present
+        raw_pages = text.split("\f") if "\f" in text else [text]
+        pages = [PageText(index=i, lines=_clean_lines(p)) for i, p in enumerate(raw_pages)]
+        return _remove_headers_footers(pages) if remove_headers_footers else pages
+    except Exception as e:
+        last_err = e
+
+    # Fallback to `pdftotext` CLI if available
+    try:
+        import shutil, subprocess
+        if shutil.which("pdftotext") is None:
+            raise FileNotFoundError("pdftotext not found in PATH")
+        # -q quiet, -enc UTF-8, output to stdout ('-')
+        res = subprocess.run(
+            ["pdftotext", "-q", "-enc", "UTF-8", str(path), "-"],
+            check=True,
+            capture_output=True,
+        )
+        text = res.stdout.decode("utf-8", errors="replace")
+        raw_pages = text.split("\f") if "\f" in text else [text]
+        pages = [PageText(index=i, lines=_clean_lines(p)) for i, p in enumerate(raw_pages)]
+        return _remove_headers_footers(pages) if remove_headers_footers else pages
+    except Exception as e2:
+        raise RuntimeError(
+            f"Unable to extract PDF text from {path}: {last_err}; pdftotext fallback also failed: {e2}"
+        )
+
+
+def load_docx_text(path: Path) -> List[str]:
+    """Return document text as lines (paragraphs)."""
+    try:
+        import docx  # type: ignore
+    except Exception as e:
+        raise RuntimeError(
+            "python-docx not installed. Install with 'pip install python-docx'"
+        ) from e
+    doc = docx.Document(str(path))
+    lines: List[str] = []
+    for p in doc.paragraphs:
+        if p.text:
+            lines.append(p.text)
+    return lines
+
+
+def join_pages(pages: List[PageText]) -> List[str]:
+    lines: List[str] = []
+    for p in pages:
+        lines.extend(p.lines)
+    return lines
+
+
+def find_references_section(lines: List[str]) -> Tuple[Optional[int], List[str], List[str]]:
+    """Find the last heading like '<number> References' and return index and trailing lines.
+
+    Returns (heading_index, references_lines, warnings)
+    """
+    warnings: List[str] = []
+    heading_idxs: List[int] = []
+    # Preferred: number (including decimals) + 'References' (exact case)
+    pats: list[tuple[re.Pattern[str], Optional[str]]] = [
+        (re.compile(r"^\s*\d+(?:\.\d+)*\s+References\s*$"), None),
+        # Case variant
+        (re.compile(r"^\s*\d+(?:\.\d+)*\s+REFERENCES\s*$"), "Heading case differs (REFERENCES)"),
+        # Fallbacks without leading number
+        (re.compile(r"^\s*References\s*$"), "Fallback to unnumbered 'References' heading"),
+        (re.compile(r"^\s*REFERENCES\s*$"), "Fallback to unnumbered 'REFERENCES' heading"),
+    ]
+
+    for pat, warn in pats:
+        tmp: List[int] = []
+        for i, ln in enumerate(lines):
+            if pat.match(ln):
+                tmp.append(i)
+        if tmp:
+            heading_idxs = tmp
+            if warn:
+                warnings.append(warn)
+            break
+    if not heading_idxs:
+        warnings.append("References heading not found")
+        return None, [], warnings
+    idx = heading_idxs[-1]
+    tail = lines[idx + 1 :]
+    return idx, tail, warnings
+
+
+def iter_files(input_path: Path) -> Iterable[Path]:
+    if input_path.is_file():
+        yield input_path
+        return
+    for ext in (".pdf", ".docx"):
+        for p in input_path.rglob(f"*{ext}"):
+            if p.is_file():
+                yield p

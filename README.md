@@ -122,3 +122,23 @@ Notes:
 - Architecture: `docs/ARCHITECTURE.md`
 - Data model: `docs/DATA_MODEL.md`
 - Operations & common tasks: `docs/OPERATIONS.md`
+
+## Reference Extraction (Standalone Scripts)
+
+Two experimental extractors parse references directly from PDFs/DOCX without integrating with the app yet. Both expect the References chapter to be the last heading matching `<number> References` (case sensitive). Headers/footers repeated across pages are heuristically removed for PDFs.
+
+- Classic (regex/NLP heuristics):
+
+  - Command: `python3 -m scripts.extract_references_regex data/sample_reports/pdfs -o data/refs_regex.json`
+  - Output: JSON array per file with fields per reference: `index`, `raw`, `primary_id`, `alt_ids`, `title`, `version`, `issue`, `date_text`, `date_norm`.
+  - Dependencies (optional, choose one for PDFs): `pip install pypdf` or `pip install pdfminer.six`. For DOCX: `pip install python-docx`.
+
+- LLM-assisted (Ollama):
+
+  - Command: `python3 -m scripts.extract_references_ollama data/sample_reports/pdfs -m llama3.1 -o data/refs_ollama.json`
+  - Requires locally running Ollama (`ollama serve`) with a suitable model pulled (e.g., `ollama pull llama3.1`). No network calls are made beyond `http://localhost:11434`.
+
+Notes:
+- The parser looks for the last occurrence of a heading matching `^\d+\s+References$`. If not found, it falls back to a standalone `References` line and flags a warning.
+- PDF header/footer removal uses repeated top/bottom lines across the first 10 pages; adjust in `scripts/utils/text_extract.py` if needed.
+- Heuristics aim to extract report IDs (e.g., tokens with letters, digits and dashes/underscores), versions (`v2.0.3` or `Version 2.0`), issues (`Issue 3`), and month-year dates. Titles are inferred from the remainder.

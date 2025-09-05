@@ -1,0 +1,441 @@
+{
+  "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-6---engineered-safety-features-v2-public-issue-clean.pdf",
+  "method": "regex",
+  "warnings": [],
+  "references": [
+    {
+      "index": 1,
+      "raw": "Rolls-Royce SMR Limited, SMR0004363 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 23: Structural Integrity,\u201d May 2024.",
+      "primary_id": "SMR0004363",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 23 Structural Integrity \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 2,
+      "raw": "Rolls-Royce SMR Limited, SMR0004589 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 3: E3S Objectives and Design Rules for SSCs,\u201d May 2024.",
+      "primary_id": "SMR0004589",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 3 Objectives and Design Rules for SSCs \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 3,
+      "raw": "Rolls-Royce SMR Limited, SMR0003977 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 15: Safety Analysis,\u201d May 2024.",
+      "primary_id": "SMR0003977",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 15 Safety Analysis \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 4,
+      "raw": "Rolls-Royce SMR limited, SMR0004924 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 1: Introduction,\u201d May 2024.",
+      "primary_id": "SMR0004924",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 1 Introduction \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 5,
+      "raw": "Rolls-Royce SMR Limited, SMR0002155/003, \u201cE3S Case Route Map,\u201d November 2023.",
+      "primary_id": "SMR0002155/003",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited \u201c Case Route Map \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 6,
+      "raw": "Rolls-Royce SMR, SMR0001603/001, \u201cEnvironment, Safety, Security and Safeguards Design Principles,\u201d August 2022.",
+      "primary_id": "SMR0001603/001",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR \u201cEnvironment Safety Security and Safeguards Design Principles \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "August 2022",
+      "date_norm": "2022-08"
+    },
+    {
+      "index": 7,
+      "raw": "Rolls-Royce SMR Limited, SMR0000213 Issue 2, \u201cRequirements Specification for Emergency Core Cooling [JN01],\u201d October 2023.",
+      "primary_id": "SMR0000213",
+      "alt_ids": [
+        "JN01"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cRequirements Specification for Emergency Core Cooling [] \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 8,
+      "raw": "Rolls-Royce SMR Limited, SMR0000942 Issue 2, \u201cAllocated Requirements from Emergency Core Cooling [JN01],\u201d October 2023.",
+      "primary_id": "SMR0000942",
+      "alt_ids": [
+        "JN01"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cAllocated Requirements from Emergency Core Cooling [] \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 9,
+      "raw": "Rolls-Royce SMR Limited, SMR0000911 Issue 2, \u201cSafety Measure Design Description for the Emergency Core Cooling System [JN01],\u201d October 2023.",
+      "primary_id": "SMR0000911",
+      "alt_ids": [
+        "JN01"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cSafety Measure Design Description for the Emergency Core Cooling System [] \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 10,
+      "raw": "Rolls-Royce SMR Limited, SMR0003880 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 10: Steam and Power Conversion Systems,\u201d May 2024.",
+      "primary_id": "SMR0003880",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 10 Steam and Power Conversion Systems \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 11,
+      "raw": "Rolls-Royce SMR Limited, SMR0007298 Issue 2, \u201cReactor Island Architectural and Layout Summary Report,\u201d January 2024.",
+      "primary_id": "SMR0007298",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cReactor Island Architectural and Layout Summary Report \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 12,
+      "raw": "Rolls-Royce SMR Limited, SMR0004010 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 8: Electrical Power,\u201d May 2024.",
+      "primary_id": "SMR0004010",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 8 Electrical Power \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 13,
+      "raw": "Rolls-Royce SMR Limited, SMR0006900 Isue 1, \u201cReactor Island Operating Philosophy,\u201d July 2023.",
+      "primary_id": "SMR0006900",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited Isue 1 \u201cReactor Island Operating Philosophy \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 14,
+      "raw": "Rolls-Royce SMR Limited, SMR0004247 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 13: Conduct of Operations,\u201d May 2024.",
+      "primary_id": "SMR0004247",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 13 Conduct of Operations \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 15,
+      "raw": "Rolls-Royce SMR Limited, SMR0003939 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Vesion 2, Tier 1, Chapter 7: Instrumentation & Control,\u201d May 2024.",
+      "primary_id": "SMR0003939",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Vesion 2 Tier 1 Chapter 7 Instrumentation & Control \u201d",
+      "version": null,
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 16,
+      "raw": "Rolls-Royce SMR Limited, SMR0000605 Issue 3, \u201cRequirements Specification for Passive Decay Heat Removal [JN02],\u201d October 2023.",
+      "primary_id": "SMR0000605",
+      "alt_ids": [
+        "JN02"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cRequirements Specification for Passive Decay Heat Removal [] \u201d",
+      "version": null,
+      "issue": "3",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 17,
+      "raw": "Rolls-Royce SMR Limited, SMR0000625 Issue 3, \u201cAllocated Requirements from Passive Decay Heat Removal [JN02],\u201d Octoer 2023.",
+      "primary_id": "SMR0000625",
+      "alt_ids": [
+        "JN02"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cAllocated Requirements from Passive Decay Heat Removal [] \u201d Octoer 2023",
+      "version": null,
+      "issue": "3",
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 18,
+      "raw": "Rolls-Royce SMR Limited, SMR0003984 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 5: Reactor Coolant System and Associated Systems,\u201d May 2024.",
+      "primary_id": "SMR0003984",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 5 Reactor Coolant System and Associated Systems \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 19,
+      "raw": "Rolls-Royce SMR Limited, SMR0000624 Issue 3, \u201cSafety Measure Design Description for Passive Decay Heat Removal [JN02],\u201d October 2023.",
+      "primary_id": "SMR0000624",
+      "alt_ids": [
+        "JN02"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cSafety Measure Design Description for Passive Decay Heat Removal [] \u201d",
+      "version": null,
+      "issue": "3",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 20,
+      "raw": "Rolls-Royce SMR Limited, SMR0000749 Issue 2, \u201cRequirements Specification for the Scram [JD01] Safety Measure,\u201d October 2023.",
+      "primary_id": "SMR0000749",
+      "alt_ids": [
+        "JD01"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cRequirements Specification for the Scram [] Safety Measure \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 21,
+      "raw": "Rolls-Royce SMR Limited, SMR0000750 Issue 2, \u201cAllocated Requirements Specification for the Scram Function [JD01],\u201d October 2023.",
+      "primary_id": "SMR0000750",
+      "alt_ids": [
+        "JD01"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cAllocated Requirements Specification for the Scram Function [] \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 22,
+      "raw": "Rolls-Royce SMR Limited, SMR0000639 Issue 2, \u201cScram [JD01] Safety Measure Design Description,\u201d October 2023.",
+      "primary_id": "SMR0000639",
+      "alt_ids": [
+        "JD01"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cScram [] Safety Measure Design Description \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 23,
+      "raw": "Rolls-Royce SMR Limited, SMR0000751 Issue 2, \u201cRequirements Specification for the Alternative Shutdown Function [JD02],\u201d December 2023.",
+      "primary_id": "SMR0000751",
+      "alt_ids": [
+        "JD02"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cRequirements Specification for the Alternative Shutdown Function [] \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "December 2023",
+      "date_norm": "2023-12"
+    },
+    {
+      "index": 24,
+      "raw": "Rolls-Royce SMR Limited, SMR0000752 Issue 2, \u201cAllocated Requirements Specification for the Alternative Shutdown Function [JD02],\u201d December 2023. Page 102 of 110 Retention Category A Public \u2013 Not Listed \u2013 Not Subject to Export Controls",
+      "primary_id": "SMR0000752",
+      "alt_ids": [
+        "JD02"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cAllocated Requirements Specification for the Alternative Shutdown Function [] \u201d . Page 102 of 110 Retention Category A Public Not Listed Not Subject to Export Controls",
+      "version": null,
+      "issue": "2",
+      "date_text": "December 2023",
+      "date_norm": "2023-12"
+    },
+    {
+      "index": 25,
+      "raw": "Rolls-Royce SMR Limited, SMR0000638 Issue 2, \u201cSafety Measure Design Description for the Alternative Shutdown Function [JD02],\u201d December 2023.",
+      "primary_id": "SMR0000638",
+      "alt_ids": [
+        "JD02"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cSafety Measure Design Description for the Alternative Shutdown Function [] \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "December 2023",
+      "date_norm": "2023-12"
+    },
+    {
+      "index": 26,
+      "raw": "Rolls-Royce SMR Limited, SMR0005922 Issue 2, \u201cSystem Description for the In-Vessel Retention Function and Reactor Cavity Injection [JNM],\u201d December 2023.",
+      "primary_id": "SMR0005922",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Description for the In Vessel Retention Function and Reactor Cavity Injection \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "December 2023",
+      "date_norm": "2023-12"
+    },
+    {
+      "index": 27,
+      "raw": "Rolls-Royce SMR Limited, SMR0004993 Issue 2, \u201cJM01-R: Requirements Specification for the Containment Safety,\u201d November 2023.",
+      "primary_id": "SMR0004993",
+      "alt_ids": [
+        "JM01-R"
+      ],
+      "title": "Rolls Royce SMR Limited \u201c Requirements Specification for the Containment Safety \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 28,
+      "raw": "Rolls-Royce SMR Limited, SMR0006966 Issue 1, \u201cAllocated Requirements (D-Module) Specification for the Containment Measure [JM01],\u201d July 2023.",
+      "primary_id": "SMR0006966",
+      "alt_ids": [
+        "JM01"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cAllocated Requirements D Module Specification for the Containment Measure [] \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 29,
+      "raw": "Rolls-Royce SMR Limited, SMR0008536 Issue 1, \u201cSafety Measure Design Description for the Containment [JM01] Safety Measure,\u201d November 2023.",
+      "primary_id": "SMR0008536",
+      "alt_ids": [
+        "JM01"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cSafety Measure Design Description for the Containment [] Safety Measure \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 30,
+      "raw": "Rolls-Royce SMR Limited, SMR0005089 Issue 1, \u201cContainment [JMA] System Design Description,\u201d October 2023.",
+      "primary_id": "SMR0005089",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cContainment System Design Description \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 31,
+      "raw": "International Atomic Energy Agency, \u201cFormat and Content of the Safety Analysis Report for Nuclear Power Plants, Specific Safety Guide SSG-61,\u201d 2021.",
+      "primary_id": "SSG-61",
+      "alt_ids": [],
+      "title": "International Atomic Energy Agency \u201cFormat and Content of the Safety Analysis Report for Nuclear Power Plants Specific Safety Guide \u201d 2021",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 32,
+      "raw": "Rolls-Royce SMR Limited, SMR0006184 Issue 1, \u201cHRS [JMT] System Design Description,\u201d July 2023.",
+      "primary_id": "SMR0006184",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cHRS System Design Description \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 33,
+      "raw": "Rolls-Royce SMR Limited, SMR0004702 Issue 1, \u201cSystem Design Description for the HVAC Systems Serving Controlled Areas and Uncontrolled Areas of Reactor Island (KL),\u201d June 2023.",
+      "primary_id": "SMR0004702",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the HVAC Systems Serving Controlled Areas and Uncontrolled Areas of Reactor Island KL \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 34,
+      "raw": "Rolls-Royce SMR Limited, SMR0004571 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 19: Emergency Preparedness and Response,\u201d May 2024. Page 103 of 110 Retention Category A Public \u2013 Not Listed \u2013 Not Subject to Export Controls 6.9 Appendix A: Claims, Arguments, Evidence Table 6.9-1 provides a mapping of the claims to the corresponding sections of the chapter that summarise the arguments and/or evidence.  The full decomposition of claims and link to underpinning Tier 2 and Tier 3 information containing the detailed arguments and evidence is presented in the E3S Case Route Map",
+      "primary_id": "SMR0004571",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 19 Emergency Preparedness and Response \u201d . Page 103 of 110 Retention Category A Public Not Listed Not Subject to Export Controls 6.9 Appendix A Claims Arguments Evidence Table 6.9 1 provides a mapping of the claims to the corresponding sections of the chapter that summarise the arguments and/or evidence. The full decomposition of claims and link to underpinning Tier 2 and Tier 3 information containing the detailed arguments and evidence is presented in the Case Route Map",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 5,
+      "raw": ". The route map includes the trajectory of Tier 2 and Tier 3 information as the generic E3S Case develops, which will be incorporated into Tier 1 chapters as it becomes available and in line with generic E3S Case issues described in",
+      "primary_id": "E3S",
+      "alt_ids": [],
+      "title": "The route map includes the trajectory of Tier 2 and Tier 3 information as the generic Case develops which will be incorporated into Tier 1 chapters as it becomes available and in line with generic E3S Case issues described in",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 4,
+      "raw": ". Table 6.9-1: Mapping of Claims to Chapter Sections Claim Section of Chapter 6 containing arguments / evidence summary ECC [JN01] non-functional system requirements are complete 6.1.1.2.2 ECC [JN01] non-functional system requirements are correctly assigned 6.1.1.2.2 ECC [JN01] codes and standards are correctly assigned 6.0.4 Safety requirements for the ECC [JN01] are complete 6.1.1.2.1 Environmental functional requirements for the ECC [JN01] are complete None at this revision Security functional requirements for the ECC [JN01] are complete None at this revision Safeguards functional requirements for the ECC [JN01] are complete None at this revision The ECC [JN01] is classified correctly 6.1.1.2.3 The ECC [JN01] design achieves its E3S functional requirements 6.1.1.3 - 6.1.1.9 The ECC [JN01]  design achieves its E3S non -functional system requirements  6.1.1.3 - 6.1.1.9 The layout design facilitates the system achieving its E3S requirements 6.1.1.3 Structural integrity is substantiated commensurate with the SSC classification Covered in E3S Case Chapter 23 The ECC [JN01] design definition is verified to meet its requirements 6.1.1.10 The implemented ECC [JN01] system is validated to meet its E3S functions Not covered in this revision Verification of the ECC [JN01]  system is preserved through its operational life Not covered in this revision",
+      "primary_id": "JN01",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Table 6.9 1 Mapping of Claims to Chapter Sections Claim Section of Chapter 6 containing arguments / evidence summary ECC [] non functional system requirements are complete 6.1.1.2.2 ECC non functional system requirements are correctly assigned 6.1.1.2.2 ECC codes and standards are correctly assigned 6.0.4 Safety requirements for the ECC are complete 6.1.1.2.1 Environmental functional requirements for the ECC are complete None at this revision Security functional requirements for the ECC are complete None at this revision Safeguards functional requirements for the ECC are complete None at this revision The ECC is classified correctly 6.1.1.2.3 The ECC design achieves its functional requirements 6.1.1.3 6.1.1.9 The ECC design achieves its E3S non functional system requirements 6.1.1.3 6.1.1.9 The layout design facilitates the system achieving its E3S requirements 6.1.1.3 Structural integrity is substantiated commensurate with the SSC classification Covered in E3S Case Chapter 23 The ECC design definition is verified to meet its requirements 6.1.1.10 The implemented ECC system is validated to meet its E3S functions Not covered in this revision Verification of the ECC system is preserved through its operational life Not covered in this revision",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    }
+  ]
+}

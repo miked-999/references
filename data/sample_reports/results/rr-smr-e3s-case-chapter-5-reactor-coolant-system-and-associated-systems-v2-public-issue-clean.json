@@ -1,0 +1,532 @@
+{
+  "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-5-reactor-coolant-system-and-associated-systems-v2-public-issue-clean.pdf",
+  "method": "regex",
+  "warnings": [],
+  "references": [
+    {
+      "index": 1,
+      "raw": "Rolls-Royce SMR Limited, SMR0004363 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 23: Structural Integrity,\u201d May 2024.",
+      "primary_id": "SMR0004363",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 23 Structural Integrity \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 2,
+      "raw": "Rolls-Royce SMR Limited, SMR0004589 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 1, Tier 1, Chapter 3: E3S Objectives and Design Rules for SSCs,\u201d May 2024.",
+      "primary_id": "SMR0004589",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 3 Objectives and Design Rules for SSCs \u201d",
+      "version": "1",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 3,
+      "raw": "Rolls-Royce SMR Limited, SMR0003977 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 15: Safety Analysis,\u201d May 2024.",
+      "primary_id": "SMR0003977",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 15 Safety Analysis \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 4,
+      "raw": "Rolls-Royce SMR Limited, SMR0004924 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 1: Introduction,\u201d May 2024.",
+      "primary_id": "SMR0004924",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 1 Introduction \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 5,
+      "raw": "Rolls-Royce SMR Limited, SMR0002155 Issue 3, \u201cE3S Case Route Map,\u201d November 2023.",
+      "primary_id": "SMR0002155",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited \u201c Case Route Map \u201d",
+      "version": null,
+      "issue": "3",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 6,
+      "raw": "Rolls-Royce SMR Limited, SMR0001603/001, \u201cEnvironment, Safety, Security and Safeguards Design Principles,\u201d August 2022.",
+      "primary_id": "SMR0001603/001",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Design Principles \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "August 2022",
+      "date_norm": "2022-08"
+    },
+    {
+      "index": 7,
+      "raw": "Rolls-Royce SMR Limited, SMR0003771 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 6: Engineered Safety Features,\u201d May 2024.",
+      "primary_id": "SMR0003771",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 6 Engineered Safety Features \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 8,
+      "raw": "Rolls-Royce SMR Limited, SMR0000399 Issue 2, \u201cReactor Coolant System [JE] - Requirements Specification,\u201d July 2023.",
+      "primary_id": "SMR0000399",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cReactor Coolant System Requirements Specification \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 9,
+      "raw": "Rolls-Royce SMR Limited, SMR0000569 Issue 2, \u201cAllocated Requirements Specification for the Reactor Coolant System [JE],\u201d July 2023.",
+      "primary_id": "SMR0000569",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cAllocated Requirements Specification for the Reactor Coolant System \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 10,
+      "raw": "Rolls-Royce SMR Limited, SMR0000402 Issue 3, \u201cSystem Design Description for the Reactor Coolant System [JE],\u201d October 2023.",
+      "primary_id": "SMR0000402",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Reactor Coolant System \u201d",
+      "version": null,
+      "issue": "3",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 11,
+      "raw": "Rolls-Royce SMR Limited, SMR0007298 Issue 2, \u201cReactor Island Architectural and Layout Summary Report,\u201d January 2024.",
+      "primary_id": "SMR0007298",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cReactor Island Architectural and Layout Summary Report \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 12,
+      "raw": "Rolls-Royce SMR Limited, SMR0004010 Issue 3, \u201cEnvironment, Safety Security and Safeguards Version 2, Tier 1, Chapter 8: Electrical Power,\u201d May 2024.",
+      "primary_id": "SMR0004010",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Tier 1 Chapter 8 Electrical Power \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 13,
+      "raw": "Rolls-Royce SMR Limited, SMR0006900 Issue 1, \u201cReactor Island Operating Philosophy,\u201d July 2023.",
+      "primary_id": "SMR0006900",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cReactor Island Operating Philosophy \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 14,
+      "raw": "Rolls-Royce SMR Limited, SMR0004247 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 13: Conduct of Operations,\u201d May 2024.",
+      "primary_id": "SMR0004247",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 13 Conduct of Operations \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 15,
+      "raw": "Rolls-Royce SMR Limited, SMR0003929 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 7: Instrumentation and Control,\u201d May 2024.",
+      "primary_id": "SMR0003929",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 7 Instrumentation and Control \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 16,
+      "raw": "Rolls-Royce SMR Limited, SMR0004139 Isssue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 12: Radiation Protection,\u201d May 2024.",
+      "primary_id": "SMR0004139",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited Isssue 3 \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 12 Radiation Protection \u201d",
+      "version": "2",
+      "issue": null,
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 17,
+      "raw": "Rolls-Royce SMR Limited, SMR0004210 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 4: Reactor (Fuel and Core),\u201d May 2024.",
+      "primary_id": "SMR0004210",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 4 Reactor Fuel and Core \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 18,
+      "raw": "Rolls-Royce SMR Limited, SMR0001210 Issue 2, \u201cRequirements Specification for Reactor Pressure Vessel,\u201d November 2023.",
+      "primary_id": "SMR0001210",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRequirements Specification for Reactor Pressure Vessel \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 19,
+      "raw": "Rolls-Royce SMR Limited, SMR0007896 Issue 1, \u201cReactor Pressure Vessel Component Substantiation Report,\u201d November 2023.",
+      "primary_id": "SMR0007896",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cReactor Pressure Vessel Component Substantiation Report \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 20,
+      "raw": "Rolls-Royce SMR Limited, SMR0004986 Issue 2, \u201cReactor System Design Description,\u201d January 2024.",
+      "primary_id": "SMR0004986",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cReactor System Design Description \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 21,
+      "raw": "Rolls-Royce SMR Limited, SMR0000818 Issue 2, \u201cReactor Coolant Pump System - Requirements Specification,\u201d October 2023.",
+      "primary_id": "SMR0000818",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cReactor Coolant Pump System Requirements Specification \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 22,
+      "raw": "Rolls-Royce SMR Limited, SMR0007270 Issue 1, \u201cReactor Coolant Pump [PT100] Verification Strategy,\u201d September 2023.",
+      "primary_id": "SMR0007270",
+      "alt_ids": [
+        "PT100"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cReactor Coolant Pump [] Verification Strategy \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "September 2023",
+      "date_norm": "2023-09"
+    },
+    {
+      "index": 23,
+      "raw": "Rolls-Royce SMR Limited, SMR0000536 Issue 2, \u201cRequirements Specification for the Steam Generation System [JEA],\u201d July 2023.",
+      "primary_id": "SMR0000536",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRequirements Specification for the Steam Generation System \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 24,
+      "raw": "Rolls-Royce SMR Limited, SMR0000526 Issue 2, \u201cAllocated Requirements Specification for the Steam Generation System [JEA],\u201d August 2023.",
+      "primary_id": "SMR0000526",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cAllocated Requirements Specification for the Steam Generation System \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "August 2023",
+      "date_norm": "2023-08"
+    },
+    {
+      "index": 25,
+      "raw": "Rolls-Royce SMR Limited, SMR0000536 Issue 2, \u201cSystem Description for the Steam Generator System [JEA],\u201d July 2023. Page 74 of 81 Retention Category A Public \u2013 Not Listed \u2013 Not Subject to Export Controls",
+      "primary_id": "SMR0000536",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Description for the Steam Generator System \u201d . Page 74 of 81 Retention Category A Public Not Listed Not Subject to Export Controls",
+      "version": null,
+      "issue": "2",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 26,
+      "raw": "Rolls-Royce SMR Limited, SMR0005712 Issue 2, \u201cReactor Coolant Pipework System [JEC] - Requirements Specification,\u201d July 2023.",
+      "primary_id": "SMR0005712",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cReactor Coolant Pipework System Requirements Specification \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 27,
+      "raw": "Rolls-Royce SMR Limited, SMR0000518 Issue 2, \u201cAllocated Requirements Specification for the Reactor Coolant Pipework System [JEC],\u201d July 2023.",
+      "primary_id": "SMR0000518",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cAllocated Requirements Specification for the Reactor Coolant Pipework System \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 28,
+      "raw": "Rolls-Royce SMR Limited, SMR0000516 Issue 3, \u201cSystem Description for the Reactor Coolant Pipework System [JEC],\u201d October 2023.",
+      "primary_id": "SMR0000516",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Description for the Reactor Coolant Pipework System \u201d",
+      "version": null,
+      "issue": "3",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 29,
+      "raw": "Rolls-Royce SMR Limited, SMR0000820 Issue 3, \u201cRequirements Specification for the Reactor Coolant Pressurising System [JEF],\u201d October 2023.",
+      "primary_id": "SMR0000820",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRequirements Specification for the Reactor Coolant Pressurising System \u201d",
+      "version": null,
+      "issue": "3",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 30,
+      "raw": "Rolls-Royce SMR Limited, SMR0000821 Issue 3, \u201cAllocated Requirements Specification for the Reactor Coolant Pressurising System [JEF],\u201d October 2023.",
+      "primary_id": "SMR0000821",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cAllocated Requirements Specification for the Reactor Coolant Pressurising System \u201d",
+      "version": null,
+      "issue": "3",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 31,
+      "raw": "Rolls-Royce SMR Limited, SMR0000819 Issue 3, \u201cSystem Description for the Reactor Coolant Pressurising Subsystem [JEF],\u201d October 2023.",
+      "primary_id": "SMR0000819",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Description for the Reactor Coolant Pressurising Subsystem \u201d",
+      "version": null,
+      "issue": "3",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 32,
+      "raw": "International Atomic Energy Agency, \u201cFormat and Content of the Safety Analysis Report for Nuclear Power Plants, Specific Safety Guide SSG-61,\u201d 2021.",
+      "primary_id": "SSG-61",
+      "alt_ids": [],
+      "title": "International Atomic Energy Agency \u201cFormat and Content of the Safety Analysis Report for Nuclear Power Plants Specific Safety Guide \u201d 2021",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 33,
+      "raw": "Rolls-Royce SMR Limited, SMR0006694 Issue 1, \u201cReactor Coolant Pressure Relief System [JEG] - Requirements Specification,\u201d June 2023.",
+      "primary_id": "SMR0006694",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cReactor Coolant Pressure Relief System Requirements Specification \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 34,
+      "raw": "Rolls-Royce SMR Limited, SMR0006703 Issue 1, \u201cAllocated Requirements Specification for the Reactor Coolant Pressure Relief Subsystem [JEG],\u201d July 2023.",
+      "primary_id": "SMR0006703",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cAllocated Requirements Specification for the Reactor Coolant Pressure Relief Subsystem \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 35,
+      "raw": "Rolls-Royce SMR Limited, SMR0005891 Issue 2, \u201cSystem Design Description for the Reactor Coolant Pressure Relief Subsystem [JEG],\u201d October 2023.",
+      "primary_id": "SMR0005891",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Reactor Coolant Pressure Relief Subsystem \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 36,
+      "raw": "Rolls-Royce SMR Limited, SMR0000781 Issue 2, \u201cRequirements Specification for the Level and Volume Control System [KBA],\u201d October 2023.",
+      "primary_id": "SMR0000781",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRequirements Specification for the Level and Volume Control System \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 37,
+      "raw": "Rolls-Royce SMR Limited, SMR0000786 Issue 2, \u201cRequirements Specification for the Chemistry Control System [KBD],\u201d October 2023.",
+      "primary_id": "SMR0000786",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRequirements Specification for the Chemistry Control System \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 38,
+      "raw": "Rolls-Royce SMR Limited, SMR0000789 Issue 2, \u201cRequirements Specification for the Coolant Purification System [KBE],\u201d October 2023.",
+      "primary_id": "SMR0000789",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRequirements Specification for the Coolant Purification System \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 39,
+      "raw": "Rolls-Royce SMR Limited, \u201cRequirements Specification for the Chemistry and Volume Control System [KB], SMR0000779/002,\u201d Rolls-Royce SMR Limited, Derby, United Kingdom, October 2023.",
+      "primary_id": "SMR0000779/002",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRequirements Specification for the Chemistry and Volume Control System \u201d Rolls Royce SMR Limited Derby United Kingdom",
+      "version": null,
+      "issue": null,
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 40,
+      "raw": "Rolls-Royce SMR Limited, SMR0000793 Issue 2, \u201cSystem Description for the Level and Volume Control System [KBA],\u201d October 2023.",
+      "primary_id": "SMR0000793",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Description for the Level and Volume Control System \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 41,
+      "raw": "Rolls-Royce SMR Limited, SMR0000795 Issue 2, \u201cSystem Description for the Chemistry Control System [KBD],\u201d October 2023.",
+      "primary_id": "SMR0000795",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Description for the Chemistry Control System \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 42,
+      "raw": "Rolls-Royce SMR Limited, SMR0000796 Issue 2, \u201cSystem Description for the Coolant Purification System [KBE],\u201d October 2023.",
+      "primary_id": "SMR0000796",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Description for the Coolant Purification System \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 43,
+      "raw": "Rolls-Royce SMR Limited, SMR0000342 Issue 2, \u201cRequirements Specification from the Cold Shutdown Cooling System [JNA],\u201d July 2023.",
+      "primary_id": "SMR0000342",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRequirements Specification from the Cold Shutdown Cooling System \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 44,
+      "raw": "Rolls-Royce SMR Limited, SMR000343 Issue 2, \u201cAllocated Requirements Specification from the Cold Shutdown Cooling System [JNA],\u201d July 2023.",
+      "primary_id": "SMR000343",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cAllocated Requirements Specification from the Cold Shutdown Cooling System \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 45,
+      "raw": "Rolls-Royce SMR Limited, SMR0000338 Issue 2, \u201cSystem Design Description for the Cold Shutdown Cooling System [JNA],\u201d July 2023. Page 75 of 81 Retention Category A Public \u2013 Not Listed \u2013 Not Subject to Export Controls 5.16 Appendix A: Claims, Arguments, Evidence Table 5.16-1 provides a mapping of the claims to the corresponding sections of the chapter that summarise the arguments and /or evidence. The full decomposition  of claims and link to underpinning Tier 2 and Tier 3 information containing the detailed arguments and evidence is presented in the E3S Case Route Map",
+      "primary_id": "SMR0000338",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Cold Shutdown Cooling System \u201d . Page 75 of 81 Retention Category A Public Not Listed Not Subject to Export Controls 5.16 Appendix A Claims Arguments Evidence Table 5.16 1 provides a mapping of the claims to the corresponding sections of the chapter that summarise the arguments and /or evidence. The full decomposition of claims and link to underpinning Tier 2 and Tier 3 information containing the detailed arguments and evidence is presented in the Case Route Map",
+      "version": null,
+      "issue": "2",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 5,
+      "raw": ". The route map includes the trajectory of Tier 2 and Tier 3 information as the generic E3S Case develops, which will be incorporated into Tier 1 chapters as it becomes available and in line with generic E3S Case issues described in",
+      "primary_id": "E3S",
+      "alt_ids": [],
+      "title": "The route map includes the trajectory of Tier 2 and Tier 3 information as the generic Case develops which will be incorporated into Tier 1 chapters as it becomes available and in line with generic E3S Case issues described in",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 4,
+      "raw": ". Table 5.16-1: Mapping of Claims to Chapter Sections Claim Section of Chapter 5 containing arguments / evidence summary The Reactor Pressure Vessel [JAA] Non-Functional System Requirements are complete Section 5.4.2.2 The Reactor Pressure Vessel [JAA] Non-Functional System Requirements are correctly assigned Section 5.4.2.2 The Reactor Pressure Vessel [JAA] codes and standards are correctly assigned Section 5.0.4 Safety Requirements for the Reactor Pressure Vessel [JAA] are complete Section 5.4.2.1 Environmental Functional Requirements for the Reactor Pressure Vessel [JAA] are complete None at this revision Security Functional Requirements for the Reactor Pressure Vessel [JAA] are complete None at this revision Safeguards Functional Requirements for the Reactor Pressure Vessel [JAA] are complete None at this revision The Reactor Pressure Vessel [JAA] is classified correctly Section 5.4.2.3 The Reactor Pressure Vessel [JAA] design achieves its E3S functional requirements Section 5.4.6 The Reactor Pressure Vessel [JAA] design achieves its E3S non- functional system requirements Section 5.4.6 Structural integrity is substantiated commensurate with the SSC classification Covered in E3S Case Chapter 23 The Reactor Pressure Vessel [JAA] design definition is verified to meet its requirements Section 5.4.6 The Reactor Pressure Vessel [JAA] system is validated to meet its E3S functions Not covered in this revision Verification of the Reactor Pressure Vessel [JAA] system is preserved through its operational life Not covered in this revision Reactor Coolant System [JE] Section 5.3",
+      "primary_id": "E3S",
+      "alt_ids": [],
+      "title": "Table 5.16 1 Mapping of Claims to Chapter Sections Claim Section of Chapter 5 containing arguments / evidence summary The Reactor Pressure Vessel Non Functional System Requirements are complete Section 5.4.2.2 The Reactor Pressure Vessel Non Functional System Requirements are correctly assigned Section 5.4.2.2 The Reactor Pressure Vessel codes and standards are correctly assigned Section 5.0.4 Safety Requirements for the Reactor Pressure Vessel are complete Section 5.4.2.1 Environmental Functional Requirements for the Reactor Pressure Vessel are complete None at this revision Security Functional Requirements for the Reactor Pressure Vessel are complete None at this revision Safeguards Functional Requirements for the Reactor Pressure Vessel are complete None at this revision The Reactor Pressure Vessel is classified correctly Section 5.4.2.3 The Reactor Pressure Vessel design achieves its functional requirements Section 5.4.6 The Reactor Pressure Vessel design achieves its E3S non functional system requirements Section 5.4.6 Structural integrity is substantiated commensurate with the SSC classification Covered in E3S Case Chapter 23 The Reactor Pressure Vessel design definition is verified to meet its requirements Section 5.4.6 The Reactor Pressure Vessel system is validated to meet its E3S functions Not covered in this revision Verification of the Reactor Pressure Vessel system is preserved through its operational life Not covered in this revision Reactor Coolant System Section 5.3",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    }
+  ]
+}
