@@ -6,6 +6,7 @@ from typing import List, Dict, Any
 
 
 def export_csv(results_dir: Path, out_csv: Path) -> None:
+    """Export all references in `results_dir` (JSON) to a CSV at `out_csv`."""
     rows: List[Dict[str, Any]] = []
     for p in sorted(results_dir.glob("*.json")):
         if p.name == "summary.json":
@@ -53,6 +54,7 @@ def export_csv(results_dir: Path, out_csv: Path) -> None:
 
 
 def main():
+    """CLI entry: parse args and export a combined CSV."""
     ap = argparse.ArgumentParser(description="Export references from per-file JSONs into a CSV")
     ap.add_argument("results_dir", type=Path, help="Directory containing per-file JSON results")
     ap.add_argument("--out", type=Path, default=Path("data/sample_reports/results/final/all_refs.csv"), help="Output CSV path")
@@ -60,6 +62,10 @@ def main():
     export_csv(args.results_dir, args.out)
 
 
+"""Export references from per-file JSON results into a single CSV.
+
+Reads all JSON result files in a directory (skipping summary.json) and writes a
+flat CSV with one row per extracted reference across all inputs.
+"""
 if __name__ == "__main__":
     main()
-

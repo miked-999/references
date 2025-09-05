@@ -125,7 +125,7 @@ Notes:
 
 ## Reference Extraction (Standalone Scripts)
 
-Two experimental extractors parse references directly from PDFs/DOCX without integrating with the app yet. Both expect the References chapter to be the last heading matching `<number> References` (case sensitive). Headers/footers repeated across pages are heuristically removed for PDFs.
+The extractor parses references directly from PDFs/DOCX without integrating with the app yet. It expects the References chapter to be the last heading matching `<number> References` (case sensitive). Headers/footers repeated across pages are heuristically removed for PDFs.
 
 - Classic (regex/NLP heuristics):
 
@@ -138,21 +138,16 @@ Two experimental extractors parse references directly from PDFs/DOCX without int
     - Trims at common sentinels after the heading (e.g., `Appendix`, `Abbreviations`, `Acronyms`, `Glossary`).
     - Accepts heading synonyms as fallbacks: `Reference List`, `Bibliography`, `Citations`.
 
-- LLM-assisted (Ollama):
-
-  - Command: `python3 -m scripts.extract_references_ollama data/sample_reports/pdfs -m llama3.1 -o data/refs_ollama.json`
-  - Requires locally running Ollama (`ollama serve`) with a suitable model pulled (e.g., `ollama pull llama3.1`). No network calls are made beyond `http://localhost:11434`.
-
 Notes:
 - The parser looks for the last occurrence of a heading matching `^\d+\s+References$`. If not found, it falls back to a standalone `References` line and flags a warning.
 - PDF header/footer removal uses repeated top/bottom lines across the first 10 pages; adjust in `scripts/utils/text_extract.py` if needed.
 - Heuristics aim to extract report IDs (e.g., tokens with letters, digits and dashes/underscores), versions (`v2.0.3` or `Version 2.0`), issues (`Issue 3`), and month-year dates. Titles are inferred from the remainder.
 
-### Batch and CSV export
+### Batch, Logging, and CSV export
 
 - Run over a directory of PDFs/DOCX and write per-file JSON and a summary:
 
-  `python3 -m scripts.batch_extract_regex data/sample_reports/pdfs --outdir data/sample_reports/results --summary data/sample_reports/results/summary.json`
+  `python3 -m scripts.batch_extract_regex data/sample_reports/pdfs --outdir data/sample_reports/results --summary data/sample_reports/results/summary.json --log data/sample_reports/results/batch.log`
 
 - Export all parsed references to CSV (for quick QA):
 

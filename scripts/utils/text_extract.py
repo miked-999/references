@@ -1,3 +1,17 @@
+"""Text extraction utilities for reference parsing.
+
+This module provides helpers to extract and normalize text from PDFs/DOCX,
+strip common headers/footers, detect the References section (with flexible
+heading patterns, including alphanumeric sections), and optionally bound the
+search using a Table of Contents.
+
+Key entry points:
+- load_pdf_text: extract per-page text from a PDF.
+- load_docx_text: extract paragraph text from a DOCX file.
+- find_references_section: locate the last References heading and return tail.
+- detect_toc_reference_pages: bound a PDF page range using TOC when present.
+"""
+
 import re
 from dataclasses import dataclass
 from pathlib import Path
@@ -6,6 +20,12 @@ from typing import Iterable, List, Optional, Tuple
 
 @dataclass
 class PageText:
+    """Container for one page of text.
+
+    Attributes:
+        index: Zero-based page index within the document.
+        lines: List of raw text lines as extracted for this page.
+    """
     index: int
     lines: List[str]
 
@@ -14,10 +34,15 @@ HEADER_FOOTER_SAMPLE_PAGES = 10
 
 
 def _clean_lines(blob: str) -> List[str]:
+    """Split a text blob into lines and strip trailing whitespace."""
     return [ln.rstrip() for ln in blob.splitlines()]
 
 
 def _most_common(items: Iterable[str], min_fraction: float, total_pages: int) -> set[str]:
+    """Return strings occurring in at least `min_fraction` of `total_pages`.
+
+    Used to detect repeated header/footer lines across pages.
+    """
     from collections import Counter
     c = Counter(items)
     threshold = max(2, int(total_pages * min_fraction))
@@ -25,6 +50,12 @@ def _most_common(items: Iterable[str], min_fraction: float, total_pages: int) ->
 
 
 def _remove_headers_footers(pages: List[PageText]) -> List[PageText]:
+    """Remove common header/footer lines repeated across early pages.
+
+    Heuristic: sample the first `HEADER_FOOTER_SAMPLE_PAGES` and collect first/
+    second and last/penultimate lines. Lines repeated in ≥60% of sampled pages
+    are stripped from all pages.
+    """
     if not pages:
         return pages
     sample = pages[:HEADER_FOOTER_SAMPLE_PAGES]
@@ -54,7 +85,11 @@ def _remove_headers_footers(pages: List[PageText]) -> List[PageText]:
 
 
 def load_pdf_text(path: Path, remove_headers_footers: bool = True) -> List[PageText]:
-    """Return per-page text as lines. Tries PyPDF then pdfminer."""
+    """Extract per-page text from a PDF as `PageText` objects.
+
+    Attempts PyPDF first, falls back to pdfminer.six, then to the `pdftotext`
+    CLI if available. Optionally strips common headers/footers.
+    """
     # Try PyPDF
     try:
         from pypdf import PdfReader  # type: ignore
@@ -100,6 +135,7 @@ def load_pdf_text(path: Path, remove_headers_footers: bool = True) -> List[PageT
 
 
 def _extract_trailing_page_number(s: str) -> Optional[int]:
+    """Parse a trailing integer page number from a TOC line suffix, if any."""
     # Allow dotted leaders and whitespace before the page number
     m = re.search(r"(\d+)\s*$", s)
     if not m:
@@ -111,11 +147,12 @@ def _extract_trailing_page_number(s: str) -> Optional[int]:
 
 
 def detect_toc_reference_pages(pages: List[PageText]) -> Tuple[Optional[int], Optional[int], List[str]]:
-    """Heuristic: find a TOC entry like '1.9 References .... 49' on early pages and
-    use its page number range to bound the references section.
+    """Bound the References page range using Table of Contents entries.
 
-    Returns (start_page_idx, end_page_idx_exclusive, warnings).
-    Only applies to PDFs where we have pages; return (None, None, warnings) if not found.
+    Searches the first few pages for a TOC line like "1.9 References .... 49"
+    (including alphanumeric sections). Interprets the next non-empty TOC line
+    as the following chapter to determine the end page. Returns 0-based page
+    indices [start, end) and any warnings.
     """
     warnings: List[str] = []
     if not pages:
@@ -156,7 +193,7 @@ def detect_toc_reference_pages(pages: List[PageText]) -> Tuple[Optional[int], Op
 
 
 def load_docx_text(path: Path) -> List[str]:
-    """Return document text as lines (paragraphs)."""
+    """Extract DOCX paragraph text as a list of lines."""
     try:
         import docx  # type: ignore
     except Exception as e:
@@ -172,6 +209,7 @@ def load_docx_text(path: Path) -> List[str]:
 
 
 def join_pages(pages: List[PageText]) -> List[str]:
+    """Concatenate page line lists into a single list of lines."""
     lines: List[str] = []
     for p in pages:
         lines.extend(p.lines)
@@ -179,9 +217,14 @@ def join_pages(pages: List[PageText]) -> List[str]:
 
 
 def find_references_section(lines: List[str]) -> Tuple[Optional[int], List[str], List[str]]:
-    """Find the last heading like '<number> References' and return index and trailing lines.
+    """Find the last References heading and return the tail lines after it.
 
-    Returns (heading_index, references_lines, warnings)
+    Recognizes headings like "1.9 References" and alphanumeric forms like
+    "9A.11 References", with uppercase and synonym fallbacks. Also trims the
+    tail at common sentinels (Appendix, Abbreviations, Acronyms, Glossary).
+
+    Returns:
+        (heading_index, references_lines, warnings)
     """
     warnings: List[str] = []
     heading_idxs: List[int] = []

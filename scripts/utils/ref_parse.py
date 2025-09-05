@@ -100,10 +100,15 @@ class Reference:
 
 
 def group_numbered_items(lines: List[str]) -> List[Tuple[Optional[int], str]]:
-    """Group references either by lines starting with `1 ...` or inline bracketed markers like `[1] ... [2] ...`.
+    """Group references items from lines using numbering patterns.
 
-    Preference: if bracketed markers are present near the start of the section, use them to split; this avoids
-    accidental grouping on unrelated numeric starts (e.g., lists of system codes) later in the tail.
+    Two strategies:
+    - If inline bracket markers like "[1] ... [2] ..." appear near the start,
+      split on those markers (robust for dense, inline lists).
+    - Otherwise group by lines beginning with supported number formats.
+
+    Returns a list of tuples (index, body) where index may be None if no
+    numbering was detected.
     """
     blob = " ".join(ln.strip() for ln in lines if ln.strip())
 
@@ -166,6 +171,15 @@ def group_numbered_items(lines: List[str]) -> List[Tuple[Optional[int], str]]:
 
 
 def parse_reference_item(idx: Optional[int], body: str) -> Reference:
+    """Extract structured fields from a single reference item body.
+
+    Heuristics:
+    - IDs: tokens mixing letters and digits (with separators), prefer EDNS/SMR.
+    - Version: only when explicitly prefixed by v/version (avoid false matches).
+    - Issue: "Issue N" patterns.
+    - Date: month-name + year (and a few numeric alternatives), normalized.
+    - Title: body minus IDs/version/issue/date and bracketed codes.
+    """
     primary_id: Optional[str] = None
     alt_ids: List[str] = []
     version: Optional[str] = None
@@ -233,6 +247,12 @@ def parse_reference_item(idx: Optional[int], body: str) -> Reference:
 
     return Reference(
         index=idx,
+"""Reference parsing utilities (regex/NLP heuristics).
+
+This module groups reference items from lines and extracts structured fields
+from each item such as IDs, title, issue/version, and dates. It aims to be
+robust to variations in numbering formats and item formatting.
+"""
         raw=body.strip(),
         primary_id=primary_id,
         alt_ids=alt_ids,
@@ -245,5 +265,6 @@ def parse_reference_item(idx: Optional[int], body: str) -> Reference:
 
 
 def parse_references(lines: List[str]) -> List[Reference]:
+    """Parse a sequence of lines into a list of `Reference` objects."""
     items = group_numbered_items(lines)
     return [parse_reference_item(idx, body) for idx, body in items]

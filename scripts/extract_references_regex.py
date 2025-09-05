@@ -1,3 +1,9 @@
+"""CLI to extract references from PDFs/DOCX using regex/NLP heuristics.
+
+Reads a file or directory, detects the References section (with TOC bounding
+when available), groups items, extracts fields, and outputs JSON per input.
+"""
+
 import argparse
 import json
 from pathlib import Path
@@ -15,6 +21,11 @@ from scripts.utils.ref_parse import parse_references
 
 
 def extract_from_file(path: Path) -> Dict:
+    """Extract references from a single PDF/DOCX file.
+
+    Returns a result dict with keys: file, method, warnings, references (list),
+    and error if any. The references list contains structured fields per item.
+    """
     warnings: List[str] = []
     lines: List[str] = []
     method = "regex"
@@ -61,6 +72,7 @@ def extract_from_file(path: Path) -> Dict:
 
 
 def main():
+    """CLI entry point: parse args, iterate files, emit JSON results."""
     parser = argparse.ArgumentParser(description="Extract references using regex/NLP heuristics")
     parser.add_argument("input", type=Path, help="PDF/DOCX file or directory to scan")
     parser.add_argument("-o", "--out", type=Path, default=None, help="Write JSON to file")
