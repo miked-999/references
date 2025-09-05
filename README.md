@@ -31,6 +31,13 @@ Minimal internal web app to visualize relationships between papers (like Connect
    - App: http://127.0.0.1:8001/
    - API docs: http://127.0.0.1:8001/docs
 
+4. Multiple Databases (UI selector)
+
+   - The UI header includes a "Database" dropdown. Choose between:
+     - `sample_data` – your sandbox dataset
+     - `smr_data` – references extracted from sample PDFs
+   - The graph reloads automatically when switching.
+
 4. (Optional) Seed sample data:
 
    ```bash
@@ -152,3 +159,19 @@ Notes:
 - Export all parsed references to CSV (for quick QA):
 
   `python3 -m scripts.export_refs_csv data/sample_reports/results --out data/sample_reports/results/all_refs.csv`
+
+### End-to-End: Extract → Import → View
+
+1) Extract references from PDFs (per-file JSON + summary):
+
+   `python3 -m scripts.batch_extract_regex data/sample_reports/pdfs --outdir data/sample_reports/results/final --summary data/sample_reports/results/final/summary.json --log data/sample_reports/results/final/batch.log`
+
+2) Build importer-ready JSON from extraction results:
+
+   `python3 -m scripts.extracted_to_import_json data/sample_reports/results/final --out data/smr_import.json`
+
+3) Import into the `smr_data` SQLite DB (creates DB file if missing):
+
+   `python3 -m scripts.import_reports_json --truncate -i data/smr_import.json --db smr_data`
+
+4) Start the app and select the `smr_data` DB in the header dropdown.

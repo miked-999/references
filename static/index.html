@@ -14,6 +14,13 @@
         <h1>References Graph</h1>
         <p>Visualizing connections between reports.</p>
       </div>
+      <div class="db-select">
+        <label for="db-select" style="margin-right:6px;">Database</label>
+        <select id="db-select" title="Choose database">
+          <option value="sample_data">sample_data</option>
+          <option value="smr_data">smr_data</option>
+        </select>
+      </div>
       <button id="settings-btn" type="button" title="Settings" aria-label="Settings">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z" stroke="currentColor" stroke-width="1.5"/>
@@ -146,7 +153,8 @@
           try {
             const form = new FormData();
             form.append('file', file);
-            const res = await fetch(`${window.location.origin}/api/import?truncate=${truncate}`, {
+            const db = getSelectedDb();
+            const res = await fetch(`${window.location.origin}/api/import?truncate=${truncate}&db=${encodeURIComponent(db)}`, {
               method: 'POST',
               body: form,
             });
@@ -169,8 +177,15 @@
           });
         }
       }
+      function getSelectedDb() {
+        return localStorage.getItem('dbName') || 'sample_data';
+      }
+      function setSelectedDb(name) {
+        localStorage.setItem('dbName', name);
+      }
       async function fetchGraph() {
-        const url = `${window.location.origin}/api/graph`;
+        const db = getSelectedDb();
+        const url = `${window.location.origin}/api/graph?db=${encodeURIComponent(db)}`;
         const res = await fetch(url);
         if (!res.ok) throw new Error('Failed to load graph');
         return res.json();
@@ -589,6 +604,22 @@
         el.innerHTML = '<div class="error">Failed to load D3.js. Check network/CDN access.</div>';
       } else {
         initTheme();
+        // Wire DB selector
+        const dbSel = document.getElementById('db-select');
+        if (dbSel) {
+          const current = getSelectedDb();
+          dbSel.value = current;
+          dbSel.addEventListener('change', async () => {
+            const val = dbSel.value;
+            setSelectedDb(val);
+            try {
+              const data = await fetchGraph();
+              ORIGINAL_GRAPH = cloneGraphData(data);
+              populateSearchOptions(ORIGINAL_GRAPH.nodes);
+              renderGraph(cloneGraphData(ORIGINAL_GRAPH));
+            } catch (e) { console.error('Failed to switch DB', e); }
+          });
+        }
         fetchGraph()
           .then(data => {
             ORIGINAL_GRAPH = cloneGraphData(data);
