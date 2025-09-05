@@ -1,0 +1,122 @@
+[
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-9a---auxiliary-systems-v2-public-issue-clean.pdf",
+    "doc_number": "SMR0003863",
+    "title": "Chapter 9A: Auxiliary Systems",
+    "version": "4.0",
+    "date_text": null,
+    "date_norm": null,
+    "chapter": "Chapter 9A: Auxiliary Systems",
+    "warnings": []
+  },
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-10---steam-and-power-conversion-systems-v2.0.3-public-issue-clean.pdf",
+    "doc_number": "SMR0003880",
+    "title": "Chapter 10: Steam and Power",
+    "version": "4.0",
+    "date_text": null,
+    "date_norm": null,
+    "chapter": "Chapter 10: Steam and Power",
+    "warnings": []
+  },
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-2---generic-site-characteristics-v2-public-issue-clean.pdf",
+    "doc_number": "SMR0004542",
+    "title": "Chapter 2: Generic Site",
+    "version": "4.0",
+    "date_text": null,
+    "date_norm": null,
+    "chapter": "Chapter 2: Generic Site",
+    "warnings": []
+  },
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-5-reactor-coolant-system-and-associated-systems-v2-public-issue-clean.pdf",
+    "doc_number": "SMR0003984",
+    "title": "Chapter 5: Reactor Coolant",
+    "version": "4.0",
+    "date_text": null,
+    "date_norm": null,
+    "chapter": "Chapter 5: Reactor Coolant",
+    "warnings": []
+  },
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-4---reactor-fuel-and-core-v2-public-issue-clean.pdf",
+    "doc_number": "SMR0004210",
+    "title": "Chapter 4: Reactor (Fuel and",
+    "version": "4.0",
+    "date_text": null,
+    "date_norm": null,
+    "chapter": "Chapter 4: Reactor (Fuel and",
+    "warnings": []
+  },
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-11---management-of-radioactive-waste-v2-public-issue-clean.pdf",
+    "doc_number": "SMR0004502",
+    "title": "Chapter 11: Management of",
+    "version": "1.0",
+    "date_text": "May 2024",
+    "date_norm": "2024-05",
+    "chapter": "Chapter 11: Management of",
+    "warnings": []
+  },
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-9b---civil-engineering-works-and-structures-v2-public-issue-clean.pdf",
+    "doc_number": "SMR0003778",
+    "title": "Chapter 9B: Civil Engineering",
+    "version": "1.0",
+    "date_text": null,
+    "date_norm": null,
+    "chapter": "Chapter 9B: Civil Engineering",
+    "warnings": []
+  },
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-1-v2--introduction-public-issue-clean.pdf",
+    "doc_number": "SMR0004294",
+    "title": "Chapter 1: Introduction",
+    "version": "4.0",
+    "date_text": null,
+    "date_norm": null,
+    "chapter": "Chapter 1: Introduction",
+    "warnings": []
+  },
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-7---control-and-instrumentation-v2.0.4-public-issue-clean.pdf",
+    "doc_number": "SMR0003929",
+    "title": "Chapter 7: Instrumentation",
+    "version": "4.0",
+    "date_text": null,
+    "date_norm": null,
+    "chapter": "Chapter 7: Instrumentation",
+    "warnings": []
+  },
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-8---electrical-power-issue-3-(version-2)---public-issue-clean.pdf",
+    "doc_number": "SMR0004010",
+    "title": "Chapter 8: Electrical Power",
+    "version": "4.0",
+    "date_text": null,
+    "date_norm": null,
+    "chapter": "Chapter 8: Electrical Power",
+    "warnings": []
+  },
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-6---engineered-safety-features-v2-public-issue-clean.pdf",
+    "doc_number": "SMR0003771",
+    "title": "Chapter 6: Engineered",
+    "version": "4.0",
+    "date_text": null,
+    "date_norm": null,
+    "chapter": "Chapter 6: Engineered",
+    "warnings": []
+  },
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-3---e3s-objectives-and-design-rules-for-sscs-v2-public-issue-clean.pdf",
+    "doc_number": "SMR0004589",
+    "title": "Chapter 3: E3S Objectives and",
+    "version": "4.0",
+    "date_text": "May 2024",
+    "date_norm": "2024-05",
+    "chapter": "Chapter 3: E3S Objectives and",
+    "warnings": []
+  }
+]

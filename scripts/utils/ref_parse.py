@@ -1,3 +1,10 @@
+"""Reference parsing utilities (regex/NLP heuristics).
+
+This module groups reference items from lines and extracts structured fields
+from each item such as IDs, title, issue/version, and dates. It aims to be
+robust to variations in numbering formats and item formatting.
+"""
+
 import re
 from dataclasses import dataclass, asdict
 from datetime import datetime
@@ -247,12 +254,6 @@ def parse_reference_item(idx: Optional[int], body: str) -> Reference:
 
     return Reference(
         index=idx,
-"""Reference parsing utilities (regex/NLP heuristics).
-
-This module groups reference items from lines and extracts structured fields
-from each item such as IDs, title, issue/version, and dates. It aims to be
-robust to variations in numbering formats and item formatting.
-"""
         raw=body.strip(),
         primary_id=primary_id,
         alt_ids=alt_ids,

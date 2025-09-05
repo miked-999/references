@@ -1,0 +1,5419 @@
+[
+  {
+    "doc_number": "SMR0003863",
+    "title": "Chapter 9A: Auxiliary Systems",
+    "author": null,
+    "issued_date": null,
+    "version": "4.0",
+    "summary": "Extracted from document front matter",
+    "references": [
+      {
+        "doc_number": "SMR0004363",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004924",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0002155",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003023",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000983",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003977",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003745",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004589",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001391",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006900",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004846",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004779",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004780",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000469",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000574",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000578",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004646",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003297",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005472",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004444/003",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001603",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006255",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0008259",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0008253",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0008257",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005981",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "EDNS01000961623",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "EDNS01000903077",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005145",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001127",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001128",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006097",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001055",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000911",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001887",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004982",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "204895-UA00",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005633",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0008508",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0008509",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006314",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006577",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005213",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005563",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000658",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000652",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000656",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005478",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007002",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006539",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007788",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006068",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005383",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007100",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007101",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004702",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004703",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005539",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003036",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0010340",
+        "version": "1.0"
+      }
+    ]
+  },
+  {
+    "doc_number": "SMR0004363",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 23 Structural Integrity \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004924",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 1 Introduction \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0002155",
+    "title": "Rolls Royce SMR Limited \u201c Case CAE Route Map \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003023",
+    "title": "Rolls Royce SMR Limited \u201cReactor Codes and Standards \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000983",
+    "title": "Rolls Royce SMR Limited \u201cSystem Outline Description for the Handling of Nuclear Equipment System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003977",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 15 Safety Analysis \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003745",
+    "title": "Rolls Royce SMR Limited \u201cThe Handling of Nuclear Equipment System Requirements Specification \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004589",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 3 Objectives and Design Rules for SSCs \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001391",
+    "title": "Rolls Royce SMR Limited \u201cRolls Royce Small Modular Reactor Seismic Performance \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006900",
+    "title": "Rolls Royce SMR Limited \u201cReactor Island Operating Philosophy \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004846",
+    "title": "Rolls Royce SMR Limited \u201cSystem Outline Description for the Spent Fuel Storage & Cask Loading System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004779",
+    "title": "Rolls Royce SMR Limited \u201cSystem Outline Description for the Refuelling Pool \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004780",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Refuelling Cavity \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000469",
+    "title": "Rolls Royce SMR Limited \u201cSpent Fuel Pool Cooling System System Outline Description \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000574",
+    "title": "Rolls Royce SMR Limited \u201cSystem Outline Description for the Fuel Pool Purification System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000578",
+    "title": "Rolls Royce SMR Limited \u201cSystem Outline Description for the Fuel Pool Supply System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004646",
+    "title": "Rolls Royce SMR Limited \u201cReactor Island Component Decontamination System FKA System Outline Description SOD \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003297",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Fuel Rote C&I \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005472",
+    "title": "Rolls Royce SMR Limited \u201c Verification Strategy \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004444/003",
+    "title": "Rolls Royce SMR Limited SMR \u201cFault Schedule \u201d 2024",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001603",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Design Principles \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006255",
+    "title": "Rolls Royce SMR Limited \u201c Requirements Specification \u201d . Page 98 of 109 Retention Category A Public Not Listed Not Subject to Export Controls",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0008259",
+    "title": "Rolls Royce SMR Limited \u201cSpent Fuel Pool Requirements Specification \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0008253",
+    "title": "Rolls Royce SMR Limited \u201cCask Loading Pit Requirements Specification \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0008257",
+    "title": "Rolls Royce SMR Limited \u201cUpender Pit Requirements Specification \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005981",
+    "title": "Rolls Royce SMR Limited \u201cCriticality Assessment for In Core and Storage \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "EDNS01000961623",
+    "title": "Rolls Royce SMR Limited \u201cCask Loading Definition Decision Record \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "EDNS01000903077",
+    "title": "Rolls Royce SMR Limited \u201cSMR Reactor Island Operating Philosophy \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005145",
+    "title": "Rolls Royce SMR Limited \u201c Flood Up and Fuel Route Optioneering Meeting Minutes \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001127",
+    "title": "Rolls Royce SMR Limited \u201cRefuelling Cavity Requirements Specification \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001128",
+    "title": "Rolls Royce SMR Limited \u201cRefuelling Pool Requirements Specification \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006097",
+    "title": "Rolls Royce SMR Limited \u201cAllocated Requirements Specification D Module for the Refuelling Cavity System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001055",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Low Pressure Injection System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000911",
+    "title": "Rolls Royce SMR Limited \u201cSystem Description for the Emergency Core Cooling System [] \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001887",
+    "title": "Rolls Royce SMR Limited \u201cReactor Coolant Pressure Relief System System Outline Description \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004982",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 20 Chemistry \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "204895-UA00",
+    "title": "Amec Foster Wheeler \u201cPackaging of Damaged Spent Fuel \u201d 2016",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005633",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Cleaning of Fuel Assemblies \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0008508",
+    "title": "Rolls Royce SMR Limited \u201cDesign Definition Report of Fuel Transfer System Mechanical Handling [] \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0008509",
+    "title": "Rolls Royce SMR Limited \u201cDesign Definition Report of the System for Conveyance of Fuel Assemblies / Internals within Storage Area \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006314",
+    "title": "Rolls Royce SMR Limited \u201cSytem Design Description for the Fuel Transfer System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006577",
+    "title": "Rolls Royce SMR Limited \u201cMain Cooling Water System PA System Design Description \u201d Septemeber 2023",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005213",
+    "title": "Rolls Royce SMR Limited \u201cPower Station Operating Philosophy \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005563",
+    "title": "Rolls Royce SMR Limited \u201cCooling Water Island Control & Protection System Design Description \u201d . Page 99 of 109 Retention Category A Public Not Listed Not Subject to Export Controls",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000658",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Component Cooling System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000652",
+    "title": "Rolls Royce SMR Limited \u201cComponent Cooling System Requirements Specification \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000656",
+    "title": "Rolls Royce SMR Limited \u201cFunctional Bill of Materials FBoM for the Component Cooling System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005478",
+    "title": "Rolls Royce SMR Limited \u201cEssential Service Water System Design Description \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007002",
+    "title": "Rolls Royce SMR Limited \u201cEssential Service Water System PB R Requirements Specification \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006539",
+    "title": "Rolls Royce SMR Limited \u201cAuxiliary Cooling and Make Up System System Design Description \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007788",
+    "title": "Rolls Royce SMR Limited \u201cAuxiliary Cooling and Make up System PE R Requirements Specification \u201d Sptember 2023",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006068",
+    "title": "Rolls Royce SMR Limited \u201cCooling Water Systems Common Systems Design Description \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005383",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description Nuclear Sampling System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007100",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description Auxiliary Sampling System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007101",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description Process & Emissions Radiation MOnitoring System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004702",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the HVAC Systems Serving Controlled Areas and Uncontrolled Areas of Reactor Island KL \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004703",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Reactor Island Chilled Water System KJ \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005539",
+    "title": "Rolls Royce SMR Limited \u201cSMR System Design Description for Fire Extinguishing Systems XG \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003036",
+    "title": "Rolls Royce SMR Limited \u201cRolls Royce SMR Key Objectives and Assessment Criteria \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0010340",
+    "title": "Rolls Royce SMR Limited \u201cRQ Resonse \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003880",
+    "title": "Chapter 10: Steam and Power",
+    "author": null,
+    "issued_date": null,
+    "version": "4.0",
+    "summary": "Extracted from document front matter",
+    "references": [
+      {
+        "doc_number": "SMR0004924",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0002155",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001603",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004589",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003977",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000510",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006518",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004860",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005213",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003880",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0009484",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005219",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004574",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004858",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005792",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005086",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005085",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005084",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005918",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006705",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007175",
+        "version": "1.0"
+      }
+    ]
+  },
+  {
+    "doc_number": "SMR0000510",
+    "title": "Rolls Royce SMR Limited \u201cRolls Royce SMR C&I Engineering Schedule \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006518",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Categorisation and Classification Method \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004860",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Steam System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003880",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 14 Plant Construction and Commissioning \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0009484",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Main Steam Piping System for Reactor Island [] \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005219",
+    "title": "Rolls Royce SMR Limited \u201cMain Steam System Functional Bill of Materials \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004574",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the SG Relief System [] \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004858",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Feedwater System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005792",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Auxiliary Feedwater System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005086",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Generator System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005085",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Steam Turbine System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005084",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Condensate System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005918",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Steam Generator Purification System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006705",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Common Systems of the Main Turbine \u201d . Page 65 of 73 Retention Category A Private Not Listed Not Subject to Export Controls",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007175",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Turbine Island Closed Cooling Water System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004542",
+    "title": "Chapter 2: Generic Site",
+    "author": null,
+    "issued_date": null,
+    "version": "4.0",
+    "summary": "Extracted from document front matter",
+    "references": [
+      {
+        "doc_number": "SMR0001535",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "ONR-GDA-GD-007",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004294",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0002155",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "NS-TASG-GD-013",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003778",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "A1",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "EDNS01000973998",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "EDNS01000888380",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007038",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007920",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005695",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0008879",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0009084",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003863",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003771",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "EN-6",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "NS-LUP-GD-001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004571",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004010",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001389",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "EDNS0100921630",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "NS-G-3.6",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001541",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "EDNS01000962396",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004490",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004514",
+        "version": "1.0"
+      }
+    ]
+  },
+  {
+    "doc_number": "SMR0001535",
+    "title": "Rolls Royce SMR Limited \u201cRR SMR GB Generic Site Envelope \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "ONR-GDA-GD-007",
+    "title": "Office for Nuclear Regulation \u201cNew Nuclear Power Plants Generic Design Assessment Technical Guidance Revision 0 \u201d Office for Nuclear Regulation Bootle United Kingdom 2019",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004294",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 1 Introduction \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "NS-TASG-GD-013",
+    "title": "Office for Nuclear Regulation \u201cExternal Hazards Nuclear Safety Technical Assessment Guide \u201d Office for Nuclear Regulation Bootle United Kingdom 2023",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003778",
+    "title": "Rolls Royce SMR Limited. \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter Civil Engineering Works and Structures \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": [
+      {
+        "doc_number": "SMR0004294",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0002155",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006030/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001130/003",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005684",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005709/002",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003771",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004589",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003977",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005690/002",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "ANSI/ANS-2.26-2004",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005708/002",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "349M-13",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "N690-18",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "318M-08",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "NNFISS-LP2-038",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "8P",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007038/002",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005704",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005695",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004139",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005700",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005699/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005698",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005701",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005692",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005707",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005691",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005706",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "EDNS01000925476",
+        "version": "1.0"
+      }
+    ]
+  },
+  {
+    "doc_number": "A1",
+    "title": "British Standards Institution \u201cBS EN 1991 1 4 2005+ 2010 Eurocode 1. Actions on structures. General actions. Wind actions \u201d British Standards Institution London United Kingdom",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "EDNS01000973998",
+    "title": "Aktins \u201cOperating Basis Earthquake Considerations \u201d Atkins Bristol United Kingdom",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "EDNS01000888380",
+    "title": "Rolls Royce SMR Limited \u201cDesign Input Spectra for UK Generic Design Assessment \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007038",
+    "title": "Rolls Royce SMR Limited \u201cAnalysis of Background Accidental Aircraft Crash Frequency \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007920",
+    "title": "Rolls Royce SMR Limited \u201cSupporting Information for the Calculation of Aircraft Accident Frequencies \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005695",
+    "title": "Rolls Royce SMR Limited \u201cAircraft Impact Hazard Definition Report \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0008879",
+    "title": "Rolls Royce SMR Limited \u201cSpace Weather Hazard Methodology \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0009084",
+    "title": "Rolls Royce SMR Limited \u201cExternal Combined Hazards \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003863",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter Auxiliary Systems \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003771",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 6 Engineered Safety Features \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "EN-6",
+    "title": "Department of Energy and Climate Change \u201cNational Policy Statement for Nuclear Power Generation Volume I of II Part 4 \u201d The Stationery Office 23 . . Available https //assets.publishing.service.gov.uk/government/uploads/system/uploads/attachmen",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "NS-LUP-GD-001",
+    "title": "Office for Nuclear Regulation \u201cLand Use Planning and the Siting of Nuclear Installations Revision 0 \u201d Office for Nuclear Regulation Bootle United Kingdom 2018",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004571",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 19 Emergency Preparedness and Response \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004010",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 8 Electrical Power \u201d . Page 37 of 41 Retention Category A Public Not Listed Not Subject to Export Controls",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001389",
+    "title": "Rolls Royce SMR Limited \u201cRolls Royce SMR Definition of Postulated Initiating Events and Derivation of Initiating Event Frequencies \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "EDNS0100921630",
+    "title": "Rolls Royce SMR Limited \u201cFoundation Preliminary Concept Design Report \u201d 2021",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "NS-G-3.6",
+    "title": "International Atomic Energy Agency \u201cGeotechnical Aspects of Site Evaluation and Foundations for Nuclear Power Plants IAEA Safety Standards Series \u201d International Atomic Energy Agency Vienna Austria 2005",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001541",
+    "title": "Rolls Royce SMR Limited \u201cGeneric Site Description \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "EDNS01000962396",
+    "title": "Rolls Royce SMR Limited \u201cSMR Preliminary Environmental Report \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004490",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 30 Prospective Radiological Assessment at the Proposed Limits for Discharges and for an On Site Incineration \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004514",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 31 Conventional Impact Assessment \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003984",
+    "title": "Chapter 5: Reactor Coolant",
+    "author": null,
+    "issued_date": null,
+    "version": "4.0",
+    "summary": "Extracted from document front matter",
+    "references": [
+      {
+        "doc_number": "SMR0004363",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004589",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003977",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004924",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0002155",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001603/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003771",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000399",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000569",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000402",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007298",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004010",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006900",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004247",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003929",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004139",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004210",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001210",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007896",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004986",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000818",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007270",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000536",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000526",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005712",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000518",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000516",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000820",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000821",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000819",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SSG-61",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006694",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006703",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005891",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000781",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000786",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000789",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000779/002",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000793",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000795",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000796",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000342",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR000343",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000338",
+        "version": "1.0"
+      }
+    ]
+  },
+  {
+    "doc_number": "SMR0001603/001",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Design Principles \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000399",
+    "title": "Rolls Royce SMR Limited \u201cReactor Coolant System Requirements Specification \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000569",
+    "title": "Rolls Royce SMR Limited \u201cAllocated Requirements Specification for the Reactor Coolant System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000402",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Reactor Coolant System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007298",
+    "title": "Rolls Royce SMR Limited \u201cReactor Island Architectural and Layout Summary Report \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004247",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 13 Conduct of Operations \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003929",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 7 Instrumentation and Control \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004139",
+    "title": "Rolls Royce SMR Limited Isssue 3 \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 12 Radiation Protection \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004210",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 4 Reactor Fuel and Core \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001210",
+    "title": "Rolls Royce SMR Limited \u201cRequirements Specification for Reactor Pressure Vessel \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007896",
+    "title": "Rolls Royce SMR Limited \u201cReactor Pressure Vessel Component Substantiation Report \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004986",
+    "title": "Rolls Royce SMR Limited \u201cReactor System Design Description \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000818",
+    "title": "Rolls Royce SMR Limited \u201cReactor Coolant Pump System Requirements Specification \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007270",
+    "title": "Rolls Royce SMR Limited \u201cReactor Coolant Pump [] Verification Strategy \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000536",
+    "title": "Rolls Royce SMR Limited \u201cRequirements Specification for the Steam Generation System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000526",
+    "title": "Rolls Royce SMR Limited \u201cAllocated Requirements Specification for the Steam Generation System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005712",
+    "title": "Rolls Royce SMR Limited \u201cReactor Coolant Pipework System Requirements Specification \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000518",
+    "title": "Rolls Royce SMR Limited \u201cAllocated Requirements Specification for the Reactor Coolant Pipework System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000516",
+    "title": "Rolls Royce SMR Limited \u201cSystem Description for the Reactor Coolant Pipework System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000820",
+    "title": "Rolls Royce SMR Limited \u201cRequirements Specification for the Reactor Coolant Pressurising System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000821",
+    "title": "Rolls Royce SMR Limited \u201cAllocated Requirements Specification for the Reactor Coolant Pressurising System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000819",
+    "title": "Rolls Royce SMR Limited \u201cSystem Description for the Reactor Coolant Pressurising Subsystem \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SSG-61",
+    "title": "International Atomic Energy Agency \u201cFormat and Content of the Safety Analysis Report for Nuclear Power Plants Specific Safety Guide \u201d 2021",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006694",
+    "title": "Rolls Royce SMR Limited \u201cReactor Coolant Pressure Relief System Requirements Specification \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006703",
+    "title": "Rolls Royce SMR Limited \u201cAllocated Requirements Specification for the Reactor Coolant Pressure Relief Subsystem \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005891",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Reactor Coolant Pressure Relief Subsystem \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000781",
+    "title": "Rolls Royce SMR Limited \u201cRequirements Specification for the Level and Volume Control System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000786",
+    "title": "Rolls Royce SMR Limited \u201cRequirements Specification for the Chemistry Control System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000789",
+    "title": "Rolls Royce SMR Limited \u201cRequirements Specification for the Coolant Purification System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000779/002",
+    "title": "Rolls Royce SMR Limited \u201cRequirements Specification for the Chemistry and Volume Control System \u201d Rolls Royce SMR Limited Derby United Kingdom",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000793",
+    "title": "Rolls Royce SMR Limited \u201cSystem Description for the Level and Volume Control System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000795",
+    "title": "Rolls Royce SMR Limited \u201cSystem Description for the Chemistry Control System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000796",
+    "title": "Rolls Royce SMR Limited \u201cSystem Description for the Coolant Purification System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000342",
+    "title": "Rolls Royce SMR Limited \u201cRequirements Specification from the Cold Shutdown Cooling System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR000343",
+    "title": "Rolls Royce SMR Limited \u201cAllocated Requirements Specification from the Cold Shutdown Cooling System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000338",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Cold Shutdown Cooling System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004210",
+    "title": "Chapter 4: Reactor (Fuel and",
+    "author": null,
+    "issued_date": null,
+    "version": "4.0",
+    "summary": "Extracted from document front matter",
+    "references": [
+      {
+        "doc_number": "SMR0004363",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003984",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003863",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003929",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004294",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0002155",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003023",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SSR-2/1",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SSG-52",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SSG-73",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "NS-TAST-GD-075",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004982",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003771",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "PE-TECCH-24-021",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "AP1000",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0009987",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003977",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004444/003",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005675",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007359",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0009892",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005456",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005394",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006618",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007779",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005388",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000513",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0009060",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000402",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "VIPRE-01",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005991",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "ML22179A148",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "WCAP-16766-NP-A",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005993",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004555",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006249",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "WCAP-18650-NP",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "R01.COR.Task05",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "r/teams/coreInformationExchangeEXT/RRSMR/00",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003577",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004589",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0009054",
+        "version": "1.0"
+      }
+    ]
+  },
+  {
+    "doc_number": "SMR0003984",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 5 Reactor Coolant System and Associated Systems \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SSR-2/1",
+    "title": "IAEA Specific Safety Requirement Rev. 1 \u201cSafety of Nuclear Power Plants Design \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SSG-52",
+    "title": "IAEA Specific Study Guide \u201cDesign of the Reactor Core for Nuclear Power Plants \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SSG-73",
+    "title": "IAEA Specific Study Guide \u201cCore Management and Fuel Handling for Nuclear Power Plants \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "NS-TAST-GD-075",
+    "title": "Office for Nuclear Regulation \u201cSafety of Nuclear Fuel in Power Reactors \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "PE-TECCH-24-021",
+    "title": "Westinghouse Report Revision 0 \u201cFuel RCCA and Primary Source Concept Design \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "AP1000",
+    "title": "Westinghouse Electric Company LLC \u201c\u00ae pre construction safety report UKP GW Revision 1 \u201d 2017",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0009987",
+    "title": "Rolls Royce SMR Limited \u201cFuel Performance Assessment \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005675",
+    "title": "Rolls Royce SMR Limited \u201cReactor System Examination Maintenance Inspection and Testing Strategy \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007359",
+    "title": "Rolls Royce SMR Limited \u201cFuel and Core Post Irradiation Examination Strategy \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0009892",
+    "title": "Rolls Royce SMR Limited \u201cFuel and Core Design Basis Summary \u201d . Page 87 of 93 Retention Category A Public Not Listed Not Subject to Export Controls",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005456",
+    "title": "Rolls Royce SMR Limited \u201cJustification of Design Limits Fuel and Core \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005394",
+    "title": "Rolls Royce SMR Limited \u201cFuel and Core Validation Summary \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006618",
+    "title": "Rolls Royce SMR Limited \u201cFuel and Core Performance Analysis Summary \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007779",
+    "title": "Rolls Royce SMR Limited \u201cCore Design Description at Iteration 7 \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005388",
+    "title": "Rolls Royce SMR Limited \u201cReactor Physics Modelling Report \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000513",
+    "title": "Rolls Royce SMR Limited \u201cCriticality Modelling Report \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0009060",
+    "title": "Rolls Royce SMR Limited \u201cRod Ejection Accident Methodology and Analysis \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "VIPRE-01",
+    "title": "United States Nuclear Regulatory Commission and EPRI \u201cSafety Evaluation by the Office of Nuclear Reactor Regulation Relating to Mod 02 for PWR and BWR Applications Revision 3 \u201d 1993",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005991",
+    "title": "Rolls Royce SMR Limited \u201cSteady State Thermal Assessments \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "ML22179A148",
+    "title": "Westinghouse Electric Company LLC \u201c Vogtle Units 3 and 4 Technical Specification Bases \u201d US NRC ADAMS 2022",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "WCAP-16766-NP-A",
+    "title": "Westinghouse Electric Company LLC \u201c Revision 0 Westinghouse Next Generation Correlation for Predicting Critical Heat Flux in Rod Bundles with Split Vane Mixing Grids \u201d 2010",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005993",
+    "title": "Rolls Royce SMR Limited \u201cAssessment of the Impact of Manufacturing Uncertainties on Power Shapes \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004555",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 16 Operational Limits and Conditions \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006249",
+    "title": "Rolls Royce SMR Limited \u201cSub Channel Analysis Design Basis Methodology \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "WCAP-18650-NP",
+    "title": "Westinghouse Electric Company LLC \u201c Revision A Non proprietary version Technical Description of the Nuclear Fuel Design Program for the Rolls Royce Small Modular Reactor Iteration 4 Revision A \u201d 2021",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "R01.COR.Task05",
+    "title": "Constellation Energy Group \u201cRolls Royce SMR VIPRE Model for a Single Fuel Assembly \u201d . . Available https //lcnuclear.sharepoint.com/ w /r/teams/coreInformationExchangeEXT/RRSMR/Constel lation%%%%%. %20 % Page 88 of 93 Retention Category A Public Not Listed Not Subject to Export Controls Royce%%20%%80%93%%%%%%%20",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "r/teams/coreInformationExchangeEXT/RRSMR/00",
+    "title": "Constellation Energy Group \u201cEighth Core VIPRE Model \u201d . . Available https //lcnuclear.sharepoint.com/ f /% RCHIVE/Constellation%%%% e/Task%%%%?csf=1&web=1&e=",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003577",
+    "title": "Rolls Royce SMR Limited \u201cSub channel Analysis Tool Benchmarking Using PSBT Experiments \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0009054",
+    "title": "Rolls Royce SMR Limited \u201c Flow Destribution Device Decision Record \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004502",
+    "title": "Chapter 11: Management of",
+    "author": null,
+    "issued_date": "2024-05-01",
+    "version": "1.0",
+    "summary": "Extracted from document front matter",
+    "references": [
+      {
+        "doc_number": "SMR0004486",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005548",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0008127",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0002131",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0010323",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0002155",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004294",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003023",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000631",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000746",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001122",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007665",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007016",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0008113",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000894",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003323",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006746",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "EDNS01000893358",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "EDNS01000900346",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004702",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "EDNS01000887611",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000632",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000844",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000849",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000852",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000848",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004363",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005213",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004247",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003911",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "HSG253",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004769",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "EDNS01000488614",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004589",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004683",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000316",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR000314",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000315",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000798",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003206",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0002064",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000839",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006031",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000843",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006117",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006118",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006119",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006121",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006122",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001535",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006222",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "EDNS01000900096/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003764",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006498",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007883",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001530",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001123",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003205",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000579",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000640",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006048",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005688",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005128",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006485",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003223",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001522",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0008372",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "WPS/850/03",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "WPS/870/03",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004487",
+        "version": "1.0"
+      }
+    ]
+  },
+  {
+    "doc_number": "SMR0004486",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 29 Quantification of Radioactive Effluent Discharges and Proposed Limits \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005548",
+    "title": "Rolls Royce SMR Limited \u201cIdentification of Environmental Functions and Environmental Measures \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0008127",
+    "title": "Rolls Royce SMR Limited \u201cDecommissioning and Waste Management Plan \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0002131",
+    "title": "Rolls Royce SMR Limited \u201cRolls Royce Small Modular Reactor Integrated Waste Strategy \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0010323",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 28 Sampling and Monitoring Arrangements \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000631",
+    "title": "Rolls Royce SMR Limited \u201cSMR System Design Description for Liquid Radioactive Effluent Processing System KNF \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000746",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Gaseous Radioactive Effluent Treatment System KPL \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001122",
+    "title": "Rolls Royce SMR Limited \u201cRolls Royce Small Modular Reactor Solid Operational Waste Identification \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007665",
+    "title": "Rolls Royce SMR Limited \u201cRolls Royce Small Modular Reactor Disposability Case Report \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007016",
+    "title": "Rolls Royce SMR Limited \u201cLow Level Waste Arisings Technical Note \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0008113",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 27 Demonstration of Best Available Techniques \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000894",
+    "title": "Rolls Royce SMR Limited \u201cNormal Operation Sensitivity Source Term Dataset \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003323",
+    "title": "Rolls Royce SMR Limited \u201cWaste Treatment Systems Mass and Activity Balance MAB Tool \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006746",
+    "title": "Rolls Royce SMR Limited \u201cWet Solid Low Level Waste LLW and Intermediate Level Waste ILW Activities Quantification \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "EDNS01000893358",
+    "title": "Atkins \u201cSpent Liquid Effluent Optioneering \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "EDNS01000900346",
+    "title": "Atkins \u201cTritium Balance and Discharges Study \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "EDNS01000887611",
+    "title": "Rolls Royce SMR Limited \u201cUK SMR Environment. Safety Security and Safeguards Categorisation and Classification Method \u201d . Page 80 of 92 Retention Category A Public Not Listed Not Subject to Export Controls",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000632",
+    "title": "Rolls Royce SMR Limited \u201cSMR System Design Description Reactor Island Drainage System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000844",
+    "title": "Rolls Royce SMR Limited \u201cRequirements Specification for the KN_KNF Radioactive Liquid Effluent Treatment System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000849",
+    "title": "Rolls Royce SMR Limited \u201cReactor Island Collection & Drainage System Requirements Specification \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000852",
+    "title": "Rolls Royce SMR Limited \u201cFunctional Bill of Materials FBoM for the Reactor Island Collection & Drainage System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000848",
+    "title": "Rolls Royce SMR Limited \u201cFunctional Bill of Materials for KNF \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003911",
+    "title": "Rolls Royce SMR Limited \u201cRR SMR HMI Style Guide \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "HSG253",
+    "title": "Health and Safety Executive \u201cThe safe isolation of plant and equipment \u201d 2006",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004769",
+    "title": "Rolls Royce SMR Limited \u201cActive Waste Systems Bulk Shielding Assessment \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "EDNS01000488614",
+    "title": "Rolls Royce Report \u201cSMR Installation and Commissioning Policy \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004683",
+    "title": "Rolls Royce SMR Limited \u201cApproach for Optimisation through the Application of BAT \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000316",
+    "title": "Rolls Royce SMR Limited \u201c Collection and Drainage of Radioactive Effluents Decision File \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR000314",
+    "title": "Rolls Royce SMR Limited \u201cDecision File KNF Degasser and Evaporator Heating Method \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000315",
+    "title": "Rolls Royce SMR Limited \u201cDecision File KNF Primary and Spent Effluent Processing and Treatment Train Merging \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000798",
+    "title": "Rolls Royce SMR Limited \u201cKBE Coolant Purification System Architecture Decision File on Pressure Filter Type and Arrangement and Changeout Method Component Location and Containment Isolation Classification \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003206",
+    "title": "Rolls Royce SMR Limited \u201c Recovery and Management of Boron Following Emergency Boron Injection \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0002064",
+    "title": "Rolls Royce SMR Limited \u201c Management of Active Steam Generator Blowdown \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000839",
+    "title": "Rolls Royce SMR Limited \u201cGaseous Radioactive Effluent Treatment System KP/KPL Requirements Specification \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006031",
+    "title": "Rolls Royce SMR Limited \u201cRequirements Specification R module for KL System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000843",
+    "title": "Rolls Royce SMR Limited \u201cGaseous Radioactive Effluent Treatment System Functional Bill of Materials \u201d . Page 81 of 92 Retention Category A Public Not Listed Not Subject to Export Controls",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006117",
+    "title": "Rolls Royce SMR Limited \u201cFunctional Bill of Materials for the KLA System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006118",
+    "title": "Rolls Royce SMR Limited \u201cFunctional Bill of Materials for the KLB System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006119",
+    "title": "Rolls Royce SMR Limited \u201cFunctional Bill of Materials for the KLC System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006121",
+    "title": "Rolls Royce SMR Limited \u201cFunctional Bill of Materials for the KLF System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006122",
+    "title": "Rolls Royce SMR Limited \u201cFunctional Bill of Materials for the KLL System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006222",
+    "title": "Rolls Royce SMR Limited \u201cGaseous Radioactive Waste Processing System and Gaseous Effluent Treatment System Detailed Verification Strategy \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "EDNS01000900096/001",
+    "title": "Atkins \u201cGaseous waste management optioneering \u201d 2020",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003764",
+    "title": "Rolls Royce SMR Limited \u201c Design of Reactor Island HVAC HEPA Filters Decision Record \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006498",
+    "title": "Rolls Royce SMR Limited \u201cAssumptions for Gaseous Radioactive Effluent Treatment System Requirements Module \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007883",
+    "title": "Rolls Royce SMR Limited \u201cCategorisation and Classification for Solid Radioactive Waste Storage System KME Safety Functions \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001530",
+    "title": "Rolls Royce SMR Limited \u201cFunctional Bill of Materials for the Temporary storage system for wet and dry ILW \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001123",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Solid Radioactive Waste Management System KM \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003205",
+    "title": "Rolls Royce SMR Limited \u201c Pump Type Selection and Pumping Strategy \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000579",
+    "title": "Rolls Royce SMR Limited \u201cOptioneering of Methods for Treatment of Solid Radioactive Waste \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000640",
+    "title": "Rolls Royce SMR Limited \u201cOptioneering for Grout Treatment of ILW and LLW Wet and Solid Wastes \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006048",
+    "title": "Rolls Royce SMR Limited \u201c[] System Architecture for & Reactor Island Sampling Systems Decision Record \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005688",
+    "title": "Rolls Royce SMR Limited \u201cOptions Assessment Installation Location for Wet ILW Cementation System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005128",
+    "title": "Rolls Royce SMR Limited \u201c Wet Solid Radioactive Waste Container Decision \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006485",
+    "title": "Rolls Royce SMR Limited \u201cManagement of Dry Solid Intermediate Level Radioactive Waste \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003223",
+    "title": "Rolls Royce SMR Limited \u201cSolid Radioactive Waste Collection System Containment Strategy \u201d . Page 82 of 92 Retention Category A Public Not Listed Not Subject to Export Controls",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001522",
+    "title": "Rolls Royce SMR Limited \u201cSolid Radioactive Waste Management System KM Requirements Specification \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0008372",
+    "title": "Rolls Royce SMR Limited \u201cSolid Radioactive Waste Storage Syste Assumptions \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "WPS/850/03",
+    "title": "Radioactive Waste Management \u201cGeological Disposal Waste Package Data and Information Recording Requirements Explanatory Material and Guidance \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "WPS/870/03",
+    "title": "Radioactive Waste Management \u201cGeological Dispoal Long term Management of Information and Records Explanatory Material and Guidance \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004487",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 24 ALARP Summary \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006030/001",
+    "title": "Rolls Royce SMR Limited \u201cCivil and Structural Codes and Standards Policy \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001130/003",
+    "title": "Rolls Royce SMR Limited \u201cMaterial Code Compliance \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005684",
+    "title": "Rolls Royce SMR Limited \u201cOverview of RR SMR Civil Engineering Structures \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005709/002",
+    "title": "Rolls Royce SMR Limited \u201cAircraft Impact Design Philosophy and Method \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005690/002",
+    "title": "Rolls Royce SMR Limited \u201cDesign Basis for Reactor Island Structures \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "ANSI/ANS-2.26-2004",
+    "title": "American National Standards Institute \u201c Categorization Of Nuclear Facility Structures Systems And Components For Seismic Design\u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005708/002",
+    "title": "Rolls Royce SMR Limited \u201cStructural Design Method Statement \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "349M-13",
+    "title": "American Concrete Institute \u201cACI Code Requirement for Nuclear Safety Related Concrete Structures \u201d 2014",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "N690-18",
+    "title": "American Institute of Steel Construction \u201cANSI/AISC Specificaton for Safety Related Steel Structures for Nuclear Facilities \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "318M-08",
+    "title": "American Concrete Institute \u201cACI Building Code Requirements for Structural Concrete \u201d 2008",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "NNFISS-LP2-038",
+    "title": "ENEA \u201cGuidelines Proposals for the Seismic Isolation of Nuclear Power \u201d . Page 52 of 58 Retention Category A Public Not Listed Not Subject to Export Controls",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "8P",
+    "title": "Nuclear Energy Institute \u201cMethodology for Performing Aircraft Impact Assessments for New Plant Designs NEI 07 13 Revision \u201d 2011",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007038/002",
+    "title": "Rolls Royce SMR Limited \u201cAnalysis of Background Accidental Aircraft Crash Frequency \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005704",
+    "title": "Rolls Royce SMR Limited \u201cDesign Description for Reactor Island Foundation and Seismic Isolation System Structures \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005700",
+    "title": "Rolls Royce SMR Limited \u201cDesign Description for Reactor Island Basemat and Containment Support \u201d December 203",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005699/001",
+    "title": "Rolls Royce SMR Limited \u201cDesign Description for Reactor Island Fuelling Block \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005698",
+    "title": "Rolls Royce SMR Limited \u201cDesign Description Document for Recator Island Process Clusters \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005701",
+    "title": "Rolls Royce SMR Limited \u201cDesign Description for Reactor Island Hazard Shield \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005692",
+    "title": "Rolls Royce SMR Limited \u201cDesign Basis for Essential Services Water System ESWS Structures \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005707",
+    "title": "Rolls Royce SMR Limited \u201cSMR Design Description Document for Essential Services Water System ESWS Structures \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005691",
+    "title": "Rolls Royce SMR Limited \u201cDesign Basis for Back up Generation Structures \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005706",
+    "title": "Rolls Royce SMR Limited \u201cSMR Design Description Document for Back Up Generation Structures \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "EDNS01000925476",
+    "title": "Rolls Royce SMR Limited \u201cSeismic Base Isolation Concept Design \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004294",
+    "title": "Chapter 1: Introduction",
+    "author": null,
+    "issued_date": null,
+    "version": "4.0",
+    "summary": "Extracted from document front matter",
+    "references": [
+      {
+        "doc_number": "SMR0001603/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "C3.2.2-2",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0009132",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004542",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000627",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SSG-61",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "ONR-CNSS-MAN-001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "NP-T-2.9",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0002155",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "ONR-GDA-GD-006",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001328",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0009043",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0002183/002",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004334",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0002119",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000520/003",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003036/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "TS-DD-02",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004589",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004555",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001035",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "C3.2.1-2",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "C3.2.1-9",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0009029",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001286",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001287",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007298",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006243",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004210",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003771",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003984",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003929",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003863",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004502",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003005",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003880",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004010",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003778",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005213",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004247",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004487",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0008113",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0010323",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0010327",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004486",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004490",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004514",
+        "version": "1.0"
+      }
+    ]
+  },
+  {
+    "doc_number": "C3.2.2-2",
+    "title": "Rolls Royce SMR Limited Conduct Design Optioneering",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0009132",
+    "title": "Rolls Royce SMR Limited Environment Safety Security and Safeguards Requirements and Analysis Arrangements 2023",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004542",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 2 Generic Site Characteristics \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000627",
+    "title": "Rolls Royce SMR Limited Case Development and Management Arrangements 2023",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "ONR-CNSS-MAN-001",
+    "title": "\u201cONR Nuclear Material Accountancy Control and Safeguards \u201d 2022",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "NP-T-2.9",
+    "title": "IAEA International Safeguards in the Design of Nuclear Reactors",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "ONR-GDA-GD-006",
+    "title": "ONR Revision 0 \u201cNew Nuclear Power Plants Generic Design Assessment Guidance to Requesting Parties \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001328",
+    "title": "Rolls Royce SMR Limited Regulatory Affairs Group Functional Manual 2023",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0009043",
+    "title": "Rolls Royce SMR Limited Rolls Royce SMR GDA Design Reference Report",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0002183/002",
+    "title": "Rolls Royce SMR Limited \u201cRolls Royce SMR Generic Design Assessment Scope \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004334",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 17 Management for and Quality Assurance \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0002119",
+    "title": "Rolls Royce SMR Identifying recording and tracking GDA and Licensing Assumptions and Commitments 2023",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000520/003",
+    "title": "Rolls Royce SMR Limited \u201cEngineering Management Plan for Rolls Royce SMR \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003036/001",
+    "title": "Rolls Royce SMR Limited \u201cRolls Royce SMR Programme Key Objectives and Assessment Criteria \u201d 2022",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "TS-DD-02",
+    "title": "Rolls Royce SMR Limited SMR Decision Record Template",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001035",
+    "title": "Rolls Royce SMR Limited SMR Programme Maturity and Gates Review Definition",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "C3.2.1-2",
+    "title": "Rolls Royce SMR Limited Definition Review DR Process. Page 50 of 60 Retention Category A Public Not Listed Not Subject to Export Controls",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "C3.2.1-9",
+    "title": "Rolls Royce SMR Limited Manage Change Process",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0009029",
+    "title": "Rolls Royce SMR Limited Design Report",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001286",
+    "title": "Rolls Royce SMR Limited General Arrangement Site Plan Whole Site",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001287",
+    "title": "Rolls Royce SMR Limited General Arrangement Site Plan Berm Site",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006243",
+    "title": "Rolls Royce SMR Limited Rolls Royce Small Modular Reactor Power Station Data Sheets",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003005",
+    "title": "Rolls Royce SMR Limited Reactor Island Composite P&ID 2023",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0010327",
+    "title": "Rolls Royce SMR Limited Environment Safety Security and Safeguards Case Tier 1 Chapter 25 Detailed Information about the Design",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003929",
+    "title": "Chapter 7: Instrumentation",
+    "author": null,
+    "issued_date": null,
+    "version": "4.0",
+    "summary": "Extracted from document front matter",
+    "references": [
+      {
+        "doc_number": "SMR0004272",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004294",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0002155",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003977",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004444",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007556",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000510",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004589",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003771",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004010",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004619",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004666",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "2017/IEEE",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006518",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001391",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007783",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005213",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0008081",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0008369",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007347",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007690",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0008137",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005258",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0008638",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007782",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006126",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005933",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005562",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003863",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004520",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "E3S",
+        "version": "1.0"
+      }
+    ]
+  },
+  {
+    "doc_number": "SMR0004272",
+    "title": "Rolls Royce SMR Limited \u201cReactor Island C&I Codes and Standards Selection Report \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004444",
+    "title": "Rolls Royce SMR Limited \u201cRolls Royce SMR Fault Schedule \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007556",
+    "title": "Rolls Royce SMR Limited \u201cSMR System Design Description Reactor Island Control and Protection Systems \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004619",
+    "title": "Rolls Royce SMR Limited \u201cSMR Controls & Instrumentation Design for EMIT Strategy \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004666",
+    "title": "Rolls Royce SMR Limited \u201cC&I Safety and Cyber Security Integration Strategy \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "2017/IEEE",
+    "title": "BSI \u201cNuclear power plants Instrumentation control and electrical power systems Guidance for the application of IEC 63147 Std 497\u2122 2016 \u201d BSI Group 2017",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007783",
+    "title": "Rolls Royce SMR Limited \u201cSMR System Design Description Reactor Plant Control System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0008081",
+    "title": "Rolls Royce SMR Limited \u201cApproach to Verification of C&I Systems \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0008369",
+    "title": "Rolls Royce SMR Limited \u201cApproach to Integration and Validation of C&I Systems \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007347",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Reactor Protection System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007690",
+    "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Diverse Protection System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0008137",
+    "title": "Rolls Royce SMR Limited \u201cDPS Architecture \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005258",
+    "title": "Rolls Royce SMR Limited \u201cSevere Accident Management Strategy \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0008638",
+    "title": "Rolls Royce SMR Limited \u201cSMR System Design Description Accident Management System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007782",
+    "title": "Rolls Royce SMR Limited \u201cSMR System Design Description Reactor Plant Monitoring System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006126",
+    "title": "Rolls Royce SMR Limited \u201cSMR System Design Description Feedwater Steam & Condensate Control & rotection System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005933",
+    "title": "Rolls Royce SMR Limited \u201cSMR System Design Description Turbine Island Control & Protection System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005562",
+    "title": "Rolls Royce SMR Limited \u201cCooling Water Island Control & Protection System Design Description \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004520",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 18 Human Factors Engineering \u201d . Page 62 of 66 Retention Category A Public Not Listed Not Subject to Export Controls 7.12 Appendix A Claims Arguments Evidence Table 7.12 1 provides a mapping of the claims to the corresponding sections of the chapter that summarise the arguments and/or evidence. The full decomposition of claims and link to underpinning Tier 2 and Tier 3 information containing the detailed arguments and evidence is presented in the Case Route Map",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "E3S",
+    "title": "The route map includes the trajectory of Tier 2 and Tier 3 information as the generic Case develops which will be incorporated into Tier 1 chapters as it becomes available and in line with generic E3S Case issues described in",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004010",
+    "title": "Chapter 8: Electrical Power",
+    "author": null,
+    "issued_date": null,
+    "version": "4.0",
+    "summary": "Extracted from document front matter",
+    "references": [
+      {
+        "doc_number": "SMR0004924/003",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0002155/003",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006160/002",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003929/003",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006019/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001400/003",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006329/002",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006330/002",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006331/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006332/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000975/003",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006684/002",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001287/003",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0008140/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007514/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007515/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007516/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006010/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001603/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001535/002",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005438/002",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006313/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003977/003",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004444/003",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006518/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001391/002",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003587/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004363/003",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003863/003",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005213/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006900/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "EDNS01000540444/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004289/003",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "EDNS01000488614/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SSG-28",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001389/004",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SSG-34",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003534/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001033/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003533/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006241/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000520/003",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004589/003",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004487/003",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0008113/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004682/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004293/003",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "E3S",
+        "version": "1.0"
+      }
+    ]
+  },
+  {
+    "doc_number": "SMR0004924/003",
+    "title": "RR SMR Report \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 1 Introduction \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0002155/003",
+    "title": "RR SMR Report \u201c Case CAE Route Map \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006160/002",
+    "title": "RR SMR Report \u201cElectrical Power System Codes and Standards \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003929/003",
+    "title": "RR SMR Report \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 7 Instrumentation and Control \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006019/001",
+    "title": "RR SMR Report \u201cSystem Design Description for the Electrical Systems \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001400/003",
+    "title": "RR SMR Report \u201cKey Single Line Diagram Electrical Power System \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006329/002",
+    "title": "RR SMR Report \u201cEssential Reactor Island Single Line Diagram \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006330/002",
+    "title": "RR SMR Report \u201cEssential Turbine Island Single Line Diagram \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006331/001",
+    "title": "RR SMR Report \u201cEssential Balance Of Plant Single Line Diagram \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006332/001",
+    "title": "RR SMR Report \u201cEssential All Other Areas Single Line Diagram \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000975/003",
+    "title": "RR SMR Report \u201cOverall Electrical Load Schedule \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006684/002",
+    "title": "RR SMR Report \u201cElectrical Systems Layout Plan Report \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001287/003",
+    "title": "RR SMR Report \u201cGeneral Arrangement Site Plan Berm Site \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0008140/001",
+    "title": "RR SMR Report \u201cReactor Island EC&I Systems Layout Summary Report \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007514/001",
+    "title": "RR SMR Report \u201cTURBINE ISLAND LEVEL 00 GENERAL ARRANGEMENT FLOOR PLAN \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007515/001",
+    "title": "RR SMR Report \u201cTURBINE ISLAND LEVEL 02 GENERAL ARRANGEMENT FLOOR PLAN \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0007516/001",
+    "title": "RR SMR Report \u201cTURBINE ISLAND LEVEL 04 GENERAL ARRANGEMENT FLOOR PLAN \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006010/001",
+    "title": "RR SMR Report \u201cElectrical Design Rules \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001535/002",
+    "title": "RR SMR Report \u201cRR SMR GB Generic Site Envelope \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005438/002",
+    "title": "RR SMR Report \u201cSMR Electrical Protection Philosophy and Smart Devices \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006313/001",
+    "title": "RR SMR Report \u201cCable Routing Philosophy \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003977/003",
+    "title": "RR SMR Report \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 15 Safety Analysis \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006518/001",
+    "title": "RR SMR Report \u201cRolls Royce SMR Environment Safety Security and Safeguards Categorisation and Classification Method \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001391/002",
+    "title": "RR SMR Report \u201cRolls Royce Small Modular Reactor Seismic Performance Classification Method \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003587/001",
+    "title": "RR SMR Report \u201c[] AC System Offsite Power Connection Decision Record \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004363/003",
+    "title": "RR SMR Report \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 23 Structural Integrity \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003863/003",
+    "title": "RR SMR Report \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter Auxiliary Systems \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005213/001",
+    "title": "RR SMR Report \u201cPower Station Operating Philosophy \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006900/001",
+    "title": "RR SMR Report \u201cReactor Island Operating Philosophy \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "EDNS01000540444/001",
+    "title": "RR SMR Report \u201cElectrical Power System Hazard Identification \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004289/003",
+    "title": "RR SMR Report \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 14 Plant Construction and Commissioning \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "EDNS01000488614/001",
+    "title": "RR SMR Report \u201cSmall Modular Reactor Installation and Commissioning Policy \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SSG-28",
+    "title": "International Atomic Energy Agency \u201cCommissioning for Nuclear Power Plants Specific Safety Guide No. \u201d 2014",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001389/004",
+    "title": "RR SMR Report \u201cRR SMR Definition of Postulated Initiating Events and Derivation of Initiating Event Frequencies \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SSG-34",
+    "title": "International Atomic Energy Agency \u201cDesign of Electrical Power Systems for Nuclear Power Plants Specific Safety Guide No. \u201d 2016",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003534/001",
+    "title": "RR SMR Report \u201c Interruptible Essential Architecture Decision Record \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0001033/001",
+    "title": "RR SMR Report \u201c Uninterruptible Power Supply Architecture Decision Record \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003533/001",
+    "title": "RR SMR Report \u201c Battery Technology \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006241/001",
+    "title": "RR SMR Report \u201cSMR Earthing & Lightning Protection Philosophy \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004589/003",
+    "title": "RR SMR Report \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 3 Objectives & Design Rules \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004487/003",
+    "title": "RR SMR Report \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 24 ALARP Summary \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0008113/001",
+    "title": "RR SMR Report \u201cEnvironment Safety Security and Safeguards Case Chapter 27 Demonstration of Best Available Techniques \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004682/001",
+    "title": "RR SMR Report \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 32 Generic Security Report \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004293/003",
+    "title": "RR SMR Report \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 33 Safeguards \u201d . Page 90 of 96 Retention Category A Public Not Listed Not Subject to Export Controls 8.8 Appendix A Claims Arguments Evidence Table 8.8 1 provides a mapping of the claims to the corresponding sections of the chapter that summarise the arguments and/or evidence. The full decomposition of claims and link to underpinning Tier 2 and Tier 3 information containing the detailed arguments and evidence is presented in the Case Route Map",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003771",
+    "title": "Chapter 6: Engineered",
+    "author": null,
+    "issued_date": null,
+    "version": "4.0",
+    "summary": "Extracted from document front matter",
+    "references": [
+      {
+        "doc_number": "SMR0004363",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004589",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003977",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004924",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0002155/003",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001603/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000213",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000942",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000911",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003880",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0007298",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004010",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006900",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004247",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003939",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000605",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000625",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003984",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000624",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000749",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000750",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000639",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000751",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000752",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000638",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005922",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004993",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006966",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0008536",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005089",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SSG-61",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006184",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004702",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004571",
+        "version": "1.0"
+      }
+    ]
+  },
+  {
+    "doc_number": "SMR0000213",
+    "title": "Rolls Royce SMR Limited \u201cRequirements Specification for Emergency Core Cooling [] \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000942",
+    "title": "Rolls Royce SMR Limited \u201cAllocated Requirements from Emergency Core Cooling [] \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003939",
+    "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Vesion 2 Tier 1 Chapter 7 Instrumentation & Control \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000605",
+    "title": "Rolls Royce SMR Limited \u201cRequirements Specification for Passive Decay Heat Removal [] \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000625",
+    "title": "Rolls Royce SMR Limited \u201cAllocated Requirements from Passive Decay Heat Removal [] \u201d Octoer 2023",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000624",
+    "title": "Rolls Royce SMR Limited \u201cSafety Measure Design Description for Passive Decay Heat Removal [] \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000749",
+    "title": "Rolls Royce SMR Limited \u201cRequirements Specification for the Scram [] Safety Measure \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000750",
+    "title": "Rolls Royce SMR Limited \u201cAllocated Requirements Specification for the Scram Function [] \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000639",
+    "title": "Rolls Royce SMR Limited \u201cScram [] Safety Measure Design Description \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000751",
+    "title": "Rolls Royce SMR Limited \u201cRequirements Specification for the Alternative Shutdown Function [] \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000752",
+    "title": "Rolls Royce SMR Limited \u201cAllocated Requirements Specification for the Alternative Shutdown Function [] \u201d . Page 102 of 110 Retention Category A Public Not Listed Not Subject to Export Controls",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0000638",
+    "title": "Rolls Royce SMR Limited \u201cSafety Measure Design Description for the Alternative Shutdown Function [] \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005922",
+    "title": "Rolls Royce SMR Limited \u201cSystem Description for the In Vessel Retention Function and Reactor Cavity Injection \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004993",
+    "title": "Rolls Royce SMR Limited \u201c Requirements Specification for the Containment Safety \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006966",
+    "title": "Rolls Royce SMR Limited \u201cAllocated Requirements D Module Specification for the Containment Measure [] \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0008536",
+    "title": "Rolls Royce SMR Limited \u201cSafety Measure Design Description for the Containment [] Safety Measure \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005089",
+    "title": "Rolls Royce SMR Limited \u201cContainment System Design Description \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006184",
+    "title": "Rolls Royce SMR Limited \u201cHRS System Design Description \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004589",
+    "title": "Chapter 3: E3S Objectives and",
+    "author": null,
+    "issued_date": "2024-05-01",
+    "version": "4.0",
+    "summary": "Extracted from document front matter",
+    "references": [
+      {
+        "doc_number": "SMR0004294",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0002155",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001603/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000531/002",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004520",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005548",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005655",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004487",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "00_Small",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "C3.1.1",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0000520/003",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003023/001",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "C3.2.1-2",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004273",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006160",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0008184",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005054",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006030",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0009111",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004555",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004289",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0008444",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0003977",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006250",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004735",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005258",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0005529",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0004542",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "C3.2.2-4",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0006518",
+        "version": "1.0"
+      },
+      {
+        "doc_number": "SMR0001391",
+        "version": "1.0"
+      }
+    ]
+  },
+  {
+    "doc_number": "SMR0000531/002",
+    "title": "Rolls Royce SMR Limited \u201cRolls Royce SMR Deterministic Safety Case Methodologies \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005655",
+    "title": "Rolls Royce SMR Limited Rolls Royce SMR Functional Security Categorisation and Classification Methodology",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "00_Small",
+    "title": "SMR DOORS Database Transverse Module / Modular Cross Cutting Concerns/Transverse Requirements Module Baseline 1.6",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "C3.1.1",
+    "title": "Rolls Royce SMR Limited Define and Manage Requirements",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0003023/001",
+    "title": "Rolls Royce SMR Limited \u201cRolls Royce Small Modular Reactor Codes and Standards \u201d",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004273",
+    "title": "Rolls Royce SMR Limited Reactor Island C&I Codes and Standards Selection Report",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006160",
+    "title": "Rolls Royce SMR Limited Electrical Power System Codes and Standards",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0008184",
+    "title": "Rolls Royce SMR Limited Reactor Island Mechanical Handling Codes & Standards",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005054",
+    "title": "Rolls Royce SMR Limited Codes and Standardsfor Mechanical Components of Safety Class 3 and Not Classified",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006030",
+    "title": "Rolls Royce SMR Limited Civil and Structural Codes and Standards Policy",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0009111",
+    "title": "Rolls Royce SMR Limited RR SMR EMIT Strategy",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004289",
+    "title": "Rolls Royce SMR Limited Environment Safety Security and Safeguards Case Tier 1 Chapter 14 Plant Construction and Commissioning",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0008444",
+    "title": "Rolls Royce SMR Limited Rolls Royce SMR Approach to Verification and Validation",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0006250",
+    "title": "Rolls Royce SMR Limited Reactor Plant Performance Design Basis Analysis Methodology . Page 35 of 47 Retention Category A Public Not Listed Not Subject to Export Controls",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0004735",
+    "title": "Rolls Royce SMR Limited Probabilistic Safety Assessment Development Strategy",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "SMR0005529",
+    "title": "Rolls Royce SMR Limited Internal Hazards Strategy",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  },
+  {
+    "doc_number": "C3.2.2-4",
+    "title": "Rolls Royce SMR Limited Design for Conventional Safety Process",
+    "author": null,
+    "issued_date": null,
+    "version": "1.0",
+    "summary": null,
+    "references": []
+  }
+]
