@@ -1,0 +1,80 @@
+[
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-1-v2--introduction-public-issue-clean.pdf",
+    "references_count": 52,
+    "warnings": [],
+    "error": null
+  },
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-10---steam-and-power-conversion-systems-v2.0.3-public-issue-clean.pdf",
+    "references_count": 21,
+    "warnings": [],
+    "error": null
+  },
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-11---management-of-radioactive-waste-v2-public-issue-clean.pdf",
+    "references_count": 73,
+    "warnings": [],
+    "error": null
+  },
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-2---generic-site-characteristics-v2-public-issue-clean.pdf",
+    "references_count": 45,
+    "warnings": [],
+    "error": null
+  },
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-3---e3s-objectives-and-design-rules-for-sscs-v2-public-issue-clean.pdf",
+    "references_count": 32,
+    "warnings": [],
+    "error": null
+  },
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-4---reactor-fuel-and-core-v2-public-issue-clean.pdf",
+    "references_count": 45,
+    "warnings": [],
+    "error": null
+  },
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-5-reactor-coolant-system-and-associated-systems-v2-public-issue-clean.pdf",
+    "references_count": 45,
+    "warnings": [],
+    "error": null
+  },
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-6---engineered-safety-features-v2-public-issue-clean.pdf",
+    "references_count": 34,
+    "warnings": [],
+    "error": null
+  },
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-7---control-and-instrumentation-v2.0.4-public-issue-clean.pdf",
+    "references_count": 36,
+    "warnings": [
+      "TOC 'next chapter' page number not found; using document end"
+    ],
+    "error": null
+  },
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-8---electrical-power-issue-3-(version-2)---public-issue-clean.pdf",
+    "references_count": 49,
+    "warnings": [],
+    "error": null
+  },
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-9a---auxiliary-systems-v2-public-issue-clean.pdf",
+    "references_count": 0,
+    "warnings": [
+      "References heading not found"
+    ],
+    "error": null
+  },
+  {
+    "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-9b---civil-engineering-works-and-structures-v2-public-issue-clean.pdf",
+    "references_count": 0,
+    "warnings": [
+      "References heading not found"
+    ],
+    "error": null
+  }
+]

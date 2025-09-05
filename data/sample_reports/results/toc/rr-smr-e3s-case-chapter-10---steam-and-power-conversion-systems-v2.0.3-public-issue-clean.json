@@ -1,0 +1,246 @@
+{
+  "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-10---steam-and-power-conversion-systems-v2.0.3-public-issue-clean.pdf",
+  "method": "regex",
+  "warnings": [],
+  "references": [
+    {
+      "index": 1,
+      "raw": "Rolls-Royce SMR Limited, SMR0004924 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 1: Introduction,\u201d May 2024.",
+      "primary_id": "SMR0004924",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 1 Introduction \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 2,
+      "raw": "Rolls-Royce SMR Limited, SMR0002155 Issue 3, \u201cE3S Case CAE Route Map,\u201d November 2023.",
+      "primary_id": "SMR0002155",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited \u201c Case CAE Route Map \u201d",
+      "version": null,
+      "issue": "3",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 3,
+      "raw": "Rolls-Royce SMR Limited, SMR0001603 Issue 1, \u201cEnvironment, Safety, Security and Safeguards Design Principles,\u201d August 2022.",
+      "primary_id": "SMR0001603",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Design Principles \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "August 2022",
+      "date_norm": "2022-08"
+    },
+    {
+      "index": 4,
+      "raw": "Rolls-Royce SMR LImited, SMR0004589 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 3: E3S Objectives and Design Rules for SSCs,\u201d May 2024.",
+      "primary_id": "SMR0004589",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR LImited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 3 Objectives and Design Rules for SSCs \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 5,
+      "raw": "Rolls-Royce SMR Limited, SMR0003977 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 15: Safety Analysis,\u201d May 2024.",
+      "primary_id": "SMR0003977",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 15 Safety Analysis \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 6,
+      "raw": "Rolls-Royce SMR Limited, SMR0000510 Issue 2, \u201cRolls-Royce SMR C&I Engineering Schedule,\u201d June 2023.",
+      "primary_id": "SMR0000510",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRolls Royce SMR C&I Engineering Schedule \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 7,
+      "raw": "Rolls-Royce SMR Limited SMR0006518 Issue 1, \u201cEnvironment, Safety, Security and Safeguards Categorisation and Classification Method,\u201d July 2023.",
+      "primary_id": "SMR0006518",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Categorisation and Classification Method \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 8,
+      "raw": "Rolls-Royce SMR Limited, SMR0004860 Issue 1, \u201cSystem Design Description for the Steam System [LB],\u201d May 2023.",
+      "primary_id": "SMR0004860",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Steam System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "May 2023",
+      "date_norm": "2023-05"
+    },
+    {
+      "index": 9,
+      "raw": "Rolls-Royce SMR Limited, SMR0005213 Issue 1, \u201cRR SMR Power Station Operating Philosophy,\u201d July 2023.",
+      "primary_id": "SMR0005213",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRR SMR Power Station Operating Philosophy \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 10,
+      "raw": "Rolls-Royce SMR Limited, SMR0003880 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 14: Plant Construction and Commissioning,\u201d May 2024.",
+      "primary_id": "SMR0003880",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 14 Plant Construction and Commissioning \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 11,
+      "raw": "Rolls-Royce SMR Limited, SMR0009484 Issue 1, \u201cSystem Design Description for the Main Steam Piping System for Reactor Island [LBA20],\u201d January 2024.",
+      "primary_id": "SMR0009484",
+      "alt_ids": [
+        "LBA20"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Main Steam Piping System for Reactor Island [] \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 12,
+      "raw": "Rolls-Royce SMR Limited, SMR0005219 Issue 1, \u201cMain Steam System [LBA] Functional Bill of Materials,\u201d May 2023.",
+      "primary_id": "SMR0005219",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cMain Steam System Functional Bill of Materials \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "May 2023",
+      "date_norm": "2023-05"
+    },
+    {
+      "index": 13,
+      "raw": "Rolls-Royce SMR Limited, SMR0004574 Issue 2, \u201cSystem Design Description for the SG Relief System [LBK10],\u201d January 2024.",
+      "primary_id": "SMR0004574",
+      "alt_ids": [
+        "LBK10"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the SG Relief System [] \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 14,
+      "raw": "Rolls-Royce SMR Limited, SMR0004858 Issue 1, \u201cSystem Design Description for the Feedwater System [LA],\u201d May 2023.",
+      "primary_id": "SMR0004858",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Feedwater System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "May 2023",
+      "date_norm": "2023-05"
+    },
+    {
+      "index": 15,
+      "raw": "Rolls-Royce SMR Limited, SMR0005792 Issue 1, \u201cSystem Design Description for the Auxiliary Feedwater System [LJ],\u201d November 2023.",
+      "primary_id": "SMR0005792",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Auxiliary Feedwater System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 16,
+      "raw": "Rolls-Royce SMR Limited, SMR0005086 Issue 1, \u201cSystem Design Description for the Generator System [MK],\u201d May 2023.",
+      "primary_id": "SMR0005086",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Generator System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "May 2023",
+      "date_norm": "2023-05"
+    },
+    {
+      "index": 17,
+      "raw": "Rolls-Royce SMR Limited, SMR0005085 Issue 1, \u201cSystem Design Description for the Steam Turbine System [MA],\u201d May 2023.",
+      "primary_id": "SMR0005085",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Steam Turbine System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "May 2023",
+      "date_norm": "2023-05"
+    },
+    {
+      "index": 18,
+      "raw": "Rolls-Royce SMR Limited, SMR0005084 Issue 1, \u201cSystem Design Description for the Condensate System [LC],\u201d May 2023.",
+      "primary_id": "SMR0005084",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Condensate System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "May 2023",
+      "date_norm": "2023-05"
+    },
+    {
+      "index": 19,
+      "raw": "Rolls-Royce SMR Limited, SMR0005918 Issue 1, \u201cSystem Design Description for the Steam Generator Purification System [LCQ],\u201d November 2023.",
+      "primary_id": "SMR0005918",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Steam Generator Purification System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 20,
+      "raw": "Rolls-Royce SMR Limited, SMR0006705 Issue 1, \u201cSystem Design Description for the Common Systems of the Main Turbine [MU],\u201d September 2023. Page 65 of 73 Retention Category A Private \u2013 Not Listed \u2013 Not Subject to Export Controls",
+      "primary_id": "SMR0006705",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Common Systems of the Main Turbine \u201d . Page 65 of 73 Retention Category A Private Not Listed Not Subject to Export Controls",
+      "version": null,
+      "issue": "1",
+      "date_text": "September 2023",
+      "date_norm": "2023-09"
+    },
+    {
+      "index": 21,
+      "raw": "Rolls-Royce SMR Limited, SMR0007175 Issue 1, \u201cSystem Design Description for the Turbine Island Closed Cooling Water System [PG],\u201d September 2023.",
+      "primary_id": "SMR0007175",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Turbine Island Closed Cooling Water System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "September 2023",
+      "date_norm": "2023-09"
+    }
+  ]
+}

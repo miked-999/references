@@ -1,0 +1,597 @@
+{
+  "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-1-v2--introduction-public-issue-clean.pdf",
+  "method": "regex",
+  "warnings": [],
+  "references": [
+    {
+      "index": 1,
+      "raw": "Rolls-Royce SMR Limited, SMR0001603/001, \u201cRolls-Royce SMR Environment, Safety, Security and Safeguards Design Principles,\u201d August 2022.",
+      "primary_id": "SMR0001603/001",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRolls Royce SMR Environment Safety Security and Safeguards Design Principles \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "August 2022",
+      "date_norm": "2022-08"
+    },
+    {
+      "index": 2,
+      "raw": "Rolls-Royce SMR Limited, C3.2.2-2, Conduct Design Optioneering.",
+      "primary_id": "C3.2.2-2",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited Conduct Design Optioneering",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 3,
+      "raw": "Rolls-Royce SMR Limited, SMR0009132 Issue 1, Environment, Safety, Security and Safeguards (E3S) Requirements and Analysis Arrangements, 2023.",
+      "primary_id": "SMR0009132",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited Environment Safety Security and Safeguards Requirements and Analysis Arrangements 2023",
+      "version": null,
+      "issue": "1",
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 4,
+      "raw": "Rolls-Royce SMR Limited, SMR0004542 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 2: Generic Site Characteristics,\u201d May 2024.",
+      "primary_id": "SMR0004542",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 2 Generic Site Characteristics \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 5,
+      "raw": "Rolls-Royce SMR Limited, SMR0000627 Issue 2, E3S Case Development and Management Arrangements, 2023.",
+      "primary_id": "SMR0000627",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited Case Development and Management Arrangements 2023",
+      "version": null,
+      "issue": "2",
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 6,
+      "raw": "IAEA, \u201cSSG-61: Format and Content of Safety Analysis Report for Nuclear Power Plants,\u201d 2021.",
+      "primary_id": "SSG-61",
+      "alt_ids": [],
+      "title": "IAEA \u201c Format and Content of Safety Analysis Report for Nuclear Power Plants \u201d 2021",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 7,
+      "raw": "U.S. Nuclear Regulatory Commission, Regulatory Guide 1.70, Revision 3, Standard Format and Content of Safety Analysis Reports for Nuclear Power Plants, LWR Edition.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "U.S. Nuclear Regulatory Commission Regulatory Guide 1.70 Revision 3 Standard Format and Content of Safety Analysis Reports for Nuclear Power Plants LWR Edition",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 8,
+      "raw": "U.S Nuclear Regulatory Commission, Regulatory Guide 1.206, Revision 1 - Applications for Nuclear Power Plants, October 2018.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "U.S Nuclear Regulatory Commission Regulatory Guide 1.206 Revision 1 Applications for Nuclear Power Plants",
+      "version": null,
+      "issue": null,
+      "date_text": "October 2018",
+      "date_norm": "2018-10"
+    },
+    {
+      "index": 9,
+      "raw": "Gov.UK, New nuclear power plants: Generic Design Assessment guidance for Requesting Parties. Available from: https://www.gov.uk/government/publications/new-nuclear-power-plants-generic- design-assessment-guidance-for-requesting-parties/new-nuclear-power-plants-gen, October 2023.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "Gov.UK New nuclear power plants Generic Design Assessment guidance for Requesting Parties. Available from https //www.gov.uk/government/publications/new nuclear power plants generic design assessment guidance for requesting parties/new nuclear power plants gen",
+      "version": null,
+      "issue": null,
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 10,
+      "raw": "Office for Nuclear Regulation, Revision 1, \u201cSecurity Assessment Principles for the Civil Nuclear Industry,\u201d March 2022.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "Office for Nuclear Regulation Revision 1 \u201cSecurity Assessment Principles for the Civil Nuclear Industry \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "March 2022",
+      "date_norm": "2022-03"
+    },
+    {
+      "index": 11,
+      "raw": "ONR-CNSS-MAN-001 Rev5, \u201cONR Nuclear Material Accountancy, Control, and Safeguards,\u201d 2022.",
+      "primary_id": "ONR-CNSS-MAN-001",
+      "alt_ids": [
+        "Rev5"
+      ],
+      "title": "\u201cONR Nuclear Material Accountancy Control and Safeguards \u201d 2022",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 12,
+      "raw": "IAEA, NP-T-2.9, International Safeguards in the Design of Nuclear Reactors.",
+      "primary_id": "NP-T-2.9",
+      "alt_ids": [],
+      "title": "IAEA International Safeguards in the Design of Nuclear Reactors",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 13,
+      "raw": "Rolls-Royce SMR Limited, SMR0002155 Issue 3, E3S Case Route Map, November 2023.",
+      "primary_id": "SMR0002155",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited Case Route Map",
+      "version": null,
+      "issue": "3",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 14,
+      "raw": "ONR, ONR-GDA-GD-006 Revision 0, \u201cNew Nuclear Power Plants: Generic Design Assessment Guidance to Requesting Parties,\u201d October 2019.",
+      "primary_id": "ONR-GDA-GD-006",
+      "alt_ids": [],
+      "title": "ONR Revision 0 \u201cNew Nuclear Power Plants Generic Design Assessment Guidance to Requesting Parties \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "October 2019",
+      "date_norm": "2019-10"
+    },
+    {
+      "index": 15,
+      "raw": "Rolls-Royce SMR Limited, SMR0001328 Issue 2, Regulatory Affairs Group Functional Manual, 2023.",
+      "primary_id": "SMR0001328",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited Regulatory Affairs Group Functional Manual 2023",
+      "version": null,
+      "issue": "2",
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 16,
+      "raw": "Rolls-Royce SMR Limited, SMR0009043 Issue 2, Rolls-Royce SMR \u2013 GDA Design Reference Report, April 2024.",
+      "primary_id": "SMR0009043",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited Rolls Royce SMR GDA Design Reference Report",
+      "version": null,
+      "issue": "2",
+      "date_text": "April 2024",
+      "date_norm": "2024-04"
+    },
+    {
+      "index": 17,
+      "raw": "Rolls-Royce SMR Limited, SMR0002183/002, \u201cRolls-Royce SMR Generic Design Assessment Scope,\u201d January 2023.",
+      "primary_id": "SMR0002183/002",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRolls Royce SMR Generic Design Assessment Scope \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "January 2023",
+      "date_norm": "2023-01"
+    },
+    {
+      "index": 18,
+      "raw": "Rolls-Royce SMR Limited, SMR0004334 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 17: Management for E3S and Quality Assurance,\u201d May 2024.",
+      "primary_id": "SMR0004334",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 17 Management for and Quality Assurance \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 19,
+      "raw": "Rolls-Royce SMR, SMR0002119 Issue 1, Identifying, recording, and tracking GDA and Licensing Assumptions and Commitments, 2023.",
+      "primary_id": "SMR0002119",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Identifying recording and tracking GDA and Licensing Assumptions and Commitments 2023",
+      "version": null,
+      "issue": "1",
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 20,
+      "raw": "Rolls-Royce SMR Limited, SMR0000520/003, \u201cEngineering Management Plan for Rolls -Royce SMR,\u201d October 2022.",
+      "primary_id": "SMR0000520/003",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEngineering Management Plan for Rolls Royce SMR \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "October 2022",
+      "date_norm": "2022-10"
+    },
+    {
+      "index": 21,
+      "raw": "Rolls-Royce SMR Limited, SMR0003036/001, \u201cRolls-Royce SMR Programme Key Objectives and Assessment Criteria,\u201d 2022.",
+      "primary_id": "SMR0003036/001",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRolls Royce SMR Programme Key Objectives and Assessment Criteria \u201d 2022",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 22,
+      "raw": "Rolls-Royce SMR Limited, TS-DD-02, SMR Decision Record Template.",
+      "primary_id": "TS-DD-02",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited SMR Decision Record Template",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 23,
+      "raw": "Rolls-Royce SMR Limited, SMR0004589 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 3: E3S Objectives and Design Rules for SSCs,\u201d May 2024.",
+      "primary_id": "SMR0004589",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 3 Objectives and Design Rules for SSCs \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 24,
+      "raw": "Rolls-Royce SMR Limited, SMR0004555 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 16: Operational Limits and Conditions,\u201d May 2024.",
+      "primary_id": "SMR0004555",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 16 Operational Limits and Conditions \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 25,
+      "raw": "Rolls-Royce SMR Limited, SMR0001035, SMR Programme Maturity and Gates Review Definition.",
+      "primary_id": "SMR0001035",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited SMR Programme Maturity and Gates Review Definition",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 26,
+      "raw": "Rolls-Royce SMR Limited, C3.2.1-2, Definition Review (DR) Process. Page 50 of 60 Retention Category A Public \u2013 Not Listed \u2013 Not Subject to Export Controls",
+      "primary_id": "C3.2.1-2",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited Definition Review DR Process. Page 50 of 60 Retention Category A Public Not Listed Not Subject to Export Controls",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 27,
+      "raw": "Rolls-Royce SMR Limited, C3.2.1-9, Manage Change Process.",
+      "primary_id": "C3.2.1-9",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited Manage Change Process",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 28,
+      "raw": "Rolls-Royce SMR Limited, SMR0009029 Issue 2, RD7 Design Report, April 2024.",
+      "primary_id": "SMR0009029",
+      "alt_ids": [
+        "RD7"
+      ],
+      "title": "Rolls Royce SMR Limited Design Report",
+      "version": null,
+      "issue": "2",
+      "date_text": "April 2024",
+      "date_norm": "2024-04"
+    },
+    {
+      "index": 29,
+      "raw": "Rolls-Royce SMR Limited, SMR0001286, General Arrangement Site Plan Whole Site.",
+      "primary_id": "SMR0001286",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited General Arrangement Site Plan Whole Site",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 30,
+      "raw": "Rolls-Royce SMR Limited, SMR0001287, General Arrangement Site Plan - Berm Site.",
+      "primary_id": "SMR0001287",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited General Arrangement Site Plan Berm Site",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 31,
+      "raw": "Rolls-Royce SMR Limited, SMR0007298 Issue 1, Architectural and layout summary report.",
+      "primary_id": "SMR0007298",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited Architectural and layout summary report",
+      "version": null,
+      "issue": "1",
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 32,
+      "raw": "Rolls-Royce SMR Limited, SMR0006243 Issue 1, Rolls Royce Small Modular Reactor Power Station Data Sheets.",
+      "primary_id": "SMR0006243",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited Rolls Royce Small Modular Reactor Power Station Data Sheets",
+      "version": null,
+      "issue": "1",
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 33,
+      "raw": "Rolls-Royce SMR Limited, SMR0004210 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 4: Reactor (Core & Fuel),\u201d May 2024.",
+      "primary_id": "SMR0004210",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 4 Reactor Core & Fuel \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 34,
+      "raw": "Rolls-Royce SMR Limited, SMR0003771 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 6: Engineered Safety Features,\u201d May 2024.",
+      "primary_id": "SMR0003771",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 6 Engineered Safety Features \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 35,
+      "raw": "Rolls-Royce SMR Limited, SMR0003984 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 5: Reactor Coolant System & Associated Systems,\u201d May 2024.",
+      "primary_id": "SMR0003984",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 5 Reactor Coolant System & Associated Systems \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 36,
+      "raw": "Rolls-Royce SMR Limited, SMR0003929 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 7: Instrumentation and Control,\u201d May 2024.",
+      "primary_id": "SMR0003929",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 7 Instrumentation and Control \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 37,
+      "raw": "Rolls-Royce SMR Limited, SMR0003863 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 9A: Auxiliary Systems,\u201d May 2024.",
+      "primary_id": "SMR0003863",
+      "alt_ids": [
+        "9A"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter Auxiliary Systems \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 38,
+      "raw": "Rolls-Royce SMR Limited, SMR0004502 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 11: Management of Radioactive Waste,\u201d May 2024.",
+      "primary_id": "SMR0004502",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 11 Management of Radioactive Waste \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 39,
+      "raw": "Rolls-Royce SMR Limited, SMR0003005 Issue 2, Reactor Island Composite P&ID, 2023.",
+      "primary_id": "SMR0003005",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited Reactor Island Composite P&ID 2023",
+      "version": null,
+      "issue": "2",
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 40,
+      "raw": "Rolls-Royce SMR Limited, SMR0003880 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 10: Steam and Power Conversion Systems,\u201d May 2023.",
+      "primary_id": "SMR0003880",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 10 Steam and Power Conversion Systems \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2023",
+      "date_norm": "2023-05"
+    },
+    {
+      "index": 41,
+      "raw": "Rolls-Royce SMR Limited, SMR0004010 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 8: Electrical Power,\u201d May 2024.",
+      "primary_id": "SMR0004010",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 8 Electrical Power \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 42,
+      "raw": "Rolls-Royce SMR Limited, SMR0003778 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 9B: Civil Systems,\u201d May 2024.",
+      "primary_id": "SMR0003778",
+      "alt_ids": [
+        "9B"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter Civil Systems \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 43,
+      "raw": "National Grid ESO Limited, \u201cThe Grid Code, Issue 6, Revision 16,\u201d January 2023.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "National Grid ESO Limited \u201cThe Grid Code Revision 16 \u201d",
+      "version": null,
+      "issue": "6",
+      "date_text": "January 2023",
+      "date_norm": "2023-01"
+    },
+    {
+      "index": 44,
+      "raw": "Rolls-Royce SMR Limited, SMR0005213 Issue 1, Power Station Operating Philosophy, 2023.",
+      "primary_id": "SMR0005213",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited Power Station Operating Philosophy 2023",
+      "version": null,
+      "issue": "1",
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 45,
+      "raw": "Rolls-Royce SMR Limited, SMR0004247 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 13: Conduct of Operations,\u201d May 2024.",
+      "primary_id": "SMR0004247",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 13 Conduct of Operations \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 46,
+      "raw": "Rolls-Royce SMR Limited, SMR0004487 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 24: ALARP Summary,\u201d May 2024.",
+      "primary_id": "SMR0004487",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 24 ALARP Summary \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 47,
+      "raw": "Rolls-Royce SMR Limited, SMR0008113 Issue 2, Environment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 27: Demonstration of BAT, May 2024.",
+      "primary_id": "SMR0008113",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited Environment Safety Security and Safeguards Case Tier 1 Chapter 27 Demonstration of BAT",
+      "version": "2",
+      "issue": "2",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 48,
+      "raw": "Rolls-Royce SMR Limited, SMR0010323 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 28: Sampling and Monitoring Arrangements,\u201d May 2024.",
+      "primary_id": "SMR0010323",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 28 Sampling and Monitoring Arrangements \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 49,
+      "raw": "Rolls-Royce SMR Limited, SMR0010327 Issue 1, Environment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 25: Detailed Information about the Design, May 2024.",
+      "primary_id": "SMR0010327",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited Environment Safety Security and Safeguards Case Tier 1 Chapter 25 Detailed Information about the Design",
+      "version": "2",
+      "issue": "1",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 50,
+      "raw": "Rolls-Royce SMR Limited, SMR0004486 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 29: Quantification of Radioactive Effluent Discharges and Proposed Limits,\u201d May 2024.",
+      "primary_id": "SMR0004486",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 29 Quantification of Radioactive Effluent Discharges and Proposed Limits \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 51,
+      "raw": "Rolls-Royce SMR Limited, SMR0004490 Issue 4, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Case Chapter 30: Prospective Radiological Assessment,\u201d May 2024.",
+      "primary_id": "SMR0004490",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Case Chapter 30 Prospective Radiological Assessment \u201d",
+      "version": "2",
+      "issue": "4",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 52,
+      "raw": "Rolls-Royce SMR Limited, SMR0004514 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 31: Conventional Impact Assessment,\u201d May 2024.",
+      "primary_id": "SMR0004514",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 31 Conventional Impact Assessment \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    }
+  ]
+}

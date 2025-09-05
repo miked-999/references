@@ -1,0 +1,543 @@
+{
+  "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-4---reactor-fuel-and-core-v2-public-issue-clean.pdf",
+  "method": "regex",
+  "warnings": [],
+  "references": [
+    {
+      "index": 1,
+      "raw": "Rolls-Royce SMR Limited, SMR0004363 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 23: Structural Integrity,\u201d May 2024.",
+      "primary_id": "SMR0004363",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 23 Structural Integrity \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 2,
+      "raw": "Rolls-Royce SMR Limited, SMR0003984 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 5: Reactor Coolant System and Associated Systems,\u201d May 2024.",
+      "primary_id": "SMR0003984",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 5 Reactor Coolant System and Associated Systems \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 3,
+      "raw": "Rolls-Royce SMR Limited, SMR0003863 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 9A: Auxiliary Systems,\u201d May 2024.",
+      "primary_id": "SMR0003863",
+      "alt_ids": [
+        "9A"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter Auxiliary Systems \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 4,
+      "raw": "Rolls-Royce SMR Limited, SMR0003929 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 7: Instrumentation & Control,\u201d May 2024.",
+      "primary_id": "SMR0003929",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 7 Instrumentation & Control \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 5,
+      "raw": "Rolls-Royce SMR Limited, SMR0004294 Issue 3, Environment, Safety, Security and Safeguards  Case Version 2, Tier 1, Chapter 1: Introduction, May 2024.",
+      "primary_id": "SMR0004294",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited Environment Safety Security and Safeguards Case Tier 1 Chapter 1 Introduction",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 6,
+      "raw": "Rolls-Royce SMR Limited, SMR0002155 Issue 3, E3S Case Route Map, November 2023.",
+      "primary_id": "SMR0002155",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited Case Route Map",
+      "version": null,
+      "issue": "3",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 7,
+      "raw": "Rolls-Royce SMR Limited, SMR0003023 Issue 1, \u201cRolls-Royce Small Modular Reactor Codes and Standards,\u201d October 2022.",
+      "primary_id": "SMR0003023",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRolls Royce Small Modular Reactor Codes and Standards \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "October 2022",
+      "date_norm": "2022-10"
+    },
+    {
+      "index": 8,
+      "raw": "IAEA Specific Safety Requirement SSR-2/1 (Rev. 1), \u201cSafety of Nuclear Power Plants: Design,\u201d February 2016.",
+      "primary_id": "SSR-2/1",
+      "alt_ids": [],
+      "title": "IAEA Specific Safety Requirement Rev. 1 \u201cSafety of Nuclear Power Plants Design \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "February 2016",
+      "date_norm": "2016-02"
+    },
+    {
+      "index": 9,
+      "raw": "IAEA Specific Study Guide SSG-52, \u201cDesign of the Reactor Core for Nuclear Power Plants,\u201d December 2019.",
+      "primary_id": "SSG-52",
+      "alt_ids": [],
+      "title": "IAEA Specific Study Guide \u201cDesign of the Reactor Core for Nuclear Power Plants \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "December 2019",
+      "date_norm": "2019-12"
+    },
+    {
+      "index": 10,
+      "raw": "IAEA Specific Study Guide SSG-73, \u201cCore Management and Fuel Handling for Nuclear Power Plants,\u201d September 2022.",
+      "primary_id": "SSG-73",
+      "alt_ids": [],
+      "title": "IAEA Specific Study Guide \u201cCore Management and Fuel Handling for Nuclear Power Plants \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "September 2022",
+      "date_norm": "2022-09"
+    },
+    {
+      "index": 11,
+      "raw": "Office for Nuclear Regulation, NS-TAST-GD-075 Issue 3.1, \u201cSafety of Nuclear Fuel in Power Reactors,\u201d December 2022.",
+      "primary_id": "NS-TAST-GD-075",
+      "alt_ids": [],
+      "title": "Office for Nuclear Regulation \u201cSafety of Nuclear Fuel in Power Reactors \u201d",
+      "version": null,
+      "issue": "3.1",
+      "date_text": "December 2022",
+      "date_norm": "2022-12"
+    },
+    {
+      "index": 12,
+      "raw": "Rolls-Royce SMR Limited, SMR0004982 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 20: Chemistry,\u201d May 2024.",
+      "primary_id": "SMR0004982",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 20 Chemistry \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 13,
+      "raw": "Rolls-Royce SMR Limited, SMR0003771 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 6: Engineered Safety Features,\u201d May 2024.",
+      "primary_id": "SMR0003771",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 6 Engineered Safety Features \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 14,
+      "raw": "Westinghouse Report, PE-TECCH-24-021, Revision 0, \u201cFuel, RCCA and Primary Source Concept Design,\u201d January 2024.",
+      "primary_id": "PE-TECCH-24-021",
+      "alt_ids": [],
+      "title": "Westinghouse Report Revision 0 \u201cFuel RCCA and Primary Source Concept Design \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 15,
+      "raw": "Westinghouse Electric Company LLC, \u201cAP1000\u00ae pre-construction safety report - UKP-GW- GL-793NP, Revision 1,\u201d 2017.",
+      "primary_id": "AP1000",
+      "alt_ids": [
+        "GL-793NP"
+      ],
+      "title": "Westinghouse Electric Company LLC \u201c\u00ae pre construction safety report UKP GW Revision 1 \u201d 2017",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 16,
+      "raw": "Rolls-Royce SMR Limited, SMR0009987 Issue 1, \u201cFuel Performance Assessment,\u201d January 2024.",
+      "primary_id": "SMR0009987",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cFuel Performance Assessment \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 17,
+      "raw": "Rolls-Royce SMR Limited, SMR0003977 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 15: Safety Analysis,\u201d May 2024.",
+      "primary_id": "SMR0003977",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 15 Safety Analysis \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 18,
+      "raw": "Rolls-Royce SMR Limited, \u201cRolls-Royce SMR Fault Schedule (Version 7), SMR0004444/003,\u201d January 2024.",
+      "primary_id": "SMR0004444/003",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRolls Royce SMR Fault Schedule \u201d",
+      "version": "7",
+      "issue": null,
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 19,
+      "raw": "Rolls-Royce SMR Limited, SMR0005675 Issue 2, \u201cReactor System Examination, Maintenance, Inspection and Testing Strategy,\u201d January 2024.",
+      "primary_id": "SMR0005675",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cReactor System Examination Maintenance Inspection and Testing Strategy \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 20,
+      "raw": "Rolls-Royce SMR Limited, SMR0007359 Issue 1, \u201cFuel and Core Post Irradiation Examination Strategy,\u201d August 2023.",
+      "primary_id": "SMR0007359",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cFuel and Core Post Irradiation Examination Strategy \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "August 2023",
+      "date_norm": "2023-08"
+    },
+    {
+      "index": 21,
+      "raw": "Rolls-Royce SMR Limited, SMR0009892 Issue 1, \u201cFuel and Core Design Basis Summary,\u201d January 2024. Page 87 of 93 Retention Category A Public \u2013 Not Listed \u2013 Not Subject to Export Controls",
+      "primary_id": "SMR0009892",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cFuel and Core Design Basis Summary \u201d . Page 87 of 93 Retention Category A Public Not Listed Not Subject to Export Controls",
+      "version": null,
+      "issue": "1",
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 22,
+      "raw": "Rolls-Royce SMR Limited, SMR0005456 Issue 2, \u201cJustification of Design Limits - Fuel and Core,\u201d January 2024.",
+      "primary_id": "SMR0005456",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cJustification of Design Limits Fuel and Core \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 23,
+      "raw": "Rolls-Royce SMR Limited, SMR0005394 Issue 1, \u201cFuel and Core Validation Summary,\u201d June 2023.",
+      "primary_id": "SMR0005394",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cFuel and Core Validation Summary \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 24,
+      "raw": "Rolls-Royce SMR Limited, SMR0006618 Issue 1, \u201cFuel and Core Performance Analysis Summary,\u201d August 2023.",
+      "primary_id": "SMR0006618",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cFuel and Core Performance Analysis Summary \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "August 2023",
+      "date_norm": "2023-08"
+    },
+    {
+      "index": 25,
+      "raw": "Rolls-Royce SMR Limited, SMR0007779 Issue 1, \u201cCore Design Description at Iteration 7,\u201d December 2023.",
+      "primary_id": "SMR0007779",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cCore Design Description at Iteration 7 \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "December 2023",
+      "date_norm": "2023-12"
+    },
+    {
+      "index": 26,
+      "raw": "Rolls-Royce SMR Limited, SMR0005456 Issue 1, \u201cJustification of Design Limits \u2013 Fuel and Core,\u201d April 2023.",
+      "primary_id": "SMR0005456",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cJustification of Design Limits Fuel and Core \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "April 2023",
+      "date_norm": "2023-04"
+    },
+    {
+      "index": 27,
+      "raw": "Rolls-Royce SMR Limited, SMR0005388 Issue 2, \u201cReactor Physics Modelling Report,\u201d June 2023.",
+      "primary_id": "SMR0005388",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cReactor Physics Modelling Report \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 28,
+      "raw": "Rolls-Royce SMR Limited, SMR0000513 Issue 3, \u201cCriticality Modelling Report,\u201d January 2024.",
+      "primary_id": "SMR0000513",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cCriticality Modelling Report \u201d",
+      "version": null,
+      "issue": "3",
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 29,
+      "raw": "Rolls-Royce SMR Limited, SMR0005394 Issue 1, \u201cFuel and Core Validation Summary,\u201d June 2023.",
+      "primary_id": "SMR0005394",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cFuel and Core Validation Summary \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 30,
+      "raw": "Rolls-Royce SMR Limited, SMR0009060 Issue 1, \u201cRod Ejection Accident Methodology and Analysis,\u201d November 2023.",
+      "primary_id": "SMR0009060",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRod Ejection Accident Methodology and Analysis \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 31,
+      "raw": "Rolls-Royce SMR Limited, SMR0000402 Issue 3, \u201cSystem Design Description for the Reactor Coolant [JE],\u201d October 2023.",
+      "primary_id": "SMR0000402",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Reactor Coolant \u201d",
+      "version": null,
+      "issue": "3",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 32,
+      "raw": "United States Nuclear Regulatory Commission and EPRI, \u201cSafety Evaluation by the Office of Nuclear Reactor Regulation Relating to VIPRE-01 Mod 02 for PWR and BWR Applications - EPRI-NP-2511-CCM-A, Revision 3,\u201d 1993.",
+      "primary_id": "VIPRE-01",
+      "alt_ids": [
+        "EPRI-NP-2511-CCM-A"
+      ],
+      "title": "United States Nuclear Regulatory Commission and EPRI \u201cSafety Evaluation by the Office of Nuclear Reactor Regulation Relating to Mod 02 for PWR and BWR Applications Revision 3 \u201d 1993",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 33,
+      "raw": "Rolls-Royce SMR Limited, SMR0005991 Issue 1, \u201cSteady-State Thermal Assessments,\u201d June 2023.",
+      "primary_id": "SMR0005991",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSteady State Thermal Assessments \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 34,
+      "raw": "Westinghouse Electric Company LLC, \u201cML22179A148, Vogtle Units 3 and 4 Technical Specification Bases,\u201d US NRC (ADAMS), 2022.",
+      "primary_id": "ML22179A148",
+      "alt_ids": [],
+      "title": "Westinghouse Electric Company LLC \u201c Vogtle Units 3 and 4 Technical Specification Bases \u201d US NRC ADAMS 2022",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 35,
+      "raw": "Westinghouse Electric Company LLC, \u201cWCAP-16766-NP-A Revision 0, Westinghouse Next Generation Correlation (WNG-1) for Predicting Critical Heat Flux in Rod Bundles with Split Vane Mixing Grids,\u201d 2010.",
+      "primary_id": "WCAP-16766-NP-A",
+      "alt_ids": [
+        "WNG-1"
+      ],
+      "title": "Westinghouse Electric Company LLC \u201c Revision 0 Westinghouse Next Generation Correlation for Predicting Critical Heat Flux in Rod Bundles with Split Vane Mixing Grids \u201d 2010",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 36,
+      "raw": "Virginia Electric and Power Company (Dominion), \u201cLetter to US NRC, Docket No 50-338/339, VIRGINIA ELECTRIC AND POWER COMPANY NORTH ANNA POWER STATION UNITS 1 AND 2 PROPOSED TECHNICAL SPECIFICATION CHANGES ADDITIONOF ANALYWCAL METHODOLOGYTO COLR,\u201d 2005.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "Virginia Electric and Power Company Dominion \u201cLetter to US NRC Docket No 50 338/339 VIRGINIA ELECTRIC AND POWER COMPANY NORTH ANNA POWER STATION UNITS 1 AND 2 PROPOSED TECHNICAL SPECIFICATION CHANGES ADDITIONOF ANALYWCAL METHODOLOGYTO COLR \u201d 2005",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 37,
+      "raw": "Rolls-Royce SMR Limited, SMR0005993 Issue 1, \u201cAssessment of the Impact of Manufacturing Uncertainties on Power Shapes,\u201d June 2023.",
+      "primary_id": "SMR0005993",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cAssessment of the Impact of Manufacturing Uncertainties on Power Shapes \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 38,
+      "raw": "Rolls-Royce SMR Limited, SMR0004555 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 16: Operational Limits and Conditions,\u201d May 2024.",
+      "primary_id": "SMR0004555",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 16 Operational Limits and Conditions \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 39,
+      "raw": "Rolls-Royce SMR Limited, SMR0006249 Issue 1, \u201cSub-Channel Analysis Design Basis Methodology,\u201d June 2023.",
+      "primary_id": "SMR0006249",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSub Channel Analysis Design Basis Methodology \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 40,
+      "raw": "Westinghouse Electric Company LLC, \u201cWCAP-18650-NP Revision A (Non-proprietary version) - Technical Description of the Nuclear Fuel Design Program for the Rolls Royce Small Modular Reactor, Iteration 4 - Revision A,\u201d 2021.",
+      "primary_id": "WCAP-18650-NP",
+      "alt_ids": [],
+      "title": "Westinghouse Electric Company LLC \u201c Revision A Non proprietary version Technical Description of the Nuclear Fuel Design Program for the Rolls Royce Small Modular Reactor Iteration 4 Revision A \u201d 2021",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 41,
+      "raw": "Constellation Energy Group, \u201cRolls-Royce SMR \u2013 VIPRE Model for a Single Fuel Assembly R01.COR.Task05,\u201d December 2022. [Online]. Available: https://lcnuclear.sharepoint.com/:w:/r/teams/coreInformationExchangeEXT/RRSMR/Constel lation%20Energy%20Generation%20LLC/Pensylvania/US%20Control/Core/Task%2005/R01. COR.Task05%20-%20Rolls- Page 88 of 93 Retention Category A Public \u2013 Not Listed \u2013 Not Subject to Export Controls Royce%20SMR%20%E2%80%93%20VIPRE%20Model%20for%20a%20Single%20Fuel%20. [Accessed 9 June 2023].",
+      "primary_id": "R01.COR.Task05",
+      "alt_ids": [
+        "20Energy",
+        "20Generation",
+        "20LLC/Pensylvania/US",
+        "20Control/Core/Task",
+        "2005/R01",
+        "COR.Task05",
+        "20Rolls",
+        "20SMR",
+        "E2",
+        "20VIPRE",
+        "20Model",
+        "20for",
+        "20a",
+        "20Single",
+        "20Fuel"
+      ],
+      "title": "Constellation Energy Group \u201cRolls Royce SMR VIPRE Model for a Single Fuel Assembly \u201d . . Available https //lcnuclear.sharepoint.com/ w /r/teams/coreInformationExchangeEXT/RRSMR/Constel lation%%%%%. %20 % Page 88 of 93 Retention Category A Public Not Listed Not Subject to Export Controls Royce%%20%%80%93%%%%%%%20",
+      "version": null,
+      "issue": null,
+      "date_text": "December 2022",
+      "date_norm": "2022-12"
+    },
+    {
+      "index": 42,
+      "raw": "Constellation Energy Group, \u201cEighth Core VIPRE Model,\u201d March 2023. [Online]. Available: https://lcnuclear.sharepoint.com/:f:/r/teams/coreInformationExchangeEXT/RRSMR/00%20A RCHIVE/Constellation%20Energy%20Generation%20LLC/Pennsylvania/US%20Control/Cor e/Task%2005/Eighth%20Core%20VIPRE%20Model?csf=1&web=1&e=86nvI7. [Accessed 9 June 2023].",
+      "primary_id": "r/teams/coreInformationExchangeEXT/RRSMR/00",
+      "alt_ids": [
+        "20A",
+        "20Energy",
+        "20Generation",
+        "20LLC/Pennsylvania/US",
+        "20Control/Cor",
+        "2005/Eighth",
+        "20Core",
+        "20VIPRE",
+        "20Model",
+        "86nvI7"
+      ],
+      "title": "Constellation Energy Group \u201cEighth Core VIPRE Model \u201d . . Available https //lcnuclear.sharepoint.com/ f /% RCHIVE/Constellation%%%% e/Task%%%%?csf=1&web=1&e=",
+      "version": null,
+      "issue": null,
+      "date_text": "March 2023",
+      "date_norm": "2023-03"
+    },
+    {
+      "index": 43,
+      "raw": "Rolls-Royce SMR Limited, SMR0003577 Issue 1, \u201cSub-channel Analysis Tool Benchmarking Using PSBT Experiments,\u201d April 2023.",
+      "primary_id": "SMR0003577",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSub channel Analysis Tool Benchmarking Using PSBT Experiments \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "April 2023",
+      "date_norm": "2023-04"
+    },
+    {
+      "index": 44,
+      "raw": "Rolls-Royce SMR Limited, SMR0004589 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 3: E3S Objectives and Design Rules for SSCs,\u201d May 2024.",
+      "primary_id": "SMR0004589",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 3 Objectives and Design Rules for SSCs \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 45,
+      "raw": "Rolls-Royce SMR Limited, SMR0009054 Issue 1, \u201cSMR-043 - Flow Destribution Device Decision Record,\u201d November 2023.",
+      "primary_id": "SMR0009054",
+      "alt_ids": [
+        "SMR-043"
+      ],
+      "title": "Rolls Royce SMR Limited \u201c Flow Destribution Device Decision Record \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    }
+  ]
+}

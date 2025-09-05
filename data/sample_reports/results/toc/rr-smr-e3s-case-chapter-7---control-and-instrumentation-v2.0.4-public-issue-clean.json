@@ -1,0 +1,413 @@
+{
+  "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-7---control-and-instrumentation-v2.0.4-public-issue-clean.pdf",
+  "method": "regex",
+  "warnings": [
+    "TOC 'next chapter' page number not found; using document end"
+  ],
+  "references": [
+    {
+      "index": 1,
+      "raw": "Rolls-Royce SMR Limited, SMR0004272 Issue 3, \u201cReactor Island C&I Codes and Standards Selection Report,\u201d January 2024.",
+      "primary_id": "SMR0004272",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cReactor Island C&I Codes and Standards Selection Report \u201d",
+      "version": null,
+      "issue": "3",
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 2,
+      "raw": "Rolls-Royce SMR Limited, SMR0004294 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 1: Introduction,\u201d May 2024.",
+      "primary_id": "SMR0004294",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 1 Introduction \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 3,
+      "raw": "Rolls-Royce SMR Limited, SMR0002155 Issue 3, \u201cE3S Case Route Map,\u201d November 2023.",
+      "primary_id": "SMR0002155",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited \u201c Case Route Map \u201d",
+      "version": null,
+      "issue": "3",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 4,
+      "raw": "Rolls-Royce SMR Limited, SMR0003977 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 15: Safety Analysis,\u201d May 2024.",
+      "primary_id": "SMR0003977",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 15 Safety Analysis \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 5,
+      "raw": "Rolls-Royce SMR Limited, SMR0004444 Issue 3, \u201cRolls-Royce SMR Fault Schedule (Version 7),\u201d January 2024.",
+      "primary_id": "SMR0004444",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRolls Royce SMR Fault Schedule \u201d",
+      "version": "7",
+      "issue": "3",
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 6,
+      "raw": "Rolls-Royce SMR Limited, SMR0007556 Issue 1 , \u201cSMR \u2013 System Design Description \u2013 Reactor Island Control and Protection Systems [JY],\u201d October 2023.",
+      "primary_id": "SMR0007556",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSMR System Design Description Reactor Island Control and Protection Systems \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 7,
+      "raw": "Rolls-Royce SMR Limited, SMR0000510 Issue 2, \u201cRolls-Royce SMR C&I Engineering Schedule,\u201d June 2023.",
+      "primary_id": "SMR0000510",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRolls Royce SMR C&I Engineering Schedule \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 8,
+      "raw": "Rolls-Royce SMR Limited, SMR0004589 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 3: E3S Objectives and Design Rules,\u201d May 2024.",
+      "primary_id": "SMR0004589",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 3 Objectives and Design Rules \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 9,
+      "raw": "Rolls-Royce SMR Limited, SMR0003771 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 6: Engineered Safety Features,\u201d May 2024.",
+      "primary_id": "SMR0003771",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 6 Engineered Safety Features \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 10,
+      "raw": "Rolls-Royce SMR Limited, SMR0004010 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 8: Electrical Power,\u201d May 2024.",
+      "primary_id": "SMR0004010",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 8 Electrical Power \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 11,
+      "raw": "Rolls-Royce SMR Limited, SMR0004619 Issue 1, \u201cSMR: Controls & Instrumentation - Design for EMIT Strategy,\u201d August 2023.",
+      "primary_id": "SMR0004619",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSMR Controls & Instrumentation Design for EMIT Strategy \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "August 2023",
+      "date_norm": "2023-08"
+    },
+    {
+      "index": 12,
+      "raw": "Rolls-Royce SMR Limited, SMR0004666 Issue 2, \u201cC&I Safety and Cyber Security Integration Strategy,\u201d January 2024.",
+      "primary_id": "SMR0004666",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cC&I Safety and Cyber Security Integration Strategy \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 13,
+      "raw": "British Standard BS EN IEC 61226, \u201cNuclear Power Plants \u2013 Instrumentation and Control Important to Safety- Classification of Instrumentation and Control Functions,\u201d September 2009.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "British Standard BS EN IEC 61226 \u201cNuclear Power Plants Instrumentation and Control Important to Safety Classification of Instrumentation and Control Functions \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "September 2009",
+      "date_norm": "2009-09"
+    },
+    {
+      "index": 14,
+      "raw": "BSI, \u201cBS EN IEC 63147, Criteria for accident monitoring instrumentation for nuclear power generating stations,\u201d BSI Group, 2017.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "BSI \u201cBS EN IEC 63147 Criteria for accident monitoring instrumentation for nuclear power generating stations \u201d BSI Group 2017",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 15,
+      "raw": "BSI, \u201cNuclear power plants \u2013 Instrumentation, control and electrical power systems \u2013 Guidance for the application of IEC 63147:2017/IEEE Std 497\u2122-2016,\u201d BSI Group, 2017.",
+      "primary_id": "2017/IEEE",
+      "alt_ids": [],
+      "title": "BSI \u201cNuclear power plants Instrumentation control and electrical power systems Guidance for the application of IEC 63147 Std 497\u2122 2016 \u201d BSI Group 2017",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 16,
+      "raw": "Rolls-Royce SMR Limited, SMR0006518 Issue 1, \u201cRolls-Royce SMR Environment, Safety, Security and Safeguards Categorisation and Classification Method,\u201d July 2023.",
+      "primary_id": "SMR0006518",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRolls Royce SMR Environment Safety Security and Safeguards Categorisation and Classification Method \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 17,
+      "raw": "Rolls-Royce SMR Limited, SMR0001391 Issue 2, \u201cRolls-Royce Small Modular Reactor Seismic Performance,\u201d October 2022.",
+      "primary_id": "SMR0001391",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRolls Royce Small Modular Reactor Seismic Performance \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "October 2022",
+      "date_norm": "2022-10"
+    },
+    {
+      "index": 18,
+      "raw": "Rolls-Royce SMR Limited, SMR0007783 Issue 1, \u201cSMR System Design Description \u2013 Reactor Plant Control System [JSA],\u201d November 2023.",
+      "primary_id": "SMR0007783",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSMR System Design Description Reactor Plant Control System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 19,
+      "raw": "Rolls-Royce SMR Limited, SMR0005213 Issue 1, RR SMR Power Station Operating Philosophy, July 2023.",
+      "primary_id": "SMR0005213",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited RR SMR Power Station Operating Philosophy",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 20,
+      "raw": "Rolls-Royce SMR Limited, SMR0004619 Issue 1, \u201cSMR: Controls & Instrumentation - Design for EMIT Strategy,\u201d September 22023. Page 61 of 66 Retention Category A Public \u2013 Not Listed \u2013 Not Subject to Export Controls",
+      "primary_id": "SMR0004619",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSMR Controls & Instrumentation Design for EMIT Strategy \u201d September 22023. Page 61 of 66 Retention Category A Public Not Listed Not Subject to Export Controls",
+      "version": null,
+      "issue": "1",
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 21,
+      "raw": "Rolls-Royce SMR Limited, SMR0008081 Issue 1 , \u201cApproach to Verification of C&I Systems,\u201d October 2023.",
+      "primary_id": "SMR0008081",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cApproach to Verification of C&I Systems \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 22,
+      "raw": "Rolls-Royce SMR Limited, SMR0008369 Issue 1, \u201cApproach to Integration and Validation of C&I Systems,\u201d November 2023.",
+      "primary_id": "SMR0008369",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cApproach to Integration and Validation of C&I Systems \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 23,
+      "raw": "Rolls-Royce SMR Limited, SMR0007347 Issue 1, \u201cSystem Design Description for the Reactor Protection System [JRA],\u201d October 2023.",
+      "primary_id": "SMR0007347",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Reactor Protection System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 24,
+      "raw": "Rolls-Royce SMR Limited, SMR0007690 Issue 1, \u201cSystem Design Description for the Diverse Protection System [JQA],\u201d October 2023.",
+      "primary_id": "SMR0007690",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Diverse Protection System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 25,
+      "raw": "Rolls-Royce SMR Limited, SMR0008137 Issue 1, \u201cDPS [JQA] Architecture,\u201d October 2023.",
+      "primary_id": "SMR0008137",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cDPS Architecture \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 26,
+      "raw": "IEC, \u201cBS EN IEC 61226:2021 Nuclear power plants - Instrumentation, control and electrical power systems important to safety - Categorization of functions and classification of systems,\u201d BSI, 2021.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "IEC \u201cBS EN IEC 61226 2021 Nuclear power plants Instrumentation control and electrical power systems important to safety Categorization of functions and classification of systems \u201d BSI 2021",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 27,
+      "raw": "Rolls-Royce SMR Limited, SMR0005258 Issue 1, \u201cSevere Accident Management Strategy,\u201d May 2023.",
+      "primary_id": "SMR0005258",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSevere Accident Management Strategy \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "May 2023",
+      "date_norm": "2023-05"
+    },
+    {
+      "index": 28,
+      "raw": "Rolls-Royce SMR Limited, SMR0008638 Issue 1, \u201cSMR System Design Description - Accident Management System [JRQ],\u201d January 2024.",
+      "primary_id": "SMR0008638",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSMR System Design Description Accident Management System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 29,
+      "raw": "Rolls-Royce SMR Limited, SMR0007782 Issue 1, \u201cSMR System Design Description - Reactor Plant Monitoring System [JSS],\u201d November 2023.",
+      "primary_id": "SMR0007782",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSMR System Design Description Reactor Plant Monitoring System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 30,
+      "raw": "Rolls-Royce SMR Limited, SMR0006126 Issue 2, \u201cSMR System Design Description \u2013 Feedwater, Steam & Condensate Control & rotection System [LY],\u201d August 2023.",
+      "primary_id": "SMR0006126",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSMR System Design Description Feedwater Steam & Condensate Control & rotection System \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "August 2023",
+      "date_norm": "2023-08"
+    },
+    {
+      "index": 31,
+      "raw": "Rolls-Royce SMR Limited, SMR0005933 Issue 2, \u201cSMR System Design Description \u2013 Turbine Island Control & Protection System [MY],\u201d August 2023.",
+      "primary_id": "SMR0005933",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSMR System Design Description Turbine Island Control & Protection System \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "August 2023",
+      "date_norm": "2023-08"
+    },
+    {
+      "index": 32,
+      "raw": "Rolls-Royce SMR Limited, SMR0005562 Issue 1, \u201cCooling Water Island Control & Protection [PY] System Design Description,\u201d August 2023.",
+      "primary_id": "SMR0005562",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cCooling Water Island Control & Protection System Design Description \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "August 2023",
+      "date_norm": "2023-08"
+    },
+    {
+      "index": 33,
+      "raw": "Rolls-Royce SMR Limited, SMR0003863 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 9A: Auxiliary Systems,\u201d May 2024.",
+      "primary_id": "SMR0003863",
+      "alt_ids": [
+        "9A"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter Auxiliary Systems \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 34,
+      "raw": "Rolls-Royce SMR Limited, SMR0004520 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 18: Human Factors Engineering,\u201d May 2024. Page 62 of 66 Retention Category A Public \u2013 Not Listed \u2013 Not Subject to Export Controls 7.12 Appendix A: Claims, Arguments, Evidence Table 7.12-1 provides a mapping of the claims to the corresponding sections of the chapter that summarise the arguments and/or evidence.  The full decomposition of claims and link to underpinning Tier 2 and Tier 3 information containing the detailed arguments and evidence is presented in the E3S Case Route Map",
+      "primary_id": "SMR0004520",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 18 Human Factors Engineering \u201d . Page 62 of 66 Retention Category A Public Not Listed Not Subject to Export Controls 7.12 Appendix A Claims Arguments Evidence Table 7.12 1 provides a mapping of the claims to the corresponding sections of the chapter that summarise the arguments and/or evidence. The full decomposition of claims and link to underpinning Tier 2 and Tier 3 information containing the detailed arguments and evidence is presented in the Case Route Map",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 3,
+      "raw": ". The route map includes the trajectory of Tier 2 and Tier 3 information as the generic E3S Case develops, which will be incorporated into Tier 1 chapters as it becomes available and in line with generic E3S Case issues described in",
+      "primary_id": "E3S",
+      "alt_ids": [],
+      "title": "The route map includes the trajectory of Tier 2 and Tier 3 information as the generic Case develops which will be incorporated into Tier 1 chapters as it becomes available and in line with generic E3S Case issues described in",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 2,
+      "raw": ". Table 7.12-1: Mapping of Claims to Chapter Sections Claim Section of Chapter 7 containing arguments / evidence summary Overall I&C systems Non-Functional System Requirements are complete 7.1.2.2 Overall I&C systems Non-Functional System Requirements are correctly assigned 7.1.2.2 Overall I&C systems codes and standards are correctly assigned 7.0.3 The requirements allocated to I&C systems from Plant Systems have complete coverage 7.1.2 The allocation of Safety Requirements for the I&C systems are complete 7.1.1 The allocation of Environmental Functional Requirements for the I&C systems are complete None at this revision The allocation of Security Functional Requirements for the I&C systems are complete None at this revision The allocation of Safeguards Functional Requirements for the I&C systems are complete None at this revision The I&C systems are classified correctly 7.1.3 The Overall I&C systems achieves its E3S functional requirements Not covered in this revision The Overall I&C systems design achieves its E3S non-functional system requirements Not covered in this revision The layout design facilitates the Overall I&C systems achieving its E3S requirements 7.1.4 Overall I&C systems design definitions are verified to meet their requirements Not covered in this revision The implemented Overall I&C systems are validated to meet their E3S functions Not covered in this revision",
+      "primary_id": "E3S",
+      "alt_ids": [],
+      "title": "Table 7.12 1 Mapping of Claims to Chapter Sections Claim Section of Chapter 7 containing arguments / evidence summary Overall I&C systems Non Functional System Requirements are complete 7.1.2.2 Overall I&C systems Non Functional System Requirements are correctly assigned 7.1.2.2 Overall I&C systems codes and standards are correctly assigned 7.0.3 The requirements allocated to I&C systems from Plant Systems have complete coverage 7.1.2 The allocation of Safety Requirements for the I&C systems are complete 7.1.1 The allocation of Environmental Functional Requirements for the I&C systems are complete None at this revision The allocation of Security Functional Requirements for the I&C systems are complete None at this revision The allocation of Safeguards Functional Requirements for the I&C systems are complete None at this revision The I&C systems are classified correctly 7.1.3 The Overall I&C systems achieves its functional requirements Not covered in this revision The Overall I&C systems design achieves its E3S non functional system requirements Not covered in this revision The layout design facilitates the Overall I&C systems achieving its E3S requirements 7.1.4 Overall I&C systems design definitions are verified to meet their requirements Not covered in this revision The implemented Overall I&C systems are validated to meet their E3S functions Not covered in this revision",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    }
+  ]
+}

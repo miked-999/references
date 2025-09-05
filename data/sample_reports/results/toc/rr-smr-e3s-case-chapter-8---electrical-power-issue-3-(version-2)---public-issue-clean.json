@@ -1,0 +1,562 @@
+{
+  "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-8---electrical-power-issue-3-(version-2)---public-issue-clean.pdf",
+  "method": "regex",
+  "warnings": [],
+  "references": [
+    {
+      "index": 1,
+      "raw": "RR SMR Report, SMR0004924/003, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 1: Introduction,\u201d May 2024.",
+      "primary_id": "SMR0004924/003",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 1 Introduction \u201d",
+      "version": "2",
+      "issue": null,
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 2,
+      "raw": "RR SMR Report, SMR0002155/003, \u201cE3S Case CAE Route Map,\u201d November 2023.",
+      "primary_id": "SMR0002155/003",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "RR SMR Report \u201c Case CAE Route Map \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 3,
+      "raw": "RR SMR Report, SMR0006160/002, \u201cElectrical Power System Codes and Standards,\u201d January 2023.",
+      "primary_id": "SMR0006160/002",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cElectrical Power System Codes and Standards \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "January 2023",
+      "date_norm": "2023-01"
+    },
+    {
+      "index": 4,
+      "raw": "RR SMR Report, SMR0003929/003, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 7: Instrumentation and Control,\u201d May 2024.",
+      "primary_id": "SMR0003929/003",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 7 Instrumentation and Control \u201d",
+      "version": "2",
+      "issue": null,
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 5,
+      "raw": "RR SMR Report, SMR0006019/001, \u201cSystem Design Description for the Electrical Systems [A, B, MS, XF, XQ],\u201d July 2023.",
+      "primary_id": "SMR0006019/001",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cSystem Design Description for the Electrical Systems \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 6,
+      "raw": "RR SMR Report, SMR0001400/003, \u201cKey Single Line Diagram: Electrical Power System,\u201d December 2023.",
+      "primary_id": "SMR0001400/003",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cKey Single Line Diagram Electrical Power System \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "December 2023",
+      "date_norm": "2023-12"
+    },
+    {
+      "index": 7,
+      "raw": "RR SMR Report, SMR0006329/002, \u201cEssential Reactor Island - Single Line Diagram,\u201d December 2023.",
+      "primary_id": "SMR0006329/002",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cEssential Reactor Island Single Line Diagram \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "December 2023",
+      "date_norm": "2023-12"
+    },
+    {
+      "index": 8,
+      "raw": "RR SMR Report, SMR0006330/002, \u201cEssential Turbine Island - Single Line Diagram,\u201d December 2023.",
+      "primary_id": "SMR0006330/002",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cEssential Turbine Island Single Line Diagram \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "December 2023",
+      "date_norm": "2023-12"
+    },
+    {
+      "index": 9,
+      "raw": "RR SMR Report, SMR0006331/001, \u201cEssential Balance Of Plant - Single Line Diagram,\u201d June 2023.",
+      "primary_id": "SMR0006331/001",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cEssential Balance Of Plant Single Line Diagram \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 10,
+      "raw": "RR SMR Report, SMR0006332/001, \u201cEssential All Other Areas - Single Line Diagram,\u201d June 2023.",
+      "primary_id": "SMR0006332/001",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cEssential All Other Areas Single Line Diagram \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 11,
+      "raw": "RR SMR Report, SMR0000975/003, \u201cOverall Electrical Load Schedule,\u201d Nov 2023.",
+      "primary_id": "SMR0000975/003",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cOverall Electrical Load Schedule \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "Nov 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 12,
+      "raw": "RR SMR Report, SMR0006684/002, \u201cElectrical Systems Layout Plan Report,\u201d August 2023.",
+      "primary_id": "SMR0006684/002",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cElectrical Systems Layout Plan Report \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "August 2023",
+      "date_norm": "2023-08"
+    },
+    {
+      "index": 13,
+      "raw": "RR SMR Report, SMR0001287/003, \u201cGeneral Arrangement Site Plan \u2013 Berm Site,\u201d November 2023.",
+      "primary_id": "SMR0001287/003",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cGeneral Arrangement Site Plan Berm Site \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 14,
+      "raw": "RR SMR Report, SMR0008140/001, \u201cReactor Island EC&I Systems Layout Summary Report,\u201d January 2024.",
+      "primary_id": "SMR0008140/001",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cReactor Island EC&I Systems Layout Summary Report \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 15,
+      "raw": "RR SMR Report, SMR0007514/001, \u201cTURBINE ISLAND - LEVEL 00 GENERAL ARRANGEMENT FLOOR PLAN,\u201d August 2023.",
+      "primary_id": "SMR0007514/001",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cTURBINE ISLAND LEVEL 00 GENERAL ARRANGEMENT FLOOR PLAN \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "August 2023",
+      "date_norm": "2023-08"
+    },
+    {
+      "index": 16,
+      "raw": "RR SMR Report, SMR0007515/001, \u201cTURBINE ISLAND - LEVEL 02 GENERAL ARRANGEMENT FLOOR PLAN,\u201d August 2023.",
+      "primary_id": "SMR0007515/001",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cTURBINE ISLAND LEVEL 02 GENERAL ARRANGEMENT FLOOR PLAN \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "August 2023",
+      "date_norm": "2023-08"
+    },
+    {
+      "index": 17,
+      "raw": "RR SMR Report, SMR0007516/001, \u201cTURBINE ISLAND - LEVEL 04 GENERAL ARRANGEMENT FLOOR PLAN,\u201d August 2023.",
+      "primary_id": "SMR0007516/001",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cTURBINE ISLAND LEVEL 04 GENERAL ARRANGEMENT FLOOR PLAN \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "August 2023",
+      "date_norm": "2023-08"
+    },
+    {
+      "index": 18,
+      "raw": "RR SMR Report, SMR0006010/001, \u201cElectrical Design Rules,\u201d September 2023.",
+      "primary_id": "SMR0006010/001",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cElectrical Design Rules \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "September 2023",
+      "date_norm": "2023-09"
+    },
+    {
+      "index": 19,
+      "raw": "RR SMR Report, SMR0001603/001, \u201cEnvironment, Safety, Security and Safeguarding Design Principles,\u201d August 2022.",
+      "primary_id": "SMR0001603/001",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cEnvironment Safety Security and Safeguarding Design Principles \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "August 2022",
+      "date_norm": "2022-08"
+    },
+    {
+      "index": 20,
+      "raw": "RR SMR Report, SMR0001535/002, \u201cRR SMR GB Generic Site Envelope,\u201d June 2023.",
+      "primary_id": "SMR0001535/002",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cRR SMR GB Generic Site Envelope \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 21,
+      "raw": "RR SMR Report, SMR0005438/002, \u201cSMR Electrical Protection Philosophy and Smart Devices,\u201d July 2023.",
+      "primary_id": "SMR0005438/002",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cSMR Electrical Protection Philosophy and Smart Devices \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 22,
+      "raw": "RR SMR Report, SMR0006313/001, \u201cCable Routing Philosophy,\u201d July 2023.",
+      "primary_id": "SMR0006313/001",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cCable Routing Philosophy \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 23,
+      "raw": "RR SMR Report, SMR0003977/003, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 15: Safety Analysis,\u201d May 2024.",
+      "primary_id": "SMR0003977/003",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 15 Safety Analysis \u201d",
+      "version": "2",
+      "issue": null,
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 24,
+      "raw": "RR SMR Report, SMR0004444/003, \u201cRR SMR Fault Schedule,\u201d January 2024. Page 89 of 96 Retention Category A Public \u2013 Not Listed \u2013 Not Subject to Export Controls",
+      "primary_id": "SMR0004444/003",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cRR SMR Fault Schedule \u201d . Page 89 of 96 Retention Category A Public Not Listed Not Subject to Export Controls",
+      "version": null,
+      "issue": null,
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 25,
+      "raw": "RR SMR Report, SMR0006518/001, \u201cRolls-Royce SMR Environment, Safety, Security and Safeguards Categorisation and Classification Method,\u201d July 2023.",
+      "primary_id": "SMR0006518/001",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cRolls Royce SMR Environment Safety Security and Safeguards Categorisation and Classification Method \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 26,
+      "raw": "RR SMR Report, SMR0001391/002, \u201cRolls-Royce Small Modular Reactor Seismic Performance Classification Method,\u201d Oct 2022.",
+      "primary_id": "SMR0001391/002",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cRolls Royce Small Modular Reactor Seismic Performance Classification Method \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "Oct 2022",
+      "date_norm": "2022-10"
+    },
+    {
+      "index": 27,
+      "raw": "RR SMR Report, SMR0003587/001, \u201c[ECI-12] \u2013 AC System Offsite Power Connection \u2013 Decision Record,\u201d Jan 2023.",
+      "primary_id": "SMR0003587/001",
+      "alt_ids": [
+        "ECI-12"
+      ],
+      "title": "RR SMR Report \u201c[] AC System Offsite Power Connection Decision Record \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "Jan 2023",
+      "date_norm": "2023-01"
+    },
+    {
+      "index": 28,
+      "raw": "RR SMR Report, SMR0004363/003, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 23: Structural Integrity,\u201d May 2024.",
+      "primary_id": "SMR0004363/003",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 23 Structural Integrity \u201d",
+      "version": "2",
+      "issue": null,
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 29,
+      "raw": "RR SMR Report, SMR0003863/003, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 9A: Auxiliary Systems,\u201d May 2024.",
+      "primary_id": "SMR0003863/003",
+      "alt_ids": [
+        "9A"
+      ],
+      "title": "RR SMR Report \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter Auxiliary Systems \u201d",
+      "version": "2",
+      "issue": null,
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 30,
+      "raw": "RR SMR Report, SMR0005213/001, \u201cPower Station Operating Philosophy,\u201d July 2023.",
+      "primary_id": "SMR0005213/001",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cPower Station Operating Philosophy \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 31,
+      "raw": "RR SMR Report, SMR0006900/001, \u201cReactor Island Operating Philosophy,\u201d July 2023.",
+      "primary_id": "SMR0006900/001",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cReactor Island Operating Philosophy \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 32,
+      "raw": "RR SMR Report, EDNS01000540444/001, \u201cElectrical Power System Hazard Identification,\u201d March 2017.",
+      "primary_id": "EDNS01000540444/001",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cElectrical Power System Hazard Identification \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "March 2017",
+      "date_norm": "2017-03"
+    },
+    {
+      "index": 33,
+      "raw": "RR SMR Report, SMR0004289/003, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 14: Plant Construction and Commissioning,\u201d May 2024.",
+      "primary_id": "SMR0004289/003",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 14 Plant Construction and Commissioning \u201d",
+      "version": "2",
+      "issue": null,
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 34,
+      "raw": "RR SMR Report, EDNS01000488614/001, \u201cSmall Modular Reactor \u2013 Installation and Commissioning Policy,\u201d September 2016.",
+      "primary_id": "EDNS01000488614/001",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cSmall Modular Reactor Installation and Commissioning Policy \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "September 2016",
+      "date_norm": "2016-09"
+    },
+    {
+      "index": 35,
+      "raw": "International Atomic Energy Agency, \u201cCommissioning for Nuclear Power Plants, Specific Safety Guide No. SSG-28,\u201d 2014.",
+      "primary_id": "SSG-28",
+      "alt_ids": [],
+      "title": "International Atomic Energy Agency \u201cCommissioning for Nuclear Power Plants Specific Safety Guide No. \u201d 2014",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 36,
+      "raw": "RR SMR Report, SMR0001389/004, \u201cRR SMR Definition of Postulated Initiating Events and Derivation of Initiating Event Frequencies,\u201d January 2024.",
+      "primary_id": "SMR0001389/004",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cRR SMR Definition of Postulated Initiating Events and Derivation of Initiating Event Frequencies \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 37,
+      "raw": "International Atomic Energy Agency, \u201cDesign of Electrical Power Systems for Nuclear Power Plants (Specific Safety Guide No. SSG-34),\u201d 2016.",
+      "primary_id": "SSG-34",
+      "alt_ids": [],
+      "title": "International Atomic Energy Agency \u201cDesign of Electrical Power Systems for Nuclear Power Plants Specific Safety Guide No. \u201d 2016",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 38,
+      "raw": "RR SMR Report, SMR0003534/001, \u201cECI16 - Interruptible Essential Architecture - Decision Record,\u201d November 2022.",
+      "primary_id": "SMR0003534/001",
+      "alt_ids": [
+        "ECI16"
+      ],
+      "title": "RR SMR Report \u201c Interruptible Essential Architecture Decision Record \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "November 2022",
+      "date_norm": "2022-11"
+    },
+    {
+      "index": 39,
+      "raw": "RR SMR Report, SMR0001033/001, \u201cECI-5 Uninterruptible Power Supply Architecture - Decision Record,\u201d June 2022.",
+      "primary_id": "SMR0001033/001",
+      "alt_ids": [
+        "ECI-5"
+      ],
+      "title": "RR SMR Report \u201c Uninterruptible Power Supply Architecture Decision Record \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "June 2022",
+      "date_norm": "2022-06"
+    },
+    {
+      "index": 40,
+      "raw": "RR SMR Report, SMR0003533/001, \u201cECI-17 Battery Technology,\u201d February 2023.",
+      "primary_id": "SMR0003533/001",
+      "alt_ids": [
+        "ECI-17"
+      ],
+      "title": "RR SMR Report \u201c Battery Technology \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "February 2023",
+      "date_norm": "2023-02"
+    },
+    {
+      "index": 41,
+      "raw": "RR SMR Report, SMR0006241/001, \u201cSMR Earthing & Lightning Protection Philosophy,\u201d July 2023.",
+      "primary_id": "SMR0006241/001",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cSMR Earthing & Lightning Protection Philosophy \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 42,
+      "raw": "RR SMR Report, SMR0000520/003, \u201cEngineering Management Plan for Rolls-Royce SMR,\u201d October 2022.",
+      "primary_id": "SMR0000520/003",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cEngineering Management Plan for Rolls Royce SMR \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "October 2022",
+      "date_norm": "2022-10"
+    },
+    {
+      "index": 43,
+      "raw": "RR SMR Report, SMR0004589/003, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 3: E3S Objectives & Design Rules,\u201d May 2024.",
+      "primary_id": "SMR0004589/003",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "RR SMR Report \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 3 Objectives & Design Rules \u201d",
+      "version": "2",
+      "issue": null,
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 44,
+      "raw": "RR SMR Report, SMR0004487/003, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 24: ALARP Summary,\u201d May 2024.",
+      "primary_id": "SMR0004487/003",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 24 ALARP Summary \u201d",
+      "version": "2",
+      "issue": null,
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 45,
+      "raw": "RR SMR Report, SMR0008113/001, \u201cEnvironment, Safety, Security and Safeguards Case Chapter 27: Demonstration of Best Available Techniques,\u201d February 2024.",
+      "primary_id": "SMR0008113/001",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cEnvironment Safety Security and Safeguards Case Chapter 27 Demonstration of Best Available Techniques \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "February 2024",
+      "date_norm": "2024-02"
+    },
+    {
+      "index": 46,
+      "raw": "RR SMR Report, SMR0004682/001, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 32: Generic Security Report,\u201d May 2024.",
+      "primary_id": "SMR0004682/001",
+      "alt_ids": [],
+      "title": "RR SMR Report \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 32 Generic Security Report \u201d",
+      "version": "2",
+      "issue": null,
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 47,
+      "raw": "RR SMR Report, SMR0004293/003, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 33: Safeguards,\u201d May 2024. Page 90 of 96 Retention Category A Public \u2013 Not Listed \u2013 Not Subject to Export Controls 8.8 Appendix A: Claims, Arguments, Evidence Table 8.8-1 provides a mapping of the claims to the corresponding sections of the chapter that summarise the arguments and/or evidence.  The full decomposition of claims and link to underpinning Tier 2 and Tier 3 information containing the detailed arguments and evidence is presented in the E3S Case Route Map",
+      "primary_id": "SMR0004293/003",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "RR SMR Report \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 33 Safeguards \u201d . Page 90 of 96 Retention Category A Public Not Listed Not Subject to Export Controls 8.8 Appendix A Claims Arguments Evidence Table 8.8 1 provides a mapping of the claims to the corresponding sections of the chapter that summarise the arguments and/or evidence. The full decomposition of claims and link to underpinning Tier 2 and Tier 3 information containing the detailed arguments and evidence is presented in the Case Route Map",
+      "version": "2",
+      "issue": null,
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 2,
+      "raw": ". The route map includes the trajectory of Tier 2 and Tier 3 information as the generic E3S Case develops, which will be incorporated into Tier 1 chapters as it becomes available and in line with generic E3S Case issues described in",
+      "primary_id": "E3S",
+      "alt_ids": [],
+      "title": "The route map includes the trajectory of Tier 2 and Tier 3 information as the generic Case develops which will be incorporated into Tier 1 chapters as it becomes available and in line with generic E3S Case issues described in",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 1,
+      "raw": ". Table 8.8-1: Mapping of Claims to Chapter Sections Claim Section of Chapter 8 containing Arguments / Evidence summary Electrical Power Systems non-functional system requirements are complete 8.3.1.2.2 8.4.1.1.2.2 8.4.1.2.2.2 8.4.1.3.2.2 8.4.1.4.2.2 8.4.2.1.2.2 8.4.2.2.2.2 8.4.3.1.2.2 8.4.4.1.2.2 8.4.4.2.2.2 8.4.4.3.2.2 Electrical Power Systems non-functional system requirements are correctly assigned 8.3.1.2.2 8.4.1.1.2.2 8.4.1.2.2.2 8.4.1.3.2.2 8.4.1.4.2.2 8.4.2.1.2.2 8.4.2.2.2.2 8.4.3.1.2.2 8.4.4.1.2.2 8.4.4.2.2.2 8.4.4.3.2.2 Electrical Power Systems codes and standards are correctly assigned 8.0.4 Safety requirements for the Electrical Power Systems are complete 8.3.1.2.1 8.4.1.1.2.1 8.4.1.2.2.1 8.4.1.3.2.1 8.4.1.4.2.1",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "Table 8.8 1 Mapping of Claims to Chapter Sections Claim Section of Chapter 8 containing Arguments / Evidence summary Electrical Power Systems non functional system requirements are complete 8.3.1.2.2 8.4.1.1.2.2 8.4.1.2.2.2 8.4.1.3.2.2 8.4.1.4.2.2 8.4.2.1.2.2 8.4.2.2.2.2 8.4.3.1.2.2 8.4.4.1.2.2 8.4.4.2.2.2 8.4.4.3.2.2 Electrical Power Systems non functional system requirements are correctly assigned 8.3.1.2.2 8.4.1.1.2.2 8.4.1.2.2.2 8.4.1.3.2.2 8.4.1.4.2.2 8.4.2.1.2.2 8.4.2.2.2.2 8.4.3.1.2.2 8.4.4.1.2.2 8.4.4.2.2.2 8.4.4.3.2.2 Electrical Power Systems codes and standards are correctly assigned 8.0.4 Safety requirements for the Electrical Power Systems are complete 8.3.1.2.1 8.4.1.1.2.1 8.4.1.2.2.1 8.4.1.3.2.1 8.4.1.4.2.1",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    }
+  ]
+}

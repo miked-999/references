@@ -99,6 +99,62 @@ def load_pdf_text(path: Path, remove_headers_footers: bool = True) -> List[PageT
         )
 
 
+def _extract_trailing_page_number(s: str) -> Optional[int]:
+    # Allow dotted leaders and whitespace before the page number
+    m = re.search(r"(\d+)\s*$", s)
+    if not m:
+        return None
+    try:
+        return int(m.group(1))
+    except Exception:
+        return None
+
+
+def detect_toc_reference_pages(pages: List[PageText]) -> Tuple[Optional[int], Optional[int], List[str]]:
+    """Heuristic: find a TOC entry like '1.9 References .... 49' on early pages and
+    use its page number range to bound the references section.
+
+    Returns (start_page_idx, end_page_idx_exclusive, warnings).
+    Only applies to PDFs where we have pages; return (None, None, warnings) if not found.
+    """
+    warnings: List[str] = []
+    if not pages:
+        return None, None, warnings
+
+    toc_pages = pages[: min(8, len(pages))]
+    toc_line_pat = re.compile(r"^\s*\d+(?:\.\d+)*\s+References(.*)$")
+
+    for pi, p in enumerate(toc_pages):
+        for li, ln in enumerate(p.lines):
+            m = toc_line_pat.match(ln)
+            if not m:
+                continue
+            # Found a TOC-style references line; try to get start page
+            start_page = _extract_trailing_page_number(m.group(1))
+            # Next non-empty line assumed to be the next chapter in TOC per user note
+            next_line = None
+            for ln2 in p.lines[li + 1 :]:
+                if ln2.strip():
+                    next_line = ln2
+                    break
+            end_page = None
+            if next_line:
+                end_page = _extract_trailing_page_number(next_line)
+            if start_page is None:
+                warnings.append("TOC 'References' found but no page number parsed")
+                continue
+            # Convert 1-based page numbers to 0-based indices
+            start_idx = max(0, start_page - 1)
+            end_idx = None
+            if end_page is not None:
+                end_idx = max(0, end_page - 1)
+            else:
+                warnings.append("TOC 'next chapter' page number not found; using document end")
+            return start_idx, end_idx, warnings
+
+    return None, None, warnings
+
+
 def load_docx_text(path: Path) -> List[str]:
     """Return document text as lines (paragraphs)."""
     try:

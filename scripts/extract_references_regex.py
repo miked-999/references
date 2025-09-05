@@ -9,6 +9,7 @@ from scripts.utils.text_extract import (
     join_pages,
     load_docx_text,
     load_pdf_text,
+    detect_toc_reference_pages,
 )
 from scripts.utils.ref_parse import parse_references
 
@@ -20,7 +21,14 @@ def extract_from_file(path: Path) -> Dict:
 
     if path.suffix.lower() == ".pdf":
         pages = load_pdf_text(path)
-        lines = join_pages(pages)
+        # If TOC contains 'References' entry with page numbers, restrict to that range
+        s_idx, e_idx, toc_warns = detect_toc_reference_pages(pages)
+        warnings.extend(toc_warns)
+        if s_idx is not None:
+            sub = pages[s_idx : e_idx if e_idx is not None else None]
+            lines = join_pages(sub)
+        else:
+            lines = join_pages(pages)
     elif path.suffix.lower() == ".docx":
         lines = load_docx_text(path)
     else:
@@ -75,4 +83,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
