@@ -175,3 +175,26 @@ Notes:
    `python3 -m scripts.import_reports_json --truncate -i data/smr_import.json --db smr_data`
 
 4) Start the app and select the `smr_data` DB in the header dropdown.
+
+## WebCenter Pipeline (Scaffold)
+
+In production, reports will be stored in Oracle WebCenter. This repo includes a scaffolded pipeline you can adapt without changing the extractor or app models.
+
+- Client stub: `sources/webcenter_client.py` – define `list_documents`, `get_metadata`, `get_file_bytes` with your API/auth.
+- Demo pipeline (no network):
+
+  1) Stage extraction to JSONL (uses local PDFs for now):
+
+     `python3 -m scripts.pipeline_webcenter_extract --demo-dir data/sample_reports/pdfs --out data/webcenter/extract.jsonl`
+
+  2) Build importer JSON from staged JSONL:
+
+     `python3 -m scripts.build_import_from_webcenter -i data/webcenter/extract.jsonl -o data/webcenter/import.json`
+
+  3) Import into a DB (e.g., `smr_data`) and view in the app:
+
+     `python3 -m scripts.import_reports_json --truncate -i data/webcenter/import.json --db smr_data`
+
+Notes:
+- The staged JSONL keeps per-document results for auditing and replay.
+- The importer JSON maps metadata and references into the existing schema (`report`/`reportversion`/`versionreference`).
