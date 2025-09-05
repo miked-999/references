@@ -1,0 +1,840 @@
+{
+  "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-11---management-of-radioactive-waste-v2-public-issue-clean.pdf",
+  "method": "regex",
+  "warnings": [],
+  "references": [
+    {
+      "index": 1,
+      "raw": "Rolls-Royce SMR Limited, SMR0004486 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case, Version 2, Tier 1, Chapter 29: Quantification of Radioactive Effluent Discharges and Proposed Limits,\u201d May 2024.",
+      "primary_id": "SMR0004486",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 29 Quantification of Radioactive Effluent Discharges and Proposed Limits \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 2,
+      "raw": "Rolls-Royce SMR Limited, SMR0005548 Issue 1, \u201cIdentification of Environmental Functions and Environmental Measures,\u201d July 2023.",
+      "primary_id": "SMR0005548",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cIdentification of Environmental Functions and Environmental Measures \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 3,
+      "raw": "Rolls-Royce SMR Limited, SMR0008127 Issue 1, \u201cDecommissioning and Waste Management Plan,\u201d September 2023.",
+      "primary_id": "SMR0008127",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cDecommissioning and Waste Management Plan \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "September 2023",
+      "date_norm": "2023-09"
+    },
+    {
+      "index": 4,
+      "raw": "Rolls-Royce SMR Limited, SMR0002131 Issue 2, \u201cRolls-Royce Small Modular Reactor Integrated Waste Strategy,\u201d October 2023.",
+      "primary_id": "SMR0002131",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRolls Royce Small Modular Reactor Integrated Waste Strategy \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 5,
+      "raw": "Rolls-Royce SMR Limited, SMR0010323 Issue 2, \u201cEnvironment, Safety, Security and Safeguards Case, Version 2, Tier 1, Chapter 28: Sampling and Monitoring Arrangements,\u201d May 2024.",
+      "primary_id": "SMR0010323",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 28 Sampling and Monitoring Arrangements \u201d",
+      "version": "2",
+      "issue": "2",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 6,
+      "raw": "Rolls-Royce SMR Limited, SMR0002155 Issue 3, \u201cE3S Case CAE Route Map,\u201d November 2023.",
+      "primary_id": "SMR0002155",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited \u201c Case CAE Route Map \u201d",
+      "version": null,
+      "issue": "3",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 7,
+      "raw": "Rolls-Royce SMR Limited, SMR0004294 Issue 3, \u201cEnvironment, Safety, Security and Saferguards Case, Version 2, Tier 1, Chapter 1: Introduction,\u201d May 2024.",
+      "primary_id": "SMR0004294",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Saferguards Case Tier 1 Chapter 1 Introduction \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 8,
+      "raw": "Rolls-Royce SMR Limited, SMR0003023 Issue 1, \u201cRolls-Royce Small Modular Reactor Codes and Standards,\u201d October 2022.",
+      "primary_id": "SMR0003023",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRolls Royce Small Modular Reactor Codes and Standards \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "October 2022",
+      "date_norm": "2022-10"
+    },
+    {
+      "index": 9,
+      "raw": "Rolls-Royce SMR Limited, SMR0000631 Issue 2, \u201cSMR System Design Description for Liquid Radioactive Effluent Processing System (KNF),\u201d June 2023.",
+      "primary_id": "SMR0000631",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSMR System Design Description for Liquid Radioactive Effluent Processing System KNF \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 10,
+      "raw": "Rolls-Royce SMR Limited, SMR0000746 Issue 2, \u201cSystem Design Description for the Gaseous Radioactive Effluent Treatment System (KPL),\u201d June 2023.",
+      "primary_id": "SMR0000746",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Gaseous Radioactive Effluent Treatment System KPL \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 11,
+      "raw": "Rolls-Royce SMR Limited, SMR0001122 Issue 2, \u201cRolls-Royce Small Modular Reactor - Solid Operational Waste Identification,\u201d November 2023.",
+      "primary_id": "SMR0001122",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRolls Royce Small Modular Reactor Solid Operational Waste Identification \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 12,
+      "raw": "Rolls-Royce SMR Limited, SMR0007665 Issue 1, \u201cRolls-Royce Small Modular Reactor - Disposability Case Report,\u201d September 2023.",
+      "primary_id": "SMR0007665",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRolls Royce Small Modular Reactor Disposability Case Report \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "September 2023",
+      "date_norm": "2023-09"
+    },
+    {
+      "index": 13,
+      "raw": "Rolls-Royce SMR Limited, SMR0007016 Issue 1, \u201cLow Level Waste Arisings Technical Note,\u201d December 2023.",
+      "primary_id": "SMR0007016",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cLow Level Waste Arisings Technical Note \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "December 2023",
+      "date_norm": "2023-12"
+    },
+    {
+      "index": 14,
+      "raw": "Rolls-Royce SMR Limited, SMR0008113 Issue 2, \u201cEnvironment, Safety, Security and Safeguards Case, Version 2, Tier 1, Chapter 27: Demonstration of Best Available Techniques,\u201d May 2024.",
+      "primary_id": "SMR0008113",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 27 Demonstration of Best Available Techniques \u201d",
+      "version": "2",
+      "issue": "2",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 15,
+      "raw": "Rolls-Royce SMR Limited, SMR0000894 Issue 1, \u201cNormal Operation Sensitivity Source Term Dataset,\u201d May 2022.",
+      "primary_id": "SMR0000894",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cNormal Operation Sensitivity Source Term Dataset \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "May 2022",
+      "date_norm": "2022-05"
+    },
+    {
+      "index": 16,
+      "raw": "Rolls-Royce SMR Limited, SMR0003323 Issue 1, \u201cWaste Treatment Systems Mass and Activity Balance (MAB) Tool,\u201d May 2023.",
+      "primary_id": "SMR0003323",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cWaste Treatment Systems Mass and Activity Balance MAB Tool \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "May 2023",
+      "date_norm": "2023-05"
+    },
+    {
+      "index": 17,
+      "raw": "Rolls-Royce SMR Limited, SMR0006746 Issue 1, \u201cWet Solid Low Level Waste (LLW) and Intermediate Level Waste (ILW) Activities Quantification,\u201d July 2023.",
+      "primary_id": "SMR0006746",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cWet Solid Low Level Waste LLW and Intermediate Level Waste ILW Activities Quantification \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 18,
+      "raw": "Atkins, EDNS01000893358, Issue 1, \u201cSpent Liquid Effluent Optioneering,\u201d June 2020.",
+      "primary_id": "EDNS01000893358",
+      "alt_ids": [],
+      "title": "Atkins \u201cSpent Liquid Effluent Optioneering \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2020",
+      "date_norm": "2020-06"
+    },
+    {
+      "index": 19,
+      "raw": "Atkins, EDNS01000900346 Issue 1, \u201cTritium Balance and Discharges Study,\u201d September 2020.",
+      "primary_id": "EDNS01000900346",
+      "alt_ids": [],
+      "title": "Atkins \u201cTritium Balance and Discharges Study \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "September 2020",
+      "date_norm": "2020-09"
+    },
+    {
+      "index": 20,
+      "raw": "Rolls-Royce SMR Limited, SMR0004702 Issue 1, \u201cSystem Design Description for the HVAC Systems Serving Controlled Areas and Uncontrolled Areas of Reactor Island (RI),\u201d June 2023.",
+      "primary_id": "SMR0004702",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the HVAC Systems Serving Controlled Areas and Uncontrolled Areas of Reactor Island RI \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 21,
+      "raw": "Rolls-Royce SMR Limited, EDNS01000887611 Issue 2, \u201cUK SMR Environment. Safety, Security and Safeguards Categorisation and Classification Method,\u201d August 2021. SMR0004502 Issue 3 Page 80 of 92 Retention Category A Public \u2013 Not Listed \u2013 Not Subject to Export Controls",
+      "primary_id": "EDNS01000887611",
+      "alt_ids": [
+        "SMR0004502"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cUK SMR Environment. Safety Security and Safeguards Categorisation and Classification Method \u201d . Page 80 of 92 Retention Category A Public Not Listed Not Subject to Export Controls",
+      "version": null,
+      "issue": "2",
+      "date_text": "August 2021",
+      "date_norm": "2021-08"
+    },
+    {
+      "index": 22,
+      "raw": "Rolls-Royce SMR Limited, SMR0000632 Issue 2, \u201cSMR System Design Description Reactor Island Drainage System [KTA],\u201d November 2023.",
+      "primary_id": "SMR0000632",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSMR System Design Description Reactor Island Drainage System \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 23,
+      "raw": "Rolls-Royce SMR Limited, SMR0000844 Issue 2, \u201cRequirements Specification for the KN_KNF (Radioactive Liquid Effluent Treatment System),\u201d June 2023.",
+      "primary_id": "SMR0000844",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRequirements Specification for the KN_KNF Radioactive Liquid Effluent Treatment System \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 24,
+      "raw": "Rolls-Royce SMR Limited, SMR0000849 Issue 2, \u201cReactor Island Collection & Drainage System [KTA] - Requirements Specification,\u201d January 2024.",
+      "primary_id": "SMR0000849",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cReactor Island Collection & Drainage System Requirements Specification \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 25,
+      "raw": "Rolls-Royce SMR Limited, SMR0000852 Issue 2, \u201cFunctional Bill of Materials (FBoM) for the Reactor Island Collection & Drainage System [KTA],\u201d January 2024.",
+      "primary_id": "SMR0000852",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cFunctional Bill of Materials FBoM for the Reactor Island Collection & Drainage System \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 26,
+      "raw": "Rolls-Royce SMR Limited, SMR0000848 Issue 2, \u201cFunctional Bill of Materials for KNF,\u201d July 2023.",
+      "primary_id": "SMR0000848",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cFunctional Bill of Materials for KNF \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 27,
+      "raw": "Rolls-Royce SMR Limited, SMR0004363 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case, Version 2, Tier 1, Chapter 23: Structural Integrity,\u201d May 2024.",
+      "primary_id": "SMR0004363",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 23 Structural Integrity \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 28,
+      "raw": "Rolls-Royce SMR Limited, SMR0005213 Issue 1, \u201cPower Station Operating Philosophy,\u201d July 2023.",
+      "primary_id": "SMR0005213",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cPower Station Operating Philosophy \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 29,
+      "raw": "Rolls-Royce SMR Limited, SMR0004247 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case, Version 2, Tier 1, Chapter 13: Conduct of Operations,\u201d May 2024.",
+      "primary_id": "SMR0004247",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 13 Conduct of Operations \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 30,
+      "raw": "Rolls-Royce SMR Limited, SMR0003911 Issue 1, \u201cRR SMR HMI Style Guide,\u201d December 2022.",
+      "primary_id": "SMR0003911",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRR SMR HMI Style Guide \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "December 2022",
+      "date_norm": "2022-12"
+    },
+    {
+      "index": 31,
+      "raw": "Health and Safety Executive, HSG253, \u201cThe safe isolation of plant and equipment,\u201d 2006.",
+      "primary_id": "HSG253",
+      "alt_ids": [],
+      "title": "Health and Safety Executive \u201cThe safe isolation of plant and equipment \u201d 2006",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 32,
+      "raw": "Rolls-Royce SMR Limited, SMR0004769 Issue 2, \u201cActive Waste Systems Bulk Shielding Assessment,\u201d July 2023.",
+      "primary_id": "SMR0004769",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cActive Waste Systems Bulk Shielding Assessment \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 33,
+      "raw": "Rolls-Royce Report, EDNS01000488614, \u201cSMR Installation and Commissioning Policy,\u201d September 2016.",
+      "primary_id": "EDNS01000488614",
+      "alt_ids": [],
+      "title": "Rolls Royce Report \u201cSMR Installation and Commissioning Policy \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "September 2016",
+      "date_norm": "2016-09"
+    },
+    {
+      "index": 34,
+      "raw": "Rolls-Royce SMR Limited, SMR0004589 Issue 3, \u201cEnvironment, Safety. Security and Safeguards Case, Version 2, Tier 1, Chapter 3: E3S Objectives and Design Rules for Structures, Systems and Components,\u201d May 2024.",
+      "primary_id": "SMR0004589",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety. Security and Safeguards Case Tier 1 Chapter 3 Objectives and Design Rules for Structures Systems and Components \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 35,
+      "raw": "Rolls-Royce SMR Limited, SMR0004683 Issue 2, \u201cApproach for Optimisation through the Application of BAT,\u201d March 2023.",
+      "primary_id": "SMR0004683",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cApproach for Optimisation through the Application of BAT \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "March 2023",
+      "date_norm": "2023-03"
+    },
+    {
+      "index": 36,
+      "raw": "Rolls-Royce SMR Limited, SMR0000316 Issue 1, \u201cRI-161 Collection and Drainage of Radioactive Effluents Decision File,\u201d March 2022.",
+      "primary_id": "SMR0000316",
+      "alt_ids": [
+        "RI-161"
+      ],
+      "title": "Rolls Royce SMR Limited \u201c Collection and Drainage of Radioactive Effluents Decision File \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "March 2022",
+      "date_norm": "2022-03"
+    },
+    {
+      "index": 37,
+      "raw": "Rolls-Royce SMR Limited, SMR000314 Issue 1, \u201cDecision File - KNF Degasser and Evaporator Heating Method,\u201d February 2022.",
+      "primary_id": "SMR000314",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cDecision File KNF Degasser and Evaporator Heating Method \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "February 2022",
+      "date_norm": "2022-02"
+    },
+    {
+      "index": 38,
+      "raw": "Rolls-Royce SMR Limited, SMR0000315 Issue 1, \u201cDecision File - KNF Primary and Spent Effluent Processing and Treatment Train Merging,\u201d March 2022.",
+      "primary_id": "SMR0000315",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cDecision File KNF Primary and Spent Effluent Processing and Treatment Train Merging \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "March 2022",
+      "date_norm": "2022-03"
+    },
+    {
+      "index": 39,
+      "raw": "Rolls-Royce SMR Limited, SMR0000798 Issue 1, \u201cKBE Coolant Purification System Architecture Decision File on Pressure, Filter Type and Arrangement and Changeout Method, Component Location and Containment Isolation Classification,\u201d September 2022.",
+      "primary_id": "SMR0000798",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cKBE Coolant Purification System Architecture Decision File on Pressure Filter Type and Arrangement and Changeout Method Component Location and Containment Isolation Classification \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "September 2022",
+      "date_norm": "2022-09"
+    },
+    {
+      "index": 40,
+      "raw": "Rolls-Royce SMR Limited, SMR0003206 Issue 1, \u201cR01-494: Recovery and Management of Boron Following Emergency Boron Injection,\u201d November 2022.",
+      "primary_id": "SMR0003206",
+      "alt_ids": [
+        "R01-494"
+      ],
+      "title": "Rolls Royce SMR Limited \u201c Recovery and Management of Boron Following Emergency Boron Injection \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "November 2022",
+      "date_norm": "2022-11"
+    },
+    {
+      "index": 41,
+      "raw": "Rolls-Royce SMR Limited, SMR0002064 Issue 1, \u201cR01-477 Management of Active Steam Generator Blowdown,\u201d November 2022.",
+      "primary_id": "SMR0002064",
+      "alt_ids": [
+        "R01-477"
+      ],
+      "title": "Rolls Royce SMR Limited \u201c Management of Active Steam Generator Blowdown \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "November 2022",
+      "date_norm": "2022-11"
+    },
+    {
+      "index": 42,
+      "raw": "Rolls-Royce SMR Limited, SMR0000839 Issue 2, \u201cGaseous Radioactive Effluent Treatment System (KP/KPL) - Requirements Specification,\u201d June 2023.",
+      "primary_id": "SMR0000839",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cGaseous Radioactive Effluent Treatment System KP/KPL Requirements Specification \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 43,
+      "raw": "Rolls-Royce SMR Limited, SMR0006031 Issue 1, \u201cRequirements Specification (R-module) for KL System,\u201d June 2023.",
+      "primary_id": "SMR0006031",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRequirements Specification R module for KL System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 44,
+      "raw": "Rolls-Royce SMR Limited, SMR0000843 Issue 2, \u201cGaseous Radioactive Effluent Treatment System - Functional Bill of Materials,\u201d July 2023. SMR0004502 Issue 3 Page 81 of 92 Retention Category A Public \u2013 Not Listed \u2013 Not Subject to Export Controls",
+      "primary_id": "SMR0000843",
+      "alt_ids": [
+        "SMR0004502"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cGaseous Radioactive Effluent Treatment System Functional Bill of Materials \u201d . Page 81 of 92 Retention Category A Public Not Listed Not Subject to Export Controls",
+      "version": null,
+      "issue": "2",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 45,
+      "raw": "Rolls-Royce SMR Limited, SMR0006117 Issue 1, \u201cFunctional Bill of Materials for the KLA System,\u201d July 2023.",
+      "primary_id": "SMR0006117",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cFunctional Bill of Materials for the KLA System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 46,
+      "raw": "Rolls-Royce SMR Limited, SMR0006118 Issue 1, \u201cFunctional Bill of Materials for the KLB System,\u201d July 2023.",
+      "primary_id": "SMR0006118",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cFunctional Bill of Materials for the KLB System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 47,
+      "raw": "Rolls-Royce SMR Limited, SMR0006119 Issue 1, \u201cFunctional Bill of Materials for the KLC System,\u201d July 2023.",
+      "primary_id": "SMR0006119",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cFunctional Bill of Materials for the KLC System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 48,
+      "raw": "Rolls-Royce SMR Limited, SMR0006121 Issue 1, \u201cFunctional Bill of Materials for the KLF System,\u201d July 2023.",
+      "primary_id": "SMR0006121",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cFunctional Bill of Materials for the KLF System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 49,
+      "raw": "Rolls-Royce SMR Limited, SMR0006122 Issue 1, \u201cFunctional Bill of Materials for the KLL System,\u201d July 2023.",
+      "primary_id": "SMR0006122",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cFunctional Bill of Materials for the KLL System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 50,
+      "raw": "Rolls-Royce SMR Limited, SMR0001535 Issue 2, \u201cRR SMR GB Generic Site Envelope,\u201d June 2023.",
+      "primary_id": "SMR0001535",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRR SMR GB Generic Site Envelope \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 51,
+      "raw": "BSi, BS ISO 26802, \u201cNuclear Facilities - Criteria for the design and operation of containment and ventilation systems for nuclear reactors,\u201d 2010.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "BSi BS ISO 26802 \u201cNuclear Facilities Criteria for the design and operation of containment and ventilation systems for nuclear reactors \u201d 2010",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 52,
+      "raw": "Rolls-Royce SMR Limited, SMR0006222 Issue 1, \u201cGaseous Radioactive Waste Processing System [KP] and Gaseous Effluent Treatment System [KPL] Detailed Verification Strategy,\u201d September 2023.",
+      "primary_id": "SMR0006222",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cGaseous Radioactive Waste Processing System and Gaseous Effluent Treatment System Detailed Verification Strategy \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "September 2023",
+      "date_norm": "2023-09"
+    },
+    {
+      "index": 53,
+      "raw": "Atkins, \u201cGaseous waste management optioneering, EDNS01000900096/001,\u201d 2020.",
+      "primary_id": "EDNS01000900096/001",
+      "alt_ids": [],
+      "title": "Atkins \u201cGaseous waste management optioneering \u201d 2020",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 54,
+      "raw": "Rolls-Royce SMR Limited, SMR0003764 Issue 1, \u201cR01-418 \u2013 Design of Reactor Island HVAC HEPA Filters \u2013 Decision Record,\u201d May 2023.",
+      "primary_id": "SMR0003764",
+      "alt_ids": [
+        "R01-418"
+      ],
+      "title": "Rolls Royce SMR Limited \u201c Design of Reactor Island HVAC HEPA Filters Decision Record \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "May 2023",
+      "date_norm": "2023-05"
+    },
+    {
+      "index": 55,
+      "raw": "Rolls-Royce SMR Limited, SMR0006498 Issue 1, \u201cAssumptions for Gaseous Radioactive Effluent Treatment System [KP/KPL] Requirements Module,\u201d June 2023.",
+      "primary_id": "SMR0006498",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cAssumptions for Gaseous Radioactive Effluent Treatment System Requirements Module \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 56,
+      "raw": "Rolls-Royce SMR Limited, SMR0007883 Issue 1, \u201cCategorisation and Classification for Solid Radioactive Waste Storage System (KME) Safety Functions,\u201d October 2023.",
+      "primary_id": "SMR0007883",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cCategorisation and Classification for Solid Radioactive Waste Storage System KME Safety Functions \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 57,
+      "raw": "Rolls-Royce SMR Limited, SMR0001530 Issue 2, \u201cFunctional Bill of Materials for the Temporary storage system for wet and dry ILW (KME20),\u201d October 2023.",
+      "primary_id": "SMR0001530",
+      "alt_ids": [
+        "KME20"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cFunctional Bill of Materials for the Temporary storage system for wet and dry ILW \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 58,
+      "raw": "Rolls-Royce SMR Limited, SMR0001123 Issue 2, \u201cSystem Design Description for the Solid Radioactive Waste Management System (KM),\u201d October 2023.",
+      "primary_id": "SMR0001123",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Solid Radioactive Waste Management System KM \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 59,
+      "raw": "Rolls-Royce SMR Limited, SMR0003205 Issue 1, \u201cR01-537: KME20 Pump Type Selection and Pumping Strategy,\u201d July 2023.",
+      "primary_id": "SMR0003205",
+      "alt_ids": [
+        "R01-537",
+        "KME20"
+      ],
+      "title": "Rolls Royce SMR Limited \u201c Pump Type Selection and Pumping Strategy \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 60,
+      "raw": "Rolls-Royce SMR Limited, SMR0000579 Issue 1, \u201cOptioneering of Methods for Treatment of Solid Radioactive Waste,\u201d April 2022.",
+      "primary_id": "SMR0000579",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cOptioneering of Methods for Treatment of Solid Radioactive Waste \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "April 2022",
+      "date_norm": "2022-04"
+    },
+    {
+      "index": 61,
+      "raw": "Rolls-Royce SMR Limited, SMR0000640 Issue 1, \u201cOptioneering for Grout Treatment of ILW and LLW Wet and Solid Wastes,\u201d June 2022.",
+      "primary_id": "SMR0000640",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cOptioneering for Grout Treatment of ILW and LLW Wet and Solid Wastes \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2022",
+      "date_norm": "2022-06"
+    },
+    {
+      "index": 62,
+      "raw": "Rolls-Royce SMR Limited, SMR0006048 Issue 1, \u201c[R01-523] - System Architecture for [KUB], [KUK] & [KUL] Reactor Island Sampling Systems - Decision Record,\u201d July 2023.",
+      "primary_id": "SMR0006048",
+      "alt_ids": [
+        "R01-523"
+      ],
+      "title": "Rolls Royce SMR Limited \u201c[] System Architecture for & Reactor Island Sampling Systems Decision Record \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 63,
+      "raw": "Nuclear Decommissioning Authority, Issue 4, \u201cInterim Storage of Higher Activity Waste Packages - Integrated Approach,\u201d December 2021.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "Nuclear Decommissioning Authority \u201cInterim Storage of Higher Activity Waste Packages Integrated Approach \u201d",
+      "version": null,
+      "issue": "4",
+      "date_text": "December 2021",
+      "date_norm": "2021-12"
+    },
+    {
+      "index": 64,
+      "raw": "Rolls-Royce SMR Limited, SMR0005688 Issue 1, \u201cOptions Assessment - Installation Location for Wet ILW Cementation System (KMA20),\u201d May 2023.",
+      "primary_id": "SMR0005688",
+      "alt_ids": [
+        "KMA20"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cOptions Assessment Installation Location for Wet ILW Cementation System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "May 2023",
+      "date_norm": "2023-05"
+    },
+    {
+      "index": 65,
+      "raw": "Rolls-Royce SMR Limited, SMR0005128 Issue 1, \u201cR01-525 Wet Solid Radioactive Waste Container Decision,\u201d April 2023.",
+      "primary_id": "SMR0005128",
+      "alt_ids": [
+        "R01-525"
+      ],
+      "title": "Rolls Royce SMR Limited \u201c Wet Solid Radioactive Waste Container Decision \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "April 2023",
+      "date_norm": "2023-04"
+    },
+    {
+      "index": 66,
+      "raw": "Rolls-Royce SMR Limited, SMR0006485 Issue 1, \u201cManagement of Dry Solid Intermediate Level Radioactive Waste,\u201d June 2023.",
+      "primary_id": "SMR0006485",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cManagement of Dry Solid Intermediate Level Radioactive Waste \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 67,
+      "raw": "Rolls-Royce SMR Limited, SMR0003223 Issue 1, \u201cSolid Radioactive Waste Collection System (KME20) Containment Strategy,\u201d October 2022. SMR0004502 Issue 3 Page 82 of 92 Retention Category A Public \u2013 Not Listed \u2013 Not Subject to Export Controls",
+      "primary_id": "SMR0003223",
+      "alt_ids": [
+        "KME20",
+        "SMR0004502"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cSolid Radioactive Waste Collection System Containment Strategy \u201d . Page 82 of 92 Retention Category A Public Not Listed Not Subject to Export Controls",
+      "version": null,
+      "issue": "1",
+      "date_text": "October 2022",
+      "date_norm": "2022-10"
+    },
+    {
+      "index": 68,
+      "raw": "Rolls-Royce SMR Limited, SMR0001522 Issue 2, \u201cSolid Radioactive Waste Management System (KM) - Requirements Specification,\u201d October 2023.",
+      "primary_id": "SMR0001522",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSolid Radioactive Waste Management System KM Requirements Specification \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 69,
+      "raw": "Rolls-Royce SMR Limited, SMR0008372 Issue 1, \u201cSolid Radioactive Waste Storage Syste, [KME] - Assumptions,\u201d October 2023.",
+      "primary_id": "SMR0008372",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSolid Radioactive Waste Storage Syste Assumptions \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 70,
+      "raw": "Radioactive Waste Management, WPS/850/03, \u201cGeological Disposal: Waste Package Data and Information Recording Requirements: Explanatory Material and Guidance,\u201d December 2015.",
+      "primary_id": "WPS/850/03",
+      "alt_ids": [],
+      "title": "Radioactive Waste Management \u201cGeological Disposal Waste Package Data and Information Recording Requirements Explanatory Material and Guidance \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "December 2015",
+      "date_norm": "2015-12"
+    },
+    {
+      "index": 71,
+      "raw": "Radioactive Waste Management, WPS/870/03, \u201cGeological Dispoal: Long-term Management of Information and Records: Explanatory Material and Guidance,\u201d September 2016.",
+      "primary_id": "WPS/870/03",
+      "alt_ids": [],
+      "title": "Radioactive Waste Management \u201cGeological Dispoal Long term Management of Information and Records Explanatory Material and Guidance \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "September 2016",
+      "date_norm": "2016-09"
+    },
+    {
+      "index": 72,
+      "raw": "Rolls-Royce SMR Limited, SMR0004487 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case, Version 2, Tier 1, Chapter 24: ALARP Summary,\u201d May 2024.",
+      "primary_id": "SMR0004487",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 24 ALARP Summary \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 73,
+      "raw": "Environmental Protection, England and Wales: The Environmental Permitting (England and Wales) Regulations 2016, December 2016.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "Environmental Protection England and Wales The Environmental Permitting England and Wales Regulations 2016",
+      "version": null,
+      "issue": null,
+      "date_text": "December 2016",
+      "date_norm": "2016-12"
+    }
+  ]
+}

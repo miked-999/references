@@ -1,0 +1,418 @@
+{
+  "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-9b---civil-engineering-works-and-structures-v2-public-issue-clean.pdf",
+  "method": "regex",
+  "warnings": [],
+  "references": [
+    {
+      "index": 1,
+      "raw": "Rolls-Royce SMR Limited, SMR0004294 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 1: Introduction,\u201d May 2024.",
+      "primary_id": "SMR0004294",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 1 Introduction \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 2,
+      "raw": "Rolls-Royce SMR Limited, SMR0002155, \u201cE3S Case Route Map,\u201d November 2023.",
+      "primary_id": "SMR0002155",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited \u201c Case Route Map \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 3,
+      "raw": "Rolls-Royce SMR Limited, SMR0006030/001, \u201cCivil and Structural Codes and Standards Policy,\u201d June 2023.",
+      "primary_id": "SMR0006030/001",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cCivil and Structural Codes and Standards Policy \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 4,
+      "raw": "Rolls-Royce SMR Limited, SMR0001130/003, \u201cMaterial Code Compliance,\u201d November 2023.",
+      "primary_id": "SMR0001130/003",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cMaterial Code Compliance \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 5,
+      "raw": "Rolls-Royce SMR Limited, SMR0005684 Issue 2, \u201cOverview of RR SMR Civil Engineering Structures,\u201d January 2024.",
+      "primary_id": "SMR0005684",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cOverview of RR SMR Civil Engineering Structures \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 6,
+      "raw": "Rolls-Royce SMR Limited, SMR0005709/002, \u201cAircraft Impact Design Philosophy and Method,\u201d November 2023.",
+      "primary_id": "SMR0005709/002",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cAircraft Impact Design Philosophy and Method \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 7,
+      "raw": "Rolls-Royce SMR Limited, SMR0003771 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 6: Engineered Safety Features,\u201d May 2024.",
+      "primary_id": "SMR0003771",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 6 Engineered Safety Features \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 8,
+      "raw": "Rolls-Royce SMR Limited, SMR0004589 Issue 2, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 3: E3S Objectives and Design Rules for SSCs,\u201d May 2024.",
+      "primary_id": "SMR0004589",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 3 Objectives and Design Rules for SSCs \u201d",
+      "version": "2",
+      "issue": "2",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 9,
+      "raw": "Rolls-Royce SMR Limited, SMR0003977 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 15: Safety Analysis,\u201d May 2024.",
+      "primary_id": "SMR0003977",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 15 Safety Analysis \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 10,
+      "raw": "Rolls-Royce SMR Limited, SMR0005690/002, \u201cDesign Basis for Reactor Island Structures,\u201d November 2023.",
+      "primary_id": "SMR0005690/002",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cDesign Basis for Reactor Island Structures \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 11,
+      "raw": "American Society of Civil Engineers, \u201cASCE 43-19 Seismic Design Criteria for Structures, Systems, and Components in Nuclear Facilities,\u201d June 2021.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "American Society of Civil Engineers \u201cASCE 43 19 Seismic Design Criteria for Structures Systems and Components in Nuclear Facilities \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "June 2021",
+      "date_norm": "2021-06"
+    },
+    {
+      "index": 12,
+      "raw": "American National Standards Institute, \u201cANSI/ANS-2.26-2004, Categorization Of Nuclear Facility Structures, Systems, And Components For Seismic Design\u201d.",
+      "primary_id": "ANSI/ANS-2.26-2004",
+      "alt_ids": [],
+      "title": "American National Standards Institute \u201c Categorization Of Nuclear Facility Structures Systems And Components For Seismic Design\u201d",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 13,
+      "raw": "Rolls-Royce SMR Limited, SMR0005708/002, \u201cStructural Design Method Statement,\u201d November 2023.",
+      "primary_id": "SMR0005708/002",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cStructural Design Method Statement \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 14,
+      "raw": "American Concrete Institute, \u201cACI 349M-13 Code Requirement for Nuclear Safety-Related Concrete Structures,\u201d 2014.",
+      "primary_id": "349M-13",
+      "alt_ids": [],
+      "title": "American Concrete Institute \u201cACI Code Requirement for Nuclear Safety Related Concrete Structures \u201d 2014",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 15,
+      "raw": "American Institute of Steel Construction, \u201cANSI/AISC N690-18 Specificaton for Safety-Related Steel Structures for Nuclear Facilities,\u201d June 2018.",
+      "primary_id": "N690-18",
+      "alt_ids": [],
+      "title": "American Institute of Steel Construction \u201cANSI/AISC Specificaton for Safety Related Steel Structures for Nuclear Facilities \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "June 2018",
+      "date_norm": "2018-06"
+    },
+    {
+      "index": 16,
+      "raw": "American Society of Civil Engineers, \u201cASCE 4-16 Seismic Analysis of Safety-Related Nuclear Structures,\u201d 2017.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "American Society of Civil Engineers \u201cASCE 4 16 Seismic Analysis of Safety Related Nuclear Structures \u201d 2017",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 17,
+      "raw": "American Concrete Institute, \u201cACI 318M-08 Building Code Requirements for Structural Concrete,\u201d 2008.",
+      "primary_id": "318M-08",
+      "alt_ids": [],
+      "title": "American Concrete Institute \u201cACI Building Code Requirements for Structural Concrete \u201d 2008",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 18,
+      "raw": "American Institute of Steel Construction, \u201cANSI/AISC 360-16 Specification for Structural Steel Buildings,\u201d July 2016.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "American Institute of Steel Construction \u201cANSI/AISC 360 16 Specification for Structural Steel Buildings \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "July 2016",
+      "date_norm": "2016-07"
+    },
+    {
+      "index": 19,
+      "raw": "American Institute of Steel Construction, \u201cANSI/AISC 341-16 Seismic Provisions for Structural Steel Buildings,\u201d July 2016.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "American Institute of Steel Construction \u201cANSI/AISC 341 16 Seismic Provisions for Structural Steel Buildings \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "July 2016",
+      "date_norm": "2016-07"
+    },
+    {
+      "index": 20,
+      "raw": "British Standards Institution, \u201cBS EN 1993-1-1:2005, Eurocode 3: Design of steel structures - Part 1-1: General rules and rules for buildings,\u201d May 2005.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "British Standards Institution \u201cBS EN 1993 1 1 2005 Eurocode 3 Design of steel structures Part 1 1 General rules and rules for buildings \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "May 2005",
+      "date_norm": "2005-05"
+    },
+    {
+      "index": 21,
+      "raw": "ENEA, NNFISS-LP2-038, \u201cGuidelines Proposals for the Seismic Isolation of Nuclear Power,\u201d September 2010. Page 52 of 58 Retention Category A Public \u2013 Not Listed \u2013 Not Subject to Export Controls",
+      "primary_id": "NNFISS-LP2-038",
+      "alt_ids": [],
+      "title": "ENEA \u201cGuidelines Proposals for the Seismic Isolation of Nuclear Power \u201d . Page 52 of 58 Retention Category A Public Not Listed Not Subject to Export Controls",
+      "version": null,
+      "issue": null,
+      "date_text": "September 2010",
+      "date_norm": "2010-09"
+    },
+    {
+      "index": 22,
+      "raw": "British Standards Institution, \u201cBS EN 1337-1:2000 Structural bearings,\u201d June 2000.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "British Standards Institution \u201cBS EN 1337 1 2000 Structural bearings \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "June 2000",
+      "date_norm": "2000-06"
+    },
+    {
+      "index": 23,
+      "raw": "British Standards Institution, \u201cBS EN 15129:2018 Anti-seismic devices,\u201d May 2018.",
+      "primary_id": null,
+      "alt_ids": [],
+      "title": "British Standards Institution \u201cBS EN 15129 2018 Anti seismic devices \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "May 2018",
+      "date_norm": "2018-05"
+    },
+    {
+      "index": 24,
+      "raw": "Nuclear Energy Institute, \u201cMethodology for Performing Aircraft Impact Assessments for New Plant Designs, NEI 07-13, Revision 8P,\u201d 2011.",
+      "primary_id": "8P",
+      "alt_ids": [],
+      "title": "Nuclear Energy Institute \u201cMethodology for Performing Aircraft Impact Assessments for New Plant Designs NEI 07 13 Revision \u201d 2011",
+      "version": null,
+      "issue": null,
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 25,
+      "raw": "Rolls-Royce SMR Limited, SMR0007038/002, \u201cAnalysis of Background Accidental Aircraft Crash Frequency,\u201d November 2023.",
+      "primary_id": "SMR0007038/002",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cAnalysis of Background Accidental Aircraft Crash Frequency \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 26,
+      "raw": "Rolls-Royce SMR Limited, SMR0005704 Issue 1, \u201cDesign Description for Reactor Island \u2013 Foundation and Seismic Isolation System Structures,\u201d December 2023.",
+      "primary_id": "SMR0005704",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cDesign Description for Reactor Island Foundation and Seismic Isolation System Structures \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "December 2023",
+      "date_norm": "2023-12"
+    },
+    {
+      "index": 27,
+      "raw": "Rolls-Royce SMR Limited, SMR0005695 Issue 1, \u201cDesign Description for Reactor Island - Containment Internal Structures,\u201d January 2024.",
+      "primary_id": "SMR0005695",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cDesign Description for Reactor Island Containment Internal Structures \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 28,
+      "raw": "Rolls-Royce SMR Limited, SMR0004139 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 12: Radiation Protection,\u201d May 2024.",
+      "primary_id": "SMR0004139",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 12 Radiation Protection \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 29,
+      "raw": "Rolls-Royce SMR Limited, SMR0005700 Issue 1, \u201cDesign Description for Reactor Island - Basemat and Containment Support,\u201d December 203.",
+      "primary_id": "SMR0005700",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cDesign Description for Reactor Island Basemat and Containment Support \u201d December 203",
+      "version": null,
+      "issue": "1",
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 30,
+      "raw": "Rolls-Royce SMR Limited, SMR0005699/001, \u201cDesign Description for Reactor Island - Fuelling Block,\u201d January 2024.",
+      "primary_id": "SMR0005699/001",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cDesign Description for Reactor Island Fuelling Block \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 31,
+      "raw": "Rolls-Royce SMR Limited, SMR0005698 Issue 1, \u201cDesign Description Document for Recator Island - Process Clusters,\u201d January 2024.",
+      "primary_id": "SMR0005698",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cDesign Description Document for Recator Island Process Clusters \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 32,
+      "raw": "Rolls-Royce SMR Limited, SMR0005701 Issue 1, \u201cDesign Description for Reactor Island \u2013 Hazard Shield,\u201d January 2024.",
+      "primary_id": "SMR0005701",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cDesign Description for Reactor Island Hazard Shield \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 33,
+      "raw": "Rolls-Royce SMR Limited, SMR0005692 Issue 2, \u201cDesign Basis for Essential Services Water System (ESWS) Structures,\u201d November 2023.",
+      "primary_id": "SMR0005692",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cDesign Basis for Essential Services Water System ESWS Structures \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 34,
+      "raw": "Rolls-Royce SMR Limited, SMR0005707 Issue 1, \u201cSMR Design Description Document for Essential Services Water System (ESWS) Structures,\u201d October 2023.",
+      "primary_id": "SMR0005707",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSMR Design Description Document for Essential Services Water System ESWS Structures \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 35,
+      "raw": "Rolls-Royce SMR Limited, SMR0005691 Issue 1, \u201cDesign Basis for Back-up Generation Structures,\u201d November 2023.",
+      "primary_id": "SMR0005691",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cDesign Basis for Back up Generation Structures \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 36,
+      "raw": "Rolls-Royce SMR Limited, SMR0005706 Issue 1, \u201cSMR Design Description Document for Back- Up Generation Structures,\u201d December 2023.",
+      "primary_id": "SMR0005706",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSMR Design Description Document for Back Up Generation Structures \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "December 2023",
+      "date_norm": "2023-12"
+    },
+    {
+      "index": 37,
+      "raw": "Rolls-Royce SMR Limited, EDNS01000925476 Issue 1, \u201cSeismic Base Isolation Concept Design,\u201d November 2020.",
+      "primary_id": "EDNS01000925476",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSeismic Base Isolation Concept Design \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "November 2020",
+      "date_norm": "2020-11"
+    }
+  ]
+}

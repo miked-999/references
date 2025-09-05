@@ -1,0 +1,710 @@
+{
+  "file": "data/sample_reports/pdfs/rr-smr-e3s-case-chapter-9a---auxiliary-systems-v2-public-issue-clean.pdf",
+  "method": "regex",
+  "warnings": [],
+  "references": [
+    {
+      "index": 1,
+      "raw": "Rolls-Royce SMR Limited, SMR0004363 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 23: Structural Integrity,\u201d May 2024.",
+      "primary_id": "SMR0004363",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 23 Structural Integrity \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 2,
+      "raw": "Rolls-Royce SMR Limited, SMR0004924 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 1: Introduction,\u201d May 2024.",
+      "primary_id": "SMR0004924",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 1 Introduction \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 3,
+      "raw": "Rolls-Royce SMR Limited, SMR0002155 Issue 3, \u201cE3S Case CAE Route Map,\u201d November 2023.",
+      "primary_id": "SMR0002155",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited \u201c Case CAE Route Map \u201d",
+      "version": null,
+      "issue": "3",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 4,
+      "raw": "Rolls-Royce SMR Limited, SMR0003023 Issue 1, \u201cReactor Codes and Standards,\u201d October 2022.",
+      "primary_id": "SMR0003023",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cReactor Codes and Standards \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "October 2022",
+      "date_norm": "2022-10"
+    },
+    {
+      "index": 5,
+      "raw": "Rolls-Royce SMR Limited, SMR0000983 Issue 2, \u201cSystem Outline Description for the Handling of Nuclear Equipment [F] System,\u201d March 2023.",
+      "primary_id": "SMR0000983",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Outline Description for the Handling of Nuclear Equipment System \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "March 2023",
+      "date_norm": "2023-03"
+    },
+    {
+      "index": 6,
+      "raw": "Rolls-Royce SMR Limited, SMR0003977 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 15: Safety Analysis,\u201d May 2024.",
+      "primary_id": "SMR0003977",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 15 Safety Analysis \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 7,
+      "raw": "Rolls-Royce SMR Limited, SMR0003745, \u201cThe Handling of Nuclear Equipment [F] System Requirements Specification,\u201d March 2023.",
+      "primary_id": "SMR0003745",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cThe Handling of Nuclear Equipment System Requirements Specification \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "March 2023",
+      "date_norm": "2023-03"
+    },
+    {
+      "index": 8,
+      "raw": "Rolls-Royce SMR Limited, SMR0004589 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 3: E3S Objectives and Design Rules for SSCs,\u201d May 2024.",
+      "primary_id": "SMR0004589",
+      "alt_ids": [
+        "E3S"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 3 Objectives and Design Rules for SSCs \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 9,
+      "raw": "Rolls-Royce SMR Limited, SMR0001391 Issue 2, \u201cRolls-Royce Small Modular Reactor Seismic Performance,\u201d October 2022.",
+      "primary_id": "SMR0001391",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRolls Royce Small Modular Reactor Seismic Performance \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "October 2022",
+      "date_norm": "2022-10"
+    },
+    {
+      "index": 10,
+      "raw": "Rolls-Royce SMR Limited, SMR0006900 Issue 1, \u201cReactor Island Operating Philosophy,\u201d July 2023.",
+      "primary_id": "SMR0006900",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cReactor Island Operating Philosophy \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 11,
+      "raw": "Rolls-Royce SMR Limited, SMR0004846 Issue 1, \u201cSystem Outline Description for the Spent Fuel Storage & Cask Loading System [FAB],\u201d June 2023.",
+      "primary_id": "SMR0004846",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Outline Description for the Spent Fuel Storage & Cask Loading System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 12,
+      "raw": "Rolls-Royce SMR Limited, SMR0004779 Issue 2, \u201cSystem Outline Description for the Refuelling Pool [FAF],\u201d June 2023.",
+      "primary_id": "SMR0004779",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Outline Description for the Refuelling Pool \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 13,
+      "raw": "Rolls-Royce SMR Limited, SMR0004780 Issue 2, \u201cSystem Design Description for the Refuelling Cavity [FAE],\u201d June 2023.",
+      "primary_id": "SMR0004780",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Refuelling Cavity \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 14,
+      "raw": "Rolls-Royce SMR Limited, SMR0000469 Issue 1, \u201cSpent Fuel Pool Cooling System [FAK] System Outline Description,\u201d April 2022.",
+      "primary_id": "SMR0000469",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSpent Fuel Pool Cooling System System Outline Description \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "April 2022",
+      "date_norm": "2022-04"
+    },
+    {
+      "index": 15,
+      "raw": "Rolls-Royce SMR Limited, SMR0000574 Issue 1, \u201cSystem Outline Description for the Fuel Pool Purification System [FAL],\u201d April 2022.",
+      "primary_id": "SMR0000574",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Outline Description for the Fuel Pool Purification System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "April 2022",
+      "date_norm": "2022-04"
+    },
+    {
+      "index": 16,
+      "raw": "Rolls-Royce SMR Limited, SMR0000578 Issue 1, \u201cSystem Outline Description for the Fuel Pool Supply System [FAT],\u201d May 2022.",
+      "primary_id": "SMR0000578",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Outline Description for the Fuel Pool Supply System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "May 2022",
+      "date_norm": "2022-05"
+    },
+    {
+      "index": 17,
+      "raw": "Rolls-Royce SMR Limited, SMR0004646 Issue 1, \u201cReactor Island Component Decontamination System (FKA) System Outline Description (SOD),\u201d May 2023.",
+      "primary_id": "SMR0004646",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cReactor Island Component Decontamination System FKA System Outline Description SOD \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "May 2023",
+      "date_norm": "2023-05"
+    },
+    {
+      "index": 18,
+      "raw": "Rolls-Royce SMR Limited, SMR0003297 Issue 1, \u201cSystem Design Description for the Fuel Rote C&I [FY],\u201d January 2024.",
+      "primary_id": "SMR0003297",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Fuel Rote C&I \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "January 2024",
+      "date_norm": "2024-01"
+    },
+    {
+      "index": 19,
+      "raw": "Rolls-Royce SMR Limited, SMR0005472 Issue 1, \u201c[F] Verification Strategy,\u201d April 2023.",
+      "primary_id": "SMR0005472",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201c Verification Strategy \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "April 2023",
+      "date_norm": "2023-04"
+    },
+    {
+      "index": 20,
+      "raw": "Rolls-Royce SMR Limited, SMR, SMR0004444/003, \u201cFault Schedule Issue 7,\u201d 2024.",
+      "primary_id": "SMR0004444/003",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited SMR \u201cFault Schedule \u201d 2024",
+      "version": null,
+      "issue": "7",
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 21,
+      "raw": "Rolls-Royce SMR Limited, SMR0001603, \u201cEnvironment, Safety, Security and Safeguards Design Principles,\u201d August 2022.",
+      "primary_id": "SMR0001603",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Design Principles \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "August 2022",
+      "date_norm": "2022-08"
+    },
+    {
+      "index": 22,
+      "raw": "Rolls-Royce SMR Limited, SMR0006255 Issue 1, \u201c[FAA] Requirements Specification,\u201d June 2023. Page 98 of 109 Retention Category A Public \u2013 Not Listed \u2013 Not Subject to Export Controls",
+      "primary_id": "SMR0006255",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201c Requirements Specification \u201d . Page 98 of 109 Retention Category A Public Not Listed Not Subject to Export Controls",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 23,
+      "raw": "Rolls-Royce SMR Limited, SMR0008259 Issue 1, \u201cSpent Fuel Pool Requirements Specification,\u201d October 2023.",
+      "primary_id": "SMR0008259",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSpent Fuel Pool Requirements Specification \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 24,
+      "raw": "Rolls-Royce SMR Limited, SMR0008253 Issue 1, \u201cCask Loading Pit Requirements Specification,\u201d October 2023.",
+      "primary_id": "SMR0008253",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cCask Loading Pit Requirements Specification \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 25,
+      "raw": "Rolls-Royce SMR Limited, SMR0008257, \u201cUpender Pit Requirements Specification,\u201d October 2023.",
+      "primary_id": "SMR0008257",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cUpender Pit Requirements Specification \u201d",
+      "version": null,
+      "issue": null,
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 26,
+      "raw": "Rolls-Royce SMR Limited, SMR0005981 Issue 1, \u201cCriticality Assessment for In-Core and Storage,\u201d June 2023.",
+      "primary_id": "SMR0005981",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cCriticality Assessment for In Core and Storage \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 27,
+      "raw": "Rolls-Royce SMR Limited, EDNS01000961623 Issue 1, \u201cCask Loading Definition Decision Record,\u201d July 2021.",
+      "primary_id": "EDNS01000961623",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cCask Loading Definition Decision Record \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2021",
+      "date_norm": "2021-07"
+    },
+    {
+      "index": 28,
+      "raw": "Rolls-Royce SMR Limited, EDNS01000903077 Issue 1, \u201cSMR Reactor Island Operating Philosophy,\u201d October 2020.",
+      "primary_id": "EDNS01000903077",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSMR Reactor Island Operating Philosophy \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "October 2020",
+      "date_norm": "2020-10"
+    },
+    {
+      "index": 29,
+      "raw": "Rolls-Royce SMR Limited, SMR0005145 Issue 1, \u201c[FAB] Flood-Up and Fuel Route Optioneering Meeting Minutes,\u201d March 2023.",
+      "primary_id": "SMR0005145",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201c Flood Up and Fuel Route Optioneering Meeting Minutes \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "March 2023",
+      "date_norm": "2023-03"
+    },
+    {
+      "index": 30,
+      "raw": "Rolls-Royce SMR Limited, SMR0001127 Issue 1, \u201cRefuelling Cavity [FAE] Requirements Specification,\u201d June 2023.",
+      "primary_id": "SMR0001127",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRefuelling Cavity Requirements Specification \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 31,
+      "raw": "Rolls-Royce SMR Limited, SMR0001128 Issue 1, \u201cRefuelling Pool Requirements Specification,\u201d June 2023.",
+      "primary_id": "SMR0001128",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRefuelling Pool Requirements Specification \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 32,
+      "raw": "Rolls-Royce SMR Limited, SMR0006097 Issue 1, \u201cAllocated Requirements Specification (D- Module) for the Refuelling Cavity [FAE] System,\u201d June 2023.",
+      "primary_id": "SMR0006097",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cAllocated Requirements Specification D Module for the Refuelling Cavity System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 33,
+      "raw": "Rolls-Royce SMR Limited, SMR0006097 Issue 1, \u201cAllocated Requirements Specification (D- Module) for the Refuelling Pool [FAF] System,\u201d June 2023.",
+      "primary_id": "SMR0006097",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cAllocated Requirements Specification D Module for the Refuelling Pool System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 34,
+      "raw": "Rolls-Royce SMR Limited, SMR0001055 Issue 3, \u201cSystem Design Description for the Low Pressure Injection System [JNG],\u201d October 2023.",
+      "primary_id": "SMR0001055",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Low Pressure Injection System \u201d",
+      "version": null,
+      "issue": "3",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 35,
+      "raw": "Rolls-Royce SMR Limited, SMR0000911 Issue 1, \u201cSystem Description for the Emergency Core Cooling System [JN01],\u201d June 2022.",
+      "primary_id": "SMR0000911",
+      "alt_ids": [
+        "JN01"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cSystem Description for the Emergency Core Cooling System [] \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2022",
+      "date_norm": "2022-06"
+    },
+    {
+      "index": 36,
+      "raw": "Rolls-Royce SMR Limited, SMR0001887 Issue 1, \u201cReactor Coolant Pressure Relief System [JEG] System Outline Description,\u201d November 2022.",
+      "primary_id": "SMR0001887",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cReactor Coolant Pressure Relief System System Outline Description \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "November 2022",
+      "date_norm": "2022-11"
+    },
+    {
+      "index": 37,
+      "raw": "Rolls-Royce SMR Limited, SMR0004982 Issue 3, \u201cEnvironment, Safety, Security and Safeguards Case Version 2, Tier 1, Chapter 20: Chemistry,\u201d May 2024.",
+      "primary_id": "SMR0004982",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEnvironment Safety Security and Safeguards Case Tier 1 Chapter 20 Chemistry \u201d",
+      "version": "2",
+      "issue": "3",
+      "date_text": "May 2024",
+      "date_norm": "2024-05"
+    },
+    {
+      "index": 38,
+      "raw": "Amec Foster Wheeler, 204895-UA00 Issue 2, \u201cPackaging of Damaged Spent Fuel,\u201d 2016.",
+      "primary_id": "204895-UA00",
+      "alt_ids": [],
+      "title": "Amec Foster Wheeler \u201cPackaging of Damaged Spent Fuel \u201d 2016",
+      "version": null,
+      "issue": "2",
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 39,
+      "raw": "Rolls-Royce SMR Limited, SMR0005633 Issue 1, \u201cSystem Design Description for the Cleaning of Fuel Assemblies [FBC],\u201d October 2023.",
+      "primary_id": "SMR0005633",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Cleaning of Fuel Assemblies \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "October 2023",
+      "date_norm": "2023-10"
+    },
+    {
+      "index": 40,
+      "raw": "Rolls-Royce SMR Limited, SMR0008508 Issue 1, \u201cDesign Definition Report of Fuel Transfer System Mechanical Handling [PT15],\u201d August 2023.",
+      "primary_id": "SMR0008508",
+      "alt_ids": [
+        "PT15"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cDesign Definition Report of Fuel Transfer System Mechanical Handling [] \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "August 2023",
+      "date_norm": "2023-08"
+    },
+    {
+      "index": 41,
+      "raw": "Rolls-Royce SMR Limited, SMR0008509 Issue 1, \u201cDesign Definition Report of the System for Conveyance of Fuel Assemblies / Internals within Storage Area [FCL],\u201d December 2023.",
+      "primary_id": "SMR0008509",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cDesign Definition Report of the System for Conveyance of Fuel Assemblies / Internals within Storage Area \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "December 2023",
+      "date_norm": "2023-12"
+    },
+    {
+      "index": 42,
+      "raw": "Rolls-Royce SMR Limited, SMR0006314 Issue 1, \u201cSytem Design Description for the Fuel Transfer System [FCK],\u201d July 2023.",
+      "primary_id": "SMR0006314",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSytem Design Description for the Fuel Transfer System \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 43,
+      "raw": "Rolls-Royce SMR Limited, SMR0006577 Issue 1, \u201cMain Cooling Water System (PA) System Design Description,\u201d Septemeber 2023.",
+      "primary_id": "SMR0006577",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cMain Cooling Water System PA System Design Description \u201d Septemeber 2023",
+      "version": null,
+      "issue": "1",
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 44,
+      "raw": "Rolls-Royce SMR Limited, SMR0005213 Issue 1, \u201cPower Station Operating Philosophy,\u201d July 2023.",
+      "primary_id": "SMR0005213",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cPower Station Operating Philosophy \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 45,
+      "raw": "Rolls-Royce SMR Limited, SMR0005563 Issue 2, \u201cCooling Water Island Control & Protection [PY] System Design Description,\u201d August 2023. Page 99 of 109 Retention Category A Public \u2013 Not Listed \u2013 Not Subject to Export Controls",
+      "primary_id": "SMR0005563",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cCooling Water Island Control & Protection System Design Description \u201d . Page 99 of 109 Retention Category A Public Not Listed Not Subject to Export Controls",
+      "version": null,
+      "issue": "2",
+      "date_text": "August 2023",
+      "date_norm": "2023-08"
+    },
+    {
+      "index": 46,
+      "raw": "Rolls-Royce SMR Limited, SMR0000658 Issue 2, \u201cSystem Design Description for the Component Cooling System [KAA],\u201d July 2023.",
+      "primary_id": "SMR0000658",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Component Cooling System \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 47,
+      "raw": "Rolls-Royce SMR Limited, SMR0000652 Issue 3, \u201cComponent Cooling System [KAA] - Requirements Specification,\u201d November 2023.",
+      "primary_id": "SMR0000652",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cComponent Cooling System Requirements Specification \u201d",
+      "version": null,
+      "issue": "3",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 48,
+      "raw": "Rolls-Royce SMR Limited, SMR0000656 Issue 3, \u201cFunctional Bill of Materials (FBoM) for the Component Cooling System [KAA],\u201d November 2023.",
+      "primary_id": "SMR0000656",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cFunctional Bill of Materials FBoM for the Component Cooling System \u201d",
+      "version": null,
+      "issue": "3",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 49,
+      "raw": "Rolls-Royce SMR Limited, SMR0000658 Issue 2, \u201cSystem Design Description for the Component Cooling System [KAA],\u201d July 2023.",
+      "primary_id": "SMR0000658",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Component Cooling System \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 50,
+      "raw": "Rolls-Royce SMR Limited, SMR0005478 Issue 2, \u201cEssential Service Water System [PB] Design Description,\u201d July 2023.",
+      "primary_id": "SMR0005478",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEssential Service Water System Design Description \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 51,
+      "raw": "Rolls-Royce SMR Limited, SMR0007002 Issue 1, \u201cEssential Service Water System PB-R- Requirements Specification,\u201d July 2023.",
+      "primary_id": "SMR0007002",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cEssential Service Water System PB R Requirements Specification \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 52,
+      "raw": "Rolls-Royce SMR Limited, SMR0006539 Issue 1, \u201cAuxiliary Cooling and Make-Up System [PE] System Design Description,\u201d September 2023.",
+      "primary_id": "SMR0006539",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cAuxiliary Cooling and Make Up System System Design Description \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "September 2023",
+      "date_norm": "2023-09"
+    },
+    {
+      "index": 53,
+      "raw": "Rolls-Royce SMR Limited, SMR0007788 Issue 1, \u201cAuxiliary Cooling and Make-up System PE-R - Requirements Specification,\u201d Sptember 2023.",
+      "primary_id": "SMR0007788",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cAuxiliary Cooling and Make up System PE R Requirements Specification \u201d Sptember 2023",
+      "version": null,
+      "issue": "1",
+      "date_text": null,
+      "date_norm": null
+    },
+    {
+      "index": 54,
+      "raw": "Rolls-Royce SMR Limited, SMR0006068 Issue 1, \u201cCooling Water Systems \u2013 Common Systems [PU] Design Description,\u201d November 2023.",
+      "primary_id": "SMR0006068",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cCooling Water Systems Common Systems Design Description \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "November 2023",
+      "date_norm": "2023-11"
+    },
+    {
+      "index": 55,
+      "raw": "Rolls-Royce SMR Limited, SMR0005383 Issue 2, \u201cSystem Design Description - Nuclear Sampling System [KUA],\u201d December 2023.",
+      "primary_id": "SMR0005383",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description Nuclear Sampling System \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "December 2023",
+      "date_norm": "2023-12"
+    },
+    {
+      "index": 56,
+      "raw": "Rolls-Royce SMR Limited, SMR0007100 Issue 2, \u201cSystem Design Description - Auxiliary Sampling System [KUB],\u201d December 2023.",
+      "primary_id": "SMR0007100",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description Auxiliary Sampling System \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "December 2023",
+      "date_norm": "2023-12"
+    },
+    {
+      "index": 57,
+      "raw": "Rolls-Royce SMR Limited, SMR0007101 Issue 2, \u201cSystem Design Description - Process & Emissions Radiation MOnitoring System [KUK],\u201d December 2023.",
+      "primary_id": "SMR0007101",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description Process & Emissions Radiation MOnitoring System \u201d",
+      "version": null,
+      "issue": "2",
+      "date_text": "December 2023",
+      "date_norm": "2023-12"
+    },
+    {
+      "index": 58,
+      "raw": "Rolls-Royce SMR Limited, SMR0004702 Issue 1, \u201cSystem Design Description for the HVAC Systems Serving Controlled Areas and Uncontrolled Areas of Reactor Island (KL),\u201d June 2023.",
+      "primary_id": "SMR0004702",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the HVAC Systems Serving Controlled Areas and Uncontrolled Areas of Reactor Island KL \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "June 2023",
+      "date_norm": "2023-06"
+    },
+    {
+      "index": 59,
+      "raw": "Rolls-Royce SMR Limited, SMR0004703 Issue 1, \u201cSystem Design Description for the Reactor Island Chilled Water System (KJ),\u201d July 2023.",
+      "primary_id": "SMR0004703",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSystem Design Description for the Reactor Island Chilled Water System KJ \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "July 2023",
+      "date_norm": "2023-07"
+    },
+    {
+      "index": 60,
+      "raw": "Rolls-Royce SMR Limited, SMR0005539 Issue 1, \u201cSMR System Design Description for Fire Extinguishing Systems (XG),\u201d May 2023.",
+      "primary_id": "SMR0005539",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSMR System Design Description for Fire Extinguishing Systems XG \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "May 2023",
+      "date_norm": "2023-05"
+    },
+    {
+      "index": 61,
+      "raw": "Rolls-Royce SMR Limited, SMR0005539 Issue 1, \u201cSMR System Design Description for Fire Extinguishing Systems (XG),\u201d May 2023.",
+      "primary_id": "SMR0005539",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cSMR System Design Description for Fire Extinguishing Systems XG \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "May 2023",
+      "date_norm": "2023-05"
+    },
+    {
+      "index": 62,
+      "raw": "Rolls-Royce SMR Limited, SMR0003036 Issue 1, \u201cRolls-Royce SMR Key Objectives and Assessment Criteria,,\u201d October 2022.",
+      "primary_id": "SMR0003036",
+      "alt_ids": [],
+      "title": "Rolls Royce SMR Limited \u201cRolls Royce SMR Key Objectives and Assessment Criteria \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "October 2022",
+      "date_norm": "2022-10"
+    },
+    {
+      "index": 63,
+      "raw": "Rolls-Royce SMR Limited, SMR0010340 Issue 1, \u201cRQ Resonse RQ-01266,\u201d April 2024.",
+      "primary_id": "SMR0010340",
+      "alt_ids": [
+        "RQ-01266"
+      ],
+      "title": "Rolls Royce SMR Limited \u201cRQ Resonse \u201d",
+      "version": null,
+      "issue": "1",
+      "date_text": "April 2024",
+      "date_norm": "2024-04"
+    }
+  ]
+}

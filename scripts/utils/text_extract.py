@@ -122,7 +122,7 @@ def detect_toc_reference_pages(pages: List[PageText]) -> Tuple[Optional[int], Op
         return None, None, warnings
 
     toc_pages = pages[: min(8, len(pages))]
-    toc_line_pat = re.compile(r"^\s*\d+(?:\.\d+)*\s+References(.*)$")
+    toc_line_pat = re.compile(r"^\s*[0-9A-Za-z]+(?:\.[0-9A-Za-z]+)*\s+References(.*)$")
 
     for pi, p in enumerate(toc_pages):
         for li, ln in enumerate(p.lines):
@@ -187,12 +187,14 @@ def find_references_section(lines: List[str]) -> Tuple[Optional[int], List[str],
     heading_idxs: List[int] = []
     # Preferred: number (including decimals) + 'References' (exact case)
     pats: list[tuple[re.Pattern[str], Optional[str]]] = [
-        (re.compile(r"^\s*\d+(?:\.\d+)*\s+References\s*$"), None),
-        # Case variant
-        (re.compile(r"^\s*\d+(?:\.\d+)*\s+REFERENCES\s*$"), "Heading case differs (REFERENCES)"),
+        (re.compile(r"^\s*[0-9A-Za-z]+(?:\.[0-9A-Za-z]+)*\s+References\s*$"), None),
+        (re.compile(r"^\s*[0-9A-Za-z]+(?:\.[0-9A-Za-z]+)*\s+REFERENCES\s*$"), "Heading case differs (REFERENCES)"),
+        # Synonyms (less preferred); still require heading-like placement
+        (re.compile(r"^\s*[0-9A-Za-z]+(?:\.[0-9A-Za-z]+)*\s+(Reference List|Bibliography|Citations)\s*$"), "Fallback to synonym heading"),
         # Fallbacks without leading number
         (re.compile(r"^\s*References\s*$"), "Fallback to unnumbered 'References' heading"),
         (re.compile(r"^\s*REFERENCES\s*$"), "Fallback to unnumbered 'REFERENCES' heading"),
+        (re.compile(r"^\s*(Reference List|Bibliography|Citations)\s*$"), "Fallback to unnumbered synonym heading"),
     ]
 
     for pat, warn in pats:
@@ -210,6 +212,15 @@ def find_references_section(lines: List[str]) -> Tuple[Optional[int], List[str],
         return None, [], warnings
     idx = heading_idxs[-1]
     tail = lines[idx + 1 :]
+    # Stop at common sentinels that indicate the end of references
+    sentinel = re.compile(r"^\s*(Appendix|Abbreviations|Acronyms|Glossary)\b")
+    cut_at: Optional[int] = None
+    for j, ln in enumerate(tail):
+        if sentinel.match(ln):
+            cut_at = j
+            break
+    if cut_at is not None:
+        tail = tail[:cut_at]
     return idx, tail, warnings
 
 

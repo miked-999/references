@@ -132,6 +132,11 @@ Two experimental extractors parse references directly from PDFs/DOCX without int
   - Command: `python3 -m scripts.extract_references_regex data/sample_reports/pdfs -o data/refs_regex.json`
   - Output: JSON array per file with fields per reference: `index`, `raw`, `primary_id`, `alt_ids`, `title`, `version`, `issue`, `date_text`, `date_norm`.
   - Dependencies (optional, choose one for PDFs): `pip install pypdf` or `pip install pdfminer.six`. For DOCX: `pip install python-docx`.
+  - Heuristics (promoted defaults):
+    - Finds the last numbered heading matching section patterns like `1.9 References`, including alphanumeric sections such as `9A.11 References`.
+    - If a Table of Contents is present, uses its page numbers to bound the references range (from the TOC “References … <page>” entry up to the next chapter listed).
+    - Trims at common sentinels after the heading (e.g., `Appendix`, `Abbreviations`, `Acronyms`, `Glossary`).
+    - Accepts heading synonyms as fallbacks: `Reference List`, `Bibliography`, `Citations`.
 
 - LLM-assisted (Ollama):
 
@@ -142,3 +147,13 @@ Notes:
 - The parser looks for the last occurrence of a heading matching `^\d+\s+References$`. If not found, it falls back to a standalone `References` line and flags a warning.
 - PDF header/footer removal uses repeated top/bottom lines across the first 10 pages; adjust in `scripts/utils/text_extract.py` if needed.
 - Heuristics aim to extract report IDs (e.g., tokens with letters, digits and dashes/underscores), versions (`v2.0.3` or `Version 2.0`), issues (`Issue 3`), and month-year dates. Titles are inferred from the remainder.
+
+### Batch and CSV export
+
+- Run over a directory of PDFs/DOCX and write per-file JSON and a summary:
+
+  `python3 -m scripts.batch_extract_regex data/sample_reports/pdfs --outdir data/sample_reports/results --summary data/sample_reports/results/summary.json`
+
+- Export all parsed references to CSV (for quick QA):
+
+  `python3 -m scripts.export_refs_csv data/sample_reports/results --out data/sample_reports/results/all_refs.csv`
