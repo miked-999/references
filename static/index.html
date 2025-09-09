@@ -74,6 +74,9 @@
         <input type="range" id="depth-slider" min="1" max="3" step="1" value="1" />
         <label id="pdepth-label" for="pdepth-slider" title="How many hops of parent (incoming) references to include">Parents: <span id="pdepth-value">0</span></label>
         <input type="range" id="pdepth-slider" min="0" max="2" step="1" value="0" />
+        <label class="checkbox" title="Toggle showing all node titles">
+          <input type="checkbox" id="toggle-titles" checked /> Show titles
+        </label>
         <button id="apply-filter" title="Show neighbors of selected doc">Filter</button>
         <button id="clear-filter" title="Show entire graph">Show All</button>
         <button id="copy-link" title="Copy current view URL">Copy Link</button>
@@ -321,7 +324,8 @@
           .attr('font-size', 10)
           .attr('fill', '#333')
           .attr('dx', 10)
-          .attr('dy', 4);
+          .attr('dy', 4)
+          .style('display', d => (getShowAllTitles() || (selectedId && d.id === selectedId)) ? 'block' : 'none');
 
         simulation.on('tick', () => {
           link
@@ -375,6 +379,41 @@
         }
 
         // (removed local updateSidebar; using global updateSidebarUI)
+      }
+
+      function getShowAllTitles() {
+        const val = localStorage.getItem('showAllTitles');
+        return val === null ? true : val === '1';
+      }
+
+      function setShowAllTitles(on) {
+        localStorage.setItem('showAllTitles', on ? '1' : '0');
+      }
+
+      function setupTitleToggle() {
+        const cb = document.getElementById('toggle-titles');
+        if (!cb || cb.dataset.wired) return;
+        cb.dataset.wired = '1';
+        cb.checked = getShowAllTitles();
+        cb.addEventListener('change', () => {
+          setShowAllTitles(cb.checked);
+          rerenderCurrentView();
+        });
+      }
+
+      function rerenderCurrentView() {
+        try {
+          if (!ORIGINAL_GRAPH) return;
+          const slider = document.getElementById('depth-slider');
+          const pslider = document.getElementById('pdepth-slider');
+          const depth = parseInt(slider && slider.value || '1', 10) || 1;
+          const pdepth = parseInt(pslider && pslider.value || '0', 10) || 0;
+          const base = cloneGraphData(ORIGINAL_GRAPH);
+          const data = CURRENT_DOC ? filterGraphById(base, CURRENT_DOC, depth, pdepth) : base;
+          renderGraph(data, CURRENT_DOC);
+        } catch (e) {
+          console.error('Failed to rerender view', e);
+        }
       }
 
       // Helpers to keep original data and create clones for rendering
@@ -604,6 +643,7 @@
         el.innerHTML = '<div class="error">Failed to load D3.js. Check network/CDN access.</div>';
       } else {
         initTheme();
+        setupTitleToggle();
         // Wire DB selector
         const dbSel = document.getElementById('db-select');
         if (dbSel) {
