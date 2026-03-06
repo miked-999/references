@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8001:8001"
+    volumes:
+      # Persist SQLite databases and imported JSON files across container restarts
+      - ./data:/app/data
+    restart: unless-stopped

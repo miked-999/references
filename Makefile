@@ -1,4 +1,5 @@
-.PHONY: dev seed frontend-install frontend-dev test test-frontend
+.PHONY: dev seed frontend-install frontend-dev test test-frontend \
+        docker-build docker-up docker-down docker-logs
 
 PORT ?= 8001
 VENV ?= .venv
@@ -34,3 +35,16 @@ test:
 
 test-frontend:
 	cd frontend && npm test
+
+# Docker
+docker-build:
+	docker compose build
+
+docker-up:
+	docker compose up -d
+
+docker-down:
+	docker compose down
+
+docker-logs:
+	docker compose logs -f

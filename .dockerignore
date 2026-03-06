@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# SQLite databases (mounted as volume at runtime)
+*.db
+*.sqlite3
+
+# Tests (not needed in the image)
+tests/
+
+# Dev/tooling files
+.gitignore
+.dockerignore
+README.md
+docs/
+Makefile
+requirements-dev.txt
+requirements-extract.txt
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
