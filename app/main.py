@@ -1,17 +1,18 @@
-"""FastAPI app setup: mounts APIs and serves static frontend.
+"""FastAPI app setup: API backend + optional built frontend serving.
 
 Routes
-- /            → static/index.html
-- /static/*    → static assets
 - /api/graph   → versioned graph data (see app.routers.graph)
 - /api/import  → bulk JSON import (see app.routers.admin)
+- /            → built React frontend (if frontend/dist/ exists)
+
+In development, the Vite dev server (port 5173) proxies /api to this backend.
+In production, this backend serves the built frontend from frontend/dist/.
 """
 
 from pathlib import Path
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse
 from starlette.staticfiles import StaticFiles
 
 from app.db import init_db
@@ -20,12 +21,12 @@ from app.routers import admin
 
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-STATIC_DIR = BASE_DIR / "static"
+FRONTEND_DIST = BASE_DIR / "frontend" / "dist"
 
 app = FastAPI(title="References Graph")
 
 
-# CORS for easy local dev and potential embedded usage
+# CORS for local dev (Vite on :5173) and potential embedded usage
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
@@ -46,12 +47,6 @@ app.include_router(graph.router)
 app.include_router(admin.router)
 
 
-# Static files and index
-app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
-
-
-@app.get("/")
-def index():
-    """Serve the single-page app (SPA)."""
-    index_file = STATIC_DIR / "index.html"
-    return FileResponse(index_file)
+# Serve built frontend if available (mounted LAST so API routes take priority)
+if FRONTEND_DIST.is_dir():
+    app.mount("/", StaticFiles(directory=FRONTEND_DIST, html=True), name="frontend")

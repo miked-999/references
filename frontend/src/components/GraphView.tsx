@@ -1,0 +1,271 @@
+import React, { useEffect, useRef, useCallback } from 'react';
+import * as d3 from 'd3';
+import type { GraphData, GraphNode } from '../types';
+import { isDraft, linkId } from '../utils';
+
+interface GraphViewProps {
+    data: GraphData;
+    selectedId: string | null;
+    showTitles: boolean;
+    onSelectNode: (id: string) => void;
+    onHoverNode: (node: GraphNode | null) => void;
+    highlightedId: string | null;
+}
+
+const GraphView: React.FC<GraphViewProps> = ({
+    data,
+    selectedId,
+    showTitles,
+    onSelectNode,
+    onHoverNode,
+    highlightedId,
+}) => {
+    const containerRef = useRef<HTMLDivElement>(null);
+    const svgRef = useRef<SVGSVGElement | null>(null);
+    const zoomRef = useRef<d3.ZoomBehavior<SVGSVGElement, unknown> | null>(null);
+    const transformRef = useRef<d3.ZoomTransform>(d3.zoomIdentity);
+
+    const renderGraph = useCallback(() => {
+        const container = containerRef.current;
+        if (!container) return;
+
+        // Remove previous SVG
+        d3.select(container).selectAll('svg').remove();
+
+        const width = container.clientWidth || 600;
+        const height = container.clientHeight || 400;
+
+        const svg = d3
+            .select(container)
+            .append('svg')
+            .attr('width', width)
+            .attr('height', height);
+
+        svgRef.current = svg.node();
+
+        const viewport = svg.append('g').attr('class', 'viewport');
+
+        const zoom = d3
+            .zoom<SVGSVGElement, unknown>()
+            .scaleExtent([0.2, 5])
+            .on('zoom', (event) => {
+                viewport.attr('transform', event.transform);
+                transformRef.current = event.transform;
+            });
+
+        svg.call(zoom);
+        zoomRef.current = zoom;
+
+        const color = d3.scaleOrdinal(d3.schemeCategory10);
+
+        const nodes = data.nodes.map((n) => ({ ...n }));
+        const links = data.links.map((l) => ({
+            source: linkId(l.source),
+            target: linkId(l.target),
+            kind: l.kind,
+        }));
+
+        const simulation = d3
+            .forceSimulation(nodes as d3.SimulationNodeDatum[] & GraphNode[])
+            .force(
+                'link',
+                d3
+                    .forceLink(links)
+                    .id((d: any) => d.id)
+                    .distance(80),
+            )
+            .force('charge', d3.forceManyBody().strength(-220))
+            .force('center', d3.forceCenter(width / 2, height / 2));
+
+        // Links
+        const byId = new Map(nodes.map((n) => [n.id, n]));
+
+        const link = viewport
+            .append('g')
+            .attr('stroke', '#999')
+            .attr('stroke-opacity', 0.6)
+            .selectAll('line')
+            .data(links)
+            .join('line')
+            .attr('stroke-width', 1.5)
+            .attr('stroke-dasharray', (d: any) => (d.kind === 'parent' ? '4,3' : null))
+            .attr('stroke', (d: any) => {
+                const sId = typeof d.source === 'object' ? d.source.id : d.source;
+                const tId = typeof d.target === 'object' ? d.target.id : d.target;
+                const s = byId.get(sId);
+                const t = byId.get(tId);
+                const srcIssued = s && !isDraft(s);
+                const tgtDraft = t && isDraft(t);
+                return d.kind !== 'parent' && srcIssued && tgtDraft ? '#ef4444' : '#999';
+            });
+
+        // Nodes
+        const nodeSymbol = d3
+            .symbol<GraphNode>()
+            .type((d: GraphNode) => (isDraft(d) ? d3.symbolDiamond : d3.symbolCircle))
+            .size((d: GraphNode) => {
+                const r = selectedId && d.id === selectedId ? 12 : 8;
+                return Math.PI * r * r;
+            });
+
+        const node = viewport
+            .append('g')
+            .attr('stroke', '#fff')
+            .attr('stroke-width', 1.5)
+            .selectAll('path')
+            .data(nodes)
+            .join('path')
+            .attr('data-id', (d) => d.id)
+            .attr('d', nodeSymbol as any)
+            .attr('fill', (d) => color(String(d.year || 'n/a')))
+            .attr('stroke', (d) =>
+                selectedId && d.id === selectedId ? '#ef4444' : '#fff',
+            )
+            .attr('stroke-width', (d) =>
+                selectedId && d.id === selectedId ? 3 : 1.5,
+            )
+            .attr('stroke-dasharray', (d) => (isDraft(d) ? '4,2' : null))
+            .style('cursor', 'pointer')
+            .call(
+                d3
+                    .drag<any, GraphNode>()
+                    .on('start', (event: any) => {
+                        if (!event.active) simulation.alphaTarget(0.3).restart();
+                        event.subject.fx = event.subject.x;
+                        event.subject.fy = event.subject.y;
+                    })
+                    .on('drag', (event: any) => {
+                        event.subject.fx = event.x;
+                        event.subject.fy = event.y;
+                    })
+                    .on('end', (event: any) => {
+                        if (!event.active) simulation.alphaTarget(0);
+                        event.subject.fx = null;
+                        event.subject.fy = null;
+                    }),
+            )
+            .on('click', (_event: any, d: GraphNode) => {
+                onSelectNode(d.id);
+            })
+            .on('mouseover', (_event: any, d: GraphNode) => {
+                onHoverNode(d);
+            })
+            .on('mouseout', () => {
+                onHoverNode(null);
+            });
+
+        // Labels
+        const label = viewport
+            .append('g')
+            .selectAll('text')
+            .data(nodes)
+            .join('text')
+            .text((d) => d.title)
+            .attr('font-size', 10)
+            .attr('fill', '#333')
+            .attr('dx', 10)
+            .attr('dy', 4)
+            .style('display', (d) =>
+                showTitles || (selectedId && d.id === selectedId) ? 'block' : 'none',
+            );
+
+        simulation.on('tick', () => {
+            link
+                .attr('x1', (d: any) => d.source.x)
+                .attr('y1', (d: any) => d.source.y)
+                .attr('x2', (d: any) => d.target.x)
+                .attr('y2', (d: any) => d.target.y);
+
+            node.attr('transform', (d: any) => `translate(${d.x},${d.y})`);
+
+            label.attr('x', (d: any) => d.x).attr('y', (d: any) => d.y);
+        });
+
+        // Restore zoom transform
+        try {
+            if (transformRef.current) {
+                svg.call(zoom.transform, transformRef.current);
+            }
+        } catch {
+            // ignore
+        }
+    }, [data, selectedId, showTitles, onSelectNode, onHoverNode]);
+
+    // Render graph when data or settings change
+    useEffect(() => {
+        renderGraph();
+    }, [renderGraph]);
+
+    // Re-render on resize
+    useEffect(() => {
+        let timer: ReturnType<typeof setTimeout>;
+        const handleResize = () => {
+            clearTimeout(timer);
+            timer = setTimeout(() => renderGraph(), 100);
+        };
+        window.addEventListener('resize', handleResize);
+        return () => {
+            clearTimeout(timer);
+            window.removeEventListener('resize', handleResize);
+        };
+    }, [renderGraph]);
+
+    // Highlight node on hover from sidebar
+    useEffect(() => {
+        if (!containerRef.current) return;
+        const svg = containerRef.current.querySelector('svg');
+        if (!svg) return;
+
+        // Reset all highlights
+        svg.querySelectorAll('path[data-id]').forEach((el) => {
+            const htmlEl = el as SVGPathElement;
+            if (htmlEl.dataset.origStroke) {
+                htmlEl.setAttribute('stroke', htmlEl.dataset.origStroke);
+                htmlEl.setAttribute('stroke-width', htmlEl.dataset.origStrokeWidth || '1.5');
+            }
+        });
+
+        // Apply highlight
+        if (highlightedId) {
+            const sel = svg.querySelector(`path[data-id="${CSS.escape(highlightedId)}"]`) as SVGPathElement | null;
+            if (sel) {
+                if (!sel.dataset.origStroke) {
+                    sel.dataset.origStroke = sel.getAttribute('stroke') || '';
+                    sel.dataset.origStrokeWidth = sel.getAttribute('stroke-width') || '';
+                }
+                sel.setAttribute('stroke', '#f59e0b');
+                sel.setAttribute('stroke-width', '4');
+            }
+        }
+    }, [highlightedId]);
+
+    const handleZoomIn = () => {
+        if (svgRef.current && zoomRef.current) {
+            d3.select(svgRef.current).transition().duration(200).call(zoomRef.current.scaleBy, 1.2);
+        }
+    };
+
+    const handleZoomOut = () => {
+        if (svgRef.current && zoomRef.current) {
+            d3.select(svgRef.current).transition().duration(200).call(zoomRef.current.scaleBy, 1 / 1.2);
+        }
+    };
+
+    const handleZoomReset = () => {
+        if (svgRef.current && zoomRef.current) {
+            d3.select(svgRef.current).transition().duration(200).call(zoomRef.current.transform, d3.zoomIdentity);
+        }
+    };
+
+    return (
+        <div id="graph" ref={containerRef}>
+            <div id="graph-controls">
+                <button type="button" title="Zoom In" onClick={handleZoomIn}>+</button>
+                <button type="button" title="Zoom Out" onClick={handleZoomOut}>−</button>
+                <button type="button" title="Reset View" onClick={handleZoomReset}>⟲</button>
+            </div>
+        </div>
+    );
+};
+
+export default GraphView;

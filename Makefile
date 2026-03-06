@@ -1,4 +1,4 @@
-.PHONY: dev seed
+.PHONY: dev seed frontend-install frontend-dev test test-frontend
 
 PORT ?= 8001
 VENV ?= .venv
@@ -6,7 +6,7 @@ UVICORN := $(VENV)/bin/uvicorn
 VPY := $(VENV)/bin/python
 SYS_PY := python3
 
-# Prefer running via local virtualenv if present, fall back to system python
+# Backend: Prefer running via local virtualenv if present, fall back to system python
 dev:
 	@if [ -x "$(UVICORN)" ]; then \
 		$(UVICORN) app.main:app --reload --port $(PORT); \
@@ -20,3 +20,17 @@ seed:
 	else \
 		$(SYS_PY) -m scripts.seed; \
 	fi
+
+# Frontend
+frontend-install:
+	cd frontend && npm install
+
+frontend-dev:
+	cd frontend && npm run dev
+
+# Tests
+test:
+	$(VPY) -m pytest tests/ -v
+
+test-frontend:
+	cd frontend && npm test
