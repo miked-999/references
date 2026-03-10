@@ -1,5 +1,6 @@
 .PHONY: dev seed frontend-install frontend-dev test test-frontend \
-        docker-build docker-up docker-down docker-logs
+        docker-build docker-up docker-down docker-logs \
+        fly-deploy fly-logs
 
 PORT ?= 8001
 VENV ?= .venv
@@ -48,3 +49,10 @@ docker-down:
 
 docker-logs:
 	docker compose logs -f
+
+# Fly.io
+fly-deploy:
+	fly deploy
+
+fly-logs:
+	fly logs

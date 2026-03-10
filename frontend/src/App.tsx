@@ -44,6 +44,12 @@ function App() {
     const val = localStorage.getItem('showAllTitles');
     return val === null ? true : val === '1';
   });
+  const [showDocNumbers, setShowDocNumbers] = useState(() =>
+    localStorage.getItem('showDocNumbers') === '1',
+  );
+  const [sortByDate, setSortByDate] = useState(() =>
+    localStorage.getItem('sortByDate') === '1',
+  );
 
   // --- Theme ---
   useEffect(() => {
@@ -60,6 +66,16 @@ function App() {
   useEffect(() => {
     localStorage.setItem('showAllTitles', showTitles ? '1' : '0');
   }, [showTitles]);
+
+  // --- Show doc numbers persistence ---
+  useEffect(() => {
+    localStorage.setItem('showDocNumbers', showDocNumbers ? '1' : '0');
+  }, [showDocNumbers]);
+
+  // --- Sort by date persistence ---
+  useEffect(() => {
+    localStorage.setItem('sortByDate', sortByDate ? '1' : '0');
+  }, [sortByDate]);
 
   // --- Load graph ---
   const loadGraph = useCallback(async () => {
@@ -285,6 +301,10 @@ function App() {
           onPdepthChange={setPdepth}
           showTitles={showTitles}
           onShowTitlesChange={setShowTitles}
+          showDocNumbers={showDocNumbers}
+          onShowDocNumbersChange={setShowDocNumbers}
+          sortByDate={sortByDate}
+          onSortByDateChange={setSortByDate}
           onFilter={handleFilter}
           onClear={handleClear}
           onCopyLink={handleCopyLink}
@@ -294,6 +314,8 @@ function App() {
           data={currentView}
           selectedId={selectedId}
           showTitles={showTitles}
+          showDocNumbers={showDocNumbers}
+          sortByDate={sortByDate}
           onSelectNode={handleSelectNode}
           onHoverNode={handleHoverNode}
           highlightedId={highlightedId}

@@ -10,6 +10,10 @@ interface ControlBarProps {
     onPdepthChange: (v: number) => void;
     showTitles: boolean;
     onShowTitlesChange: (v: boolean) => void;
+    showDocNumbers: boolean;
+    onShowDocNumbersChange: (v: boolean) => void;
+    sortByDate: boolean;
+    onSortByDateChange: (v: boolean) => void;
     onFilter: () => void;
     onClear: () => void;
     onCopyLink: () => void;
@@ -25,6 +29,10 @@ const ControlBar: React.FC<ControlBarProps> = ({
     onPdepthChange,
     showTitles,
     onShowTitlesChange,
+    showDocNumbers,
+    onShowDocNumbersChange,
+    sortByDate,
+    onSortByDateChange,
     onFilter,
     onClear,
     onCopyLink,
@@ -85,6 +93,24 @@ const ControlBar: React.FC<ControlBarProps> = ({
                     onChange={(e) => onShowTitlesChange(e.target.checked)}
                 />
                 Show titles
+            </label>
+
+            <label className="checkbox" title="Toggle showing document numbers on nodes">
+                <input
+                    type="checkbox"
+                    checked={showDocNumbers}
+                    onChange={(e) => onShowDocNumbersChange(e.target.checked)}
+                />
+                Show doc numbers
+            </label>
+
+            <label className="checkbox" title="Sort nodes vertically by date (oldest top, newest bottom)">
+                <input
+                    type="checkbox"
+                    checked={sortByDate}
+                    onChange={(e) => onSortByDateChange(e.target.checked)}
+                />
+                Sort by date
             </label>
 
             <button id="apply-filter" onClick={onFilter} title="Show neighbors of selected doc">

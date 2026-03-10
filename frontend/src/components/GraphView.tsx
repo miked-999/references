@@ -7,15 +7,21 @@ interface GraphViewProps {
     data: GraphData;
     selectedId: string | null;
     showTitles: boolean;
+    showDocNumbers: boolean;
+    sortByDate: boolean;
     onSelectNode: (id: string) => void;
     onHoverNode: (node: GraphNode | null) => void;
     highlightedId: string | null;
 }
 
+const AXIS_WIDTH = 64; // px reserved on left for the year axis
+
 const GraphView: React.FC<GraphViewProps> = ({
     data,
     selectedId,
     showTitles,
+    showDocNumbers,
+    sortByDate,
     onSelectNode,
     onHoverNode,
     highlightedId,
@@ -29,7 +35,6 @@ const GraphView: React.FC<GraphViewProps> = ({
         const container = containerRef.current;
         if (!container) return;
 
-        // Remove previous SVG
         d3.select(container).selectAll('svg').remove();
 
         const width = container.clientWidth || 600;
@@ -43,13 +48,69 @@ const GraphView: React.FC<GraphViewProps> = ({
 
         svgRef.current = svg.node();
 
-        const viewport = svg.append('g').attr('class', 'viewport');
+        // ── Year axis (drawn outside the zoomable viewport) ──────────────────
+        const years = data.nodes
+            .map((n) => n.year)
+            .filter((y): y is number => typeof y === 'number');
+
+        const yearMin = years.length ? Math.min(...years) : 2000;
+        const yearMax = years.length ? Math.max(...years) : 2025;
+        const PADDING = 40;
+
+        const yScale = d3
+            .scaleLinear()
+            .domain([yearMin, yearMax])
+            .range([PADDING, height - PADDING]);
+
+        if (sortByDate && yearMin !== yearMax) {
+            const axisG = svg
+                .append('g')
+                .attr('class', 'year-axis')
+                .attr('transform', `translate(${AXIS_WIDTH - 8}, 0)`);
+
+            const yearTicks = d3.range(yearMin, yearMax + 1);
+
+            // Horizontal guide lines
+            axisG
+                .selectAll('line.guide')
+                .data(yearTicks)
+                .join('line')
+                .attr('class', 'guide')
+                .attr('x1', 8)
+                .attr('x2', width - AXIS_WIDTH + 8)
+                .attr('y1', (y) => yScale(y))
+                .attr('y2', (y) => yScale(y))
+                .attr('stroke', 'var(--border)')
+                .attr('stroke-dasharray', '3,4')
+                .attr('stroke-opacity', 0.4);
+
+            // Year labels
+            axisG
+                .selectAll('text.year-label')
+                .data(yearTicks)
+                .join('text')
+                .attr('class', 'year-label')
+                .attr('x', 0)
+                .attr('y', (y) => yScale(y))
+                .attr('dy', '0.35em')
+                .attr('text-anchor', 'end')
+                .attr('font-size', 10)
+                .attr('fill', 'var(--text-muted, #888)')
+                .text((y) => y);
+        }
+
+        // ── Zoomable viewport ─────────────────────────────────────────────────
+        const viewportX = sortByDate ? AXIS_WIDTH : 0;
+        const viewport = svg
+            .append('g')
+            .attr('class', 'viewport')
+            .attr('transform', `translate(${viewportX}, 0)`);
 
         const zoom = d3
             .zoom<SVGSVGElement, unknown>()
             .scaleExtent([0.2, 5])
             .on('zoom', (event) => {
-                viewport.attr('transform', event.transform);
+                viewport.attr('transform', `translate(${viewportX + event.transform.x},${event.transform.y}) scale(${event.transform.k})`);
                 transformRef.current = event.transform;
             });
 
@@ -65,6 +126,8 @@ const GraphView: React.FC<GraphViewProps> = ({
             kind: l.kind,
         }));
 
+        const graphWidth = width - (sortByDate ? AXIS_WIDTH : 0);
+
         const simulation = d3
             .forceSimulation(nodes as d3.SimulationNodeDatum[] & GraphNode[])
             .force(
@@ -75,9 +138,22 @@ const GraphView: React.FC<GraphViewProps> = ({
                     .distance(80),
             )
             .force('charge', d3.forceManyBody().strength(-220))
-            .force('center', d3.forceCenter(width / 2, height / 2));
+            .force('center', d3.forceCenter(graphWidth / 2, height / 2));
 
-        // Links
+        // When sorting by date, add a forceY proportional to the node's year
+        if (sortByDate && yearMin !== yearMax) {
+            simulation.force(
+                'y',
+                d3
+                    .forceY<any>()
+                    .y((d) => yScale(d.year ?? yearMin))
+                    .strength(0.5),
+            );
+            // Relax X centering to leave room for year spread
+            simulation.force('x', d3.forceX<any>().x(graphWidth / 2).strength(0.05));
+        }
+
+        // ── Links ─────────────────────────────────────────────────────────────
         const byId = new Map(nodes.map((n) => [n.id, n]));
 
         const link = viewport
@@ -99,7 +175,7 @@ const GraphView: React.FC<GraphViewProps> = ({
                 return d.kind !== 'parent' && srcIssued && tgtDraft ? '#ef4444' : '#999';
             });
 
-        // Nodes
+        // ── Nodes ─────────────────────────────────────────────────────────────
         const nodeSymbol = d3
             .symbol<GraphNode>()
             .type((d: GraphNode) => (isDraft(d) ? d3.symbolDiamond : d3.symbolCircle))
@@ -154,20 +230,37 @@ const GraphView: React.FC<GraphViewProps> = ({
                 onHoverNode(null);
             });
 
-        // Labels
-        const label = viewport
+        // ── Labels ────────────────────────────────────────────────────────────
+        // Title labels
+        const titleLabel = viewport
             .append('g')
+            .attr('class', 'labels-title')
             .selectAll('text')
             .data(nodes)
             .join('text')
             .text((d) => d.title)
             .attr('font-size', 10)
-            .attr('fill', '#333')
+            .attr('fill', 'var(--text, #333)')
             .attr('dx', 10)
             .attr('dy', 4)
             .style('display', (d) =>
                 showTitles || (selectedId && d.id === selectedId) ? 'block' : 'none',
             );
+
+        // Doc number labels (shown below the node, distinct style)
+        const docLabel = viewport
+            .append('g')
+            .attr('class', 'labels-docnum')
+            .selectAll('text')
+            .data(nodes)
+            .join('text')
+            .text((d) => d.doc_number || '')
+            .attr('font-size', 9)
+            .attr('fill', 'var(--accent, #6366f1)')
+            .attr('dx', 10)
+            .attr('dy', showTitles ? 16 : 4) // offset below title if both visible
+            .style('font-family', 'monospace')
+            .style('display', showDocNumbers ? 'block' : 'none');
 
         simulation.on('tick', () => {
             link
@@ -178,7 +271,8 @@ const GraphView: React.FC<GraphViewProps> = ({
 
             node.attr('transform', (d: any) => `translate(${d.x},${d.y})`);
 
-            label.attr('x', (d: any) => d.x).attr('y', (d: any) => d.y);
+            titleLabel.attr('x', (d: any) => d.x).attr('y', (d: any) => d.y);
+            docLabel.attr('x', (d: any) => d.x).attr('y', (d: any) => d.y);
         });
 
         // Restore zoom transform
@@ -189,7 +283,7 @@ const GraphView: React.FC<GraphViewProps> = ({
         } catch {
             // ignore
         }
-    }, [data, selectedId, showTitles, onSelectNode, onHoverNode]);
+    }, [data, selectedId, showTitles, showDocNumbers, sortByDate, onSelectNode, onHoverNode]);
 
     // Render graph when data or settings change
     useEffect(() => {
@@ -216,7 +310,6 @@ const GraphView: React.FC<GraphViewProps> = ({
         const svg = containerRef.current.querySelector('svg');
         if (!svg) return;
 
-        // Reset all highlights
         svg.querySelectorAll('path[data-id]').forEach((el) => {
             const htmlEl = el as SVGPathElement;
             if (htmlEl.dataset.origStroke) {
@@ -225,7 +318,6 @@ const GraphView: React.FC<GraphViewProps> = ({
             }
         });
 
-        // Apply highlight
         if (highlightedId) {
             const sel = svg.querySelector(`path[data-id="${CSS.escape(highlightedId)}"]`) as SVGPathElement | null;
             if (sel) {
