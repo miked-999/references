@@ -97,6 +97,11 @@ main {
   grid-template-rows: auto 1fr;
   gap: 0;
   height: calc(100vh - 64px);
+  transition: grid-template-columns 0.25s ease;
+}
+
+main.right-collapsed {
+  grid-template-columns: 260px 1fr 36px;
 }
 
 /* Controls */
@@ -252,10 +257,41 @@ main {
   background: var(--panel);
   grid-column: 3;
   overflow-y: auto;
+  position: relative;
+}
+
+#sidebar.collapsed {
+  padding: 4px;
+  overflow: hidden;
+}
+
+/* Sidebar toggle button */
+.sidebar-toggle {
+  position: absolute;
+  top: 12px;
+  left: 4px;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  border: 1px solid var(--input-border);
+  background: var(--button-bg);
+  color: var(--text);
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  transition: background 0.15s;
+}
+
+.sidebar-toggle:hover {
+  background: var(--control-bg);
 }
 
 #sidebar h2 {
   margin: 0 0 12px;
+  padding-left: 24px;
   font-size: 16px;
   color: var(--accent);
 }

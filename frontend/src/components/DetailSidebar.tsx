@@ -6,6 +6,8 @@ interface DetailSidebarProps {
     node: GraphNode | null;
     links: GraphLink[];
     nodesMap: Map<string, GraphNode>;
+    collapsed: boolean;
+    onToggle: () => void;
     onSelectNode: (id: string) => void;
     onHoverNode: (id: string | null) => void;
 }
@@ -14,14 +16,35 @@ const DetailSidebar: React.FC<DetailSidebarProps> = ({
     node,
     links,
     nodesMap,
+    collapsed,
+    onToggle,
     onSelectNode,
     onHoverNode,
 }) => {
     const [expanded, setExpanded] = useState(false);
 
+    const toggleButton = (
+        <button
+            className="sidebar-toggle"
+            onClick={onToggle}
+            title={collapsed ? 'Show details panel' : 'Hide details panel'}
+        >
+            {collapsed ? '«' : '»'}
+        </button>
+    );
+
+    if (collapsed) {
+        return (
+            <div id="sidebar" className="collapsed">
+                {toggleButton}
+            </div>
+        );
+    }
+
     if (!node) {
         return (
             <div id="sidebar">
+                {toggleButton}
                 <h2 id="node-title">Select a report</h2>
                 <div className="meta">
                     <div><strong>Document #:</strong> <span>–</span></div>
@@ -75,6 +98,7 @@ const DetailSidebar: React.FC<DetailSidebarProps> = ({
 
     return (
         <div id="sidebar">
+            {toggleButton}
             <h2 id="node-title">{node.title || 'Untitled'}</h2>
             <div className="meta">
                 <div><strong>Document #:</strong> <span>{node.doc_number || node.id}</span></div>

@@ -50,6 +50,10 @@ function App() {
   const [sortByDate, setSortByDate] = useState(() =>
     localStorage.getItem('sortByDate') === '1',
   );
+  const [rightPaneOpen, setRightPaneOpen] = useState(() => {
+    const val = localStorage.getItem('rightPaneOpen');
+    return val === null ? true : val === '1';
+  });
 
   // --- Theme ---
   useEffect(() => {
@@ -76,6 +80,11 @@ function App() {
   useEffect(() => {
     localStorage.setItem('sortByDate', sortByDate ? '1' : '0');
   }, [sortByDate]);
+
+  // --- Right pane persistence ---
+  useEffect(() => {
+    localStorage.setItem('rightPaneOpen', rightPaneOpen ? '1' : '0');
+  }, [rightPaneOpen]);
 
   // --- Load graph ---
   const loadGraph = useCallback(async () => {
@@ -285,7 +294,7 @@ function App() {
         onThemeChange={setTheme}
         onImportDone={loadGraph}
       />
-      <main>
+      <main className={rightPaneOpen ? '' : 'right-collapsed'}>
         <LeftSidebar
           nodes={currentView.nodes}
           selectedId={selectedId}
@@ -324,6 +333,8 @@ function App() {
           node={detailNode}
           links={currentView.links}
           nodesMap={nodesMap}
+          collapsed={!rightPaneOpen}
+          onToggle={() => setRightPaneOpen((v) => !v)}
           onSelectNode={handleSelectNode}
           onHoverNode={(id) => {
             if (id) {
